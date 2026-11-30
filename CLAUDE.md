@@ -83,6 +83,7 @@
 
 ## 클라우드 환경 (이미 설정됨)
 허용된 주소: www.youtube.com / youtube.com(2026-11-25 추가: 유튜브 영상 자막 긁어서 요약 — `pip install yt-dlp` 후 `yt-dlp --skip-download --write-auto-subs --sub-langs ko-orig 주소`. 영어 자막은 429로 막힐 때 있음), docs.vibemake.kr(자료 PDF), huggingface.co / us.aws.cdn.hf.co / cas-bridge.xethub.hf.co(목소리 모델), s3.us-west-004.backblazeb2.com(Uplika 업로드).
+**2026-11-30: 유튜브가 클라우드를 "로봇 확인"으로 막기 시작.** 기본 yt-dlp는 실패. 제목·조회수·길이는 `--ignore-no-formats-error --extractor-args "youtube:player_client=web_safari" --print ...`로 됨. 자막·영상 내려받기는 막힘(curl_cffi 깔면 프록시와 충돌하니 깔지 말 것). 조회수 비교는 업리카 search_youtube_videos가 더 편함.
 docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 자료라 저장소에는 넣지 않는다.
 
 ## GitHub
