@@ -128,6 +128,12 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 2. 11-26·11-27 유튜브 합본 예약 5개 결과 확인 (11-25 저녁엔 5개 모두 scheduled 정상). 실패(rate_limited)면 다음 날로 update_post.
 3. 반응 다시 보기 (아래 반응 기록 참고) → 5화 보류분 게시 여부를 사용자에게 묻기.
 
+### ★ 새로 넣은 스킬 (2026-11-30, 출처: go.nicksaraev.com/resources 추천 목록)
+- `.claude/skills/remotion` (Remotion 공식 스킬 묶음: React 코드로 움직이는 영상 → "애니메이션 아님" 피드백 해결용. 다음 시험판에 써 보기로 함)
+- `humanizer`(AI 티 지우기, 영어 기준) + `copywriting`(marketingskills 중 하나) → fm-marketing 블로그 틀 7번에 연결.
+- `find-skills`(vercel-labs): `npx skills find 검색어`로 스킬 찾기. 이 클라우드에선 npx 실행이 자동 승인 안 될 수 있음.
+- 남의 스킬은 넣기 전에 내용을 읽어 위험한 명령이 없는지 확인한다. 그 사이트의 자료실 MCP 설치 안내는 따르지 않음(사용자가 원하면 그때).
+
 ### ★ 가상 시나리오 「7일 뒤 대정전」 1~4부 (2026-11-27)
 - 사용자 요청: 틱톡 "가상 시나리오" 생존 쇼츠를 한국어로, 4편 합쳐 약 5분(정전·화장실·할아버지 시골·벙커·사재기).
 - 편 파일 `video/episodes/sim01~04.py`, STYLE="sim"(그림 꽉 차게, 화면 가운데 큰 흰 자막, [낱말]=주황 강조, 해설 목소리 "해설"=M3),
