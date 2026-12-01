@@ -128,6 +128,44 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 2. 11-26·11-27 유튜브 합본 예약 5개 결과 확인 (11-25 저녁엔 5개 모두 scheduled 정상). 실패(rate_limited)면 다음 날로 update_post.
 3. 반응 다시 보기 (아래 반응 기록 참고) → 5화 보류분 게시 여부를 사용자에게 묻기.
 
+### ★ 웹툰 후회물 《네가 나를 사랑하는 동안》 (2026-12-01)
+- 강태준(능글 후회남)·서지은(고양이상 소꿉친구)·강대준·최예린·윤서준. 1화 50컷 콘티+컷별 영어 프롬프트 `scripts/webtoon/ep01-storyboard.md`.
+- 힉스필드 커넥터는 **보기 전용**(그림 생성 불가, 무료 9.63크레딧). 사용자가 힉스필드 웹사이트 Mangaka에서 직접 그리고, 그림을 올리면 여기서 말풍선·대사 편집.
+- 1~5화 콘티(각 50컷) `scripts/webtoon/ep0X-storyboard.md`. 고칠 땐 `scripts/webtoon/src/ep0X.py`(장면)·`build.py`(인물 문장·그림체 한 곳) 수정 후 `python3 build.py`.
+  1 다정함의 유효기간 → 2 먼저 연락하지 않는 애 → 3 보내지 못한 편지(중3 졸업식 편지·아빠 "더 좋아하는 쪽이 진다") → 4 축제의 밤(1화 첫 장면 회수, "이제 아무렇지도 않아", 문 뒤에서 우는 지은)
+  → 5 아무렇지 않다는 거짓말(보류용, 역할 반전·첫눈) → 6화 떡밥 「떠나기 전에」(지은 서울 전학). 사용자: "재밌다, 수정할 건 좀 있음" → 수정 요청 기다리는 중.
+- 캐릭터 시트 확정(2026-12-01, 사용자가 힉스필드로 만듦): `output/webtoon/ref/`(인물별로 자름), 고정법 `scripts/webtoon/character-lock.md`. 콘티 프롬프트는 이 시트에 맞춰 고침(고정 문장 + 컷별 참조 그림 이름).
+  이 클라우드의 그림 모델로는 이 품질이 안 나옴 → 그림은 사용자가 힉스필드에서, 말풍선·세로 이어붙이기·쇼츠 편집은 여기서. 서준·대준 얼굴이 거의 같음 → 대준 다시 뽑기 권함.
+- **2026-12-01 개편(사용자 요청): 300화 장기 연재, 3부(고등 1~100 / 대학·유학·군대 101~200 / 직장 201~300).** 설계도 `scripts/webtoon/series-bible.md`(이름 바꾸기 추천 포함, 사용자가 이름 정하면 일괄 변경).
+  태준은 계속 늦고 더 잘못해야 함(후회가 빠르면 안 됨). 한 화 = 25컷(쇼츠 40~50초). 1~5화 콘티를 느린 호흡으로 다시 씀(1화 오프닝 = 2부 '떠나기 전 마지막 날' 미리보기). 컷별 그림 → 영상 방향이 사용자가 제일 좋아함.
+- 다음: 컷 그림 받기 → 말풍선 넣어 세로 웹툰/쇼츠로.
+
+### ★ 힉스필드 CLI (2026-12-01, 사용자 요청)
+- `npm i -g @higgsfield/cli`(컨테이너마다 다시 설치 필요) + 스킬 9개 `.claude/skills/higgsfield-*`(`npx skills add higgsfield-ai/skills -y -a claude-code`, 내용 확인함).
+- 환경 허용 주소 추가: clerk.higgsfield.ai, fnf-api-gw.higgsfield.ai, fnf.higgsfield.ai, higgsfield.ai.
+- 2026-12-01 로그인 성공, 워크스페이스 3dd88916-0026-4833-b5b2-fdb45d18221d(lite 플랜, 104크레딧) 선택. 로그인 정보는 `~/.config/higgsfield`(컨테이너가 바뀌면 사라짐 → 다시 로그인). 로그인 대기 시간이 짧으니 사용자에게 "바로 붙여 달라"고 말할 것.
+- 허용 주소 추가(12-01): upload.higgsfield.ai(참조 그림 올리기), d8j0ntlcm91z4.cloudfront.net(결과 받기), d2ol7oe51mr4n9.cloudfront.net(올린 그림).
+- 그리기: `higgsfield upload create <png>` → 업로드 ID, `higgsfield generate create gpt_image_2_6 --prompt "..." --quality medium --aspect_ratio 9:16 --image <ID> --wait` → 결과 주소를 curl로 받기.
+  비용(참조 1장 포함): GPT 2.6 low 0.75 / medium 1 / high 1.25, 나노바나나2 1.5, 나노바나나 Pro 2 크레딧. 실패한 작업은 차감 안 됨.
+  업로드 ID(12-01): 태준 bf7dd771-bcf5-4401-b502-3b51bcaaf089, 지은 b7491231-bdde-4d7a-b631-280dbad89e93. 시험 결과 `output/webtoon/hf/ep01_14_gpt.png` — 시트와 거의 같은 얼굴, 아주 좋음.
+- **웹툰 1화 시험판 완성(12-01):** 그림 `output/webtoon/hf/ep01/NN.png`(GPT 2.6 보통, 시트 참조), 말풍선 `…/bubbled/`, 영상 `output/webtoon/ep01.mp4`(56초, 잔잔한 배경음). 약 30크레딧 사용(남은 73).
+  도구: `scripts/webtoon/src/gen_panels.py <화> [컷번호…]`(있는 컷 건너뜀, 번호 주면 다시 그림), `make_episode.py <화> <폰트폴더>`(말풍선: 말=흰 타원, 속마음=연보라 칸, 문자=노란 칸, 자막=위 띠, 'N화 —' 자막=아래 띠; 빈 곳 자동 배치, 편별 POS로 강제 가능).
+  주의: 미래·사복 장면은 문장에 "NOT school uniform"을 꼭 넣기. 물건 컷도 인물이 보이면 {T}를 넣어 참조 붙이기. 그림체 문장에 'single panel' 넣음(칸 쪼개짐 방지).
+- **1화 게시(12-01, 사용자 승인):** 유튜브 https://www.youtube.com/watch?v=jXY2Z6YQEBk · 인스타 https://www.instagram.com/reel/DgZy3VSuiHf/ (post_d83eda2fec666f67). 틱톡은 사용자가 직접(글 `output/webtoon/captions-ep01.md`).
+- **2화 완성(12-01):** 명조체 말풍선(사용자 요청, 2화부터 명조 — make_episode.py GOTHIC_EPS, 글꼴은 `scripts/webtoon/fonts/`), 영상 `output/webtoon/ep02.mp4`(55초), 글 `output/webtoon/captions-ep02.md`. 게시는 사용자 확인 후. 남은 크레딧 48.
+  업로드 ID 추가: 서준 603190f6-…, 대준 f79d86da-…, 예린 e8db370c-… (gen_panels.py UPLOAD). 예린이 지은과 닮게 나옴 → 예린 시트 다시 뽑기 권할 것.
+- **2화 예약(12-01, 사용자 승인):** 유튜브·인스타 12-02 19:45 KST(10:45Z) post_9fd648f9de161898. 틱톡은 사용자가 직접(글 `output/webtoon/captions-ep02.md`). 날짜 지나면 get_post로 확인.
+- **크레딧 아끼기(12-01, 사용자: 월 1달러 요금제라 한 달에 크레딧 고정):** gen_panels 기본 품질 low(0.75, 보통과 차이 거의 없음, HF_QUALITY=medium로 바꿀 수 있음).
+  휴대폰 화면 컷은 편 파일 PHONE={컷:(chat/calendar/lock, 내용)} → `phone_panels.py <화>`가 무료로 그림(gen_panels가 건너뜀, 말풍선 도구는 그 컷의 '(문자)' 줄을 생략).
+- **이야기 시간 맞춤:** 1·2화가 고2 봄(벚꽃)이라 지은 생일을 **4월 25일(토)** 로 바꿈(3·4화). 앞으로 계절 묘사 주의.
+- **3화 완성(12-01):** `output/webtoon/ep03.mp4`(57초), 글 `captions-ep03.md`. 게시는 사용자 확인 후. 4화 휴대폰 컷 5개는 미리 그려 둠. 남은 크레딧 31.5(4화 약 15 필요).
+- **3화 예약(12-01, 사용자 승인):** 유튜브·인스타 12-03 19:45 KST post_596a7ce69072017e.
+- **얼굴 각도(12-01, 사용자: 지은이 오른쪽 각도만 나옴):** 원인은 참조 시트의 큰 얼굴 각도. 지은 참조를 정면+전신 `ref/06_jieun_front.png`(업로드 947e8556-…)로 바꾸고,
+  고정 문장에 "참조는 얼굴만, 각도·자세는 장면대로"를 넣음. 새 화를 쓸 땐 컷마다 각도(front view / facing LEFT / profile / high angle…)를 적을 것.
+- **4화 완성(12-01):** `output/webtoon/ep04.mp4`(54초), 글 `captions-ep04.md`, 틱톡 1~4화 합본 `output/webtoon/webtoon-ep1-4-compilation.mp4`(3분 42초). 4화 게시는 사용자 확인 후. 남은 크레딧 15.76.
+- **안전 구역(12-01, 사용자 피드백 "틱톡 캡션에 말풍선이 가려짐"):** make_episode.py SAFE_TOP 260 / SAFE_BOTTOM 520 / 말풍선 중심 CX=W/2-60(오른쪽 버튼 피함). 예고 띠는 아래 안전선 바로 위. 1·2화 영상 다시 만듦(인스타·유튜브 1화는 옛 배치로 이미 올라감).
+- 로그인: `higgsfield auth login`을 백그라운드로 켜고 `~/higgsfield-auth-*/sign-in.html` 안의 주소를 사용자에게 줌 → 사용자가 로그인 후 오류 화면 주소(localhost:8765/callback?code=…)를 붙여 주면 여기서 curl로 그 주소를 열어 마무리.
+
 ### ★ 새로 넣은 스킬 (2026-11-30, 출처: go.nicksaraev.com/resources 추천 목록)
 - `.claude/skills/remotion` (Remotion 공식 스킬 묶음: React 코드로 움직이는 영상 → "애니메이션 아님" 피드백 해결용. 다음 시험판에 써 보기로 함)
 - `humanizer`(AI 티 지우기, 영어 기준) + `copywriting`(marketingskills 중 하나) → fm-marketing 블로그 틀 7번에 연결.

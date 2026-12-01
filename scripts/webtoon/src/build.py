@@ -1,0 +1,78 @@
+# 웹툰 콘티 만들기: python3 build.py  →  ../epXX-storyboard.md 전부 다시 만듦
+# 인물 생김새·그림체 문장은 여기 한 곳만 고치면 모든 화에 반영된다.
+import importlib.util, glob, os
+
+CH = {
+ "T": ("강태준", "Kang Taejun (18-year-old Korean boy, 186cm, slim and tall, tousled jet-black hair with long bangs falling over his eyes, "
+       "sharp half-lidded dark eyes, pale skin, lazy charming smile, navy school blazer with a gold emblem, white shirt, loosened navy striped tie, gray trousers)", "02_taejun.png"),
+ "J": ("서지은", "Seo Jieun (18-year-old Korean girl, 170cm, very long wavy dark-brown hair with wispy bangs, elegant cat-like upturned eyes, "
+       "pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks)", "06_jieun_front.png"),
+ "D": ("강대준", "Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, "
+       "warm brown eyes, navy school blazer, white shirt, dark tie)", "04_daejun.png"),
+ "Y": ("최예린", "Choi Yerin (18-year-old Korean girl, long straight dark-brown hair parted to one side, small silver hoop earrings, sharp eyes, "
+       "confident playful smile, navy school blazer, burgundy ribbon tie)", "05_yerin.png"),
+ "S": ("윤서준", "Yoon Seojun (18-year-old Korean boy, fluffy messy brown hair with soft bangs, bright friendly eye-smile, navy school blazer, white shirt, dark tie)", "03_seojun.png"),
+ "M": ("지은 엄마", "Jieun's mother (Korean woman in her late 40s, shoulder-length dark hair, kind but tired eyes, cardigan)", None),
+ "F": ("태준 아빠", "Taejun's father (Korean man in his late 40s, black hair with gray streaks, handsome but worn-out face, loose shirt)", None),
+}
+LOCK = ("Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, "
+        "hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone.")
+STYLE = ("Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, "
+         "soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, "
+         "single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.")
+
+HOW = """## 쓰는 법 (힉스필드 웹사이트 Mangaka)
+
+1. 컷마다 적힌 **참조 그림**(`output/webtoon/ref/` 안 파일)을 같이 올린다. 얼굴 고정의 핵심.
+2. 각 컷의 `프롬프트`를 그대로 복사해 붙여 넣는다. 인물 생김새와 그림체 문장은 이미 들어 있다.
+3. 대사는 그림에 넣지 않는다(한글이 깨짐). 그림이 다 나오면 대사·말풍선은 따로 넣는다.
+4. 비율은 세로(9:16). 얼굴이 바뀐 컷은 같은 프롬프트로 다시 뽑는다.
+"""
+
+
+def render(mod, num):
+    fmt = {k: v[1] for k, v in CH.items()}
+    used = set()
+    for c in mod.CUTS:
+        if isinstance(c[0], int):
+            used |= {k for k in CH if "{" + k + "}" in c[4]}
+    L = [f"# 《네가 나를 사랑하는 동안》 {mod.TITLE} — 콘티 ({sum(isinstance(c[0], int) for c in mod.CUTS)}컷)\n",
+         f"장르: 현대 학원 로맨스 · 후회물 · 소꿉친구. 이번 화 핵심: **{mod.CORE}** 엔딩은 다음 화 떡밥.\n"]
+    if getattr(mod, "HOLD", False):
+        L.append("> 보류용: 1~4화 반응을 보고 올린다.\n")
+    L.append(HOW)
+    L.append("## 이번 화 등장인물 고정 문장\n")
+    for k in CH:
+        if k in used:
+            L.append(f"- **{CH[k][0]}**: `{CH[k][1]}`")
+    L.append(f"- **그림체(모든 컷 끝에 붙음)**: `{STYLE}`\n")
+    for c in mod.CUTS:
+        if c[0] == "SEQ":
+            L.append(f"\n## {c[1]}\n"); continue
+        if c[0] == "TITLE":
+            L.append(f"> {c[1]}\n"); continue
+        n, size, desc, line, prompt = c
+        L.append(f"### 컷 {n} · {size}")
+        L.append(f"- 장면: {desc}")
+        for ln in filter(None, line.split("\n")):
+            L.append(f"- 대사: {ln}")
+        refs = [CH[k][2] for k in CH if "{" + k + "}" in prompt and CH[k][2]]
+        if refs:
+            L.append("- 참조 그림: " + ", ".join(refs))
+        head = LOCK + " " if refs else ""
+        L.append(f"- 프롬프트:\n```\n{head}{prompt.format(**fmt)} {STYLE}\n```\n")
+    L.append("\n## 다음 화 떡밥\n")
+    L += [f"- {x}" for x in mod.NEXT]
+    return "\n".join(L) + "\n"
+
+
+here = os.path.dirname(os.path.abspath(__file__))
+for p in sorted(glob.glob(os.path.join(here, "ep*.py"))):
+    num = os.path.basename(p)[2:4]
+    spec = importlib.util.spec_from_file_location("ep", p)
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    nums = [c[0] for c in mod.CUTS if isinstance(c[0], int)]
+    assert nums == list(range(1, len(nums) + 1)), f"{p}: 컷 번호가 어긋남"
+    out = os.path.join(here, "..", f"ep{num}-storyboard.md")
+    open(out, "w").write(render(mod, num))
+    print(out, len(nums), "컷")
