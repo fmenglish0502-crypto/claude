@@ -68,11 +68,11 @@ def wrap(draw, text, font, maxw):
     return lines
 
 
-def calm_spot(img, box_h, taken):
+def calm_spot(img, box_h, taken, bottom_gap=120):
     """그림에서 가장 덜 복잡한 가로 띠(위/가운데/아래)를 고른다."""
     g = np.asarray(img.convert("L").filter(ImageFilter.FIND_EDGES), dtype=np.float32)
     best, by = None, None
-    for y in range(60, H - box_h - 120, 40):
+    for y in range(60, H - box_h - bottom_gap, 40):
         if any(abs(y - t) < box_h + 30 for t in taken):
             continue
         score = g[y:y + box_h, 80:W - 80].mean()
@@ -148,7 +148,8 @@ def make_png(ep, n, lines, fonts, src, dst):
         if forced:
             y = {"top": 200, "mid": 760, "bottom": H - est - 360}[forced] + sum(taken and [est + 20] or [0])
         else:
-            y = calm_spot(img, est, taken)
+            has_next = any(kind(l)[0] == "next" for l in lines)
+            y = calm_spot(img, est, taken, 360 if has_next else 120)
         taken.append(y)
         bubble(img, d, fonts, k, who, text, y, ep)
     img.convert("RGB").save(dst)

@@ -151,6 +151,9 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 - **웹툰 1화 시험판 완성(12-01):** 그림 `output/webtoon/hf/ep01/NN.png`(GPT 2.6 보통, 시트 참조), 말풍선 `…/bubbled/`, 영상 `output/webtoon/ep01.mp4`(56초, 잔잔한 배경음). 약 30크레딧 사용(남은 73).
   도구: `scripts/webtoon/src/gen_panels.py <화> [컷번호…]`(있는 컷 건너뜀, 번호 주면 다시 그림), `make_episode.py <화> <폰트폴더>`(말풍선: 말=흰 타원, 속마음=연보라 칸, 문자=노란 칸, 자막=위 띠, 'N화 —' 자막=아래 띠; 빈 곳 자동 배치, 편별 POS로 강제 가능).
   주의: 미래·사복 장면은 문장에 "NOT school uniform"을 꼭 넣기. 물건 컷도 인물이 보이면 {T}를 넣어 참조 붙이기. 그림체 문장에 'single panel' 넣음(칸 쪼개짐 방지).
+- **1화 게시(12-01, 사용자 승인):** 유튜브 https://www.youtube.com/watch?v=jXY2Z6YQEBk · 인스타 https://www.instagram.com/reel/DgZy3VSuiHf/ (post_d83eda2fec666f67). 틱톡은 사용자가 직접(글 `output/webtoon/captions-ep01.md`).
+- **2화 완성(12-01):** 명조체 말풍선(사용자 요청, 2화부터 명조 — make_episode.py GOTHIC_EPS, 글꼴은 `scripts/webtoon/fonts/`), 영상 `output/webtoon/ep02.mp4`(55초), 글 `output/webtoon/captions-ep02.md`. 게시는 사용자 확인 후. 남은 크레딧 48.
+  업로드 ID 추가: 서준 603190f6-…, 대준 f79d86da-…, 예린 e8db370c-… (gen_panels.py UPLOAD). 예린이 지은과 닮게 나옴 → 예린 시트 다시 뽑기 권할 것.
 - 로그인: `higgsfield auth login`을 백그라운드로 켜고 `~/higgsfield-auth-*/sign-in.html` 안의 주소를 사용자에게 줌 → 사용자가 로그인 후 오류 화면 주소(localhost:8765/callback?code=…)를 붙여 주면 여기서 curl로 그 주소를 열어 마무리.
 
 ### ★ 새로 넣은 스킬 (2026-11-30, 출처: go.nicksaraev.com/resources 추천 목록)
