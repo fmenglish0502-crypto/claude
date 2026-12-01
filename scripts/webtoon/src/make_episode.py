@@ -22,6 +22,10 @@ def font_set(ep, fontdir):
             ImageFont.truetype(os.path.join(fontdir, "NanumMyeongjo-800.ttf"), 48),
             ImageFont.truetype(os.path.join(fontdir, "NanumMyeongjo-800.ttf"), 36))
 FPS = 30
+# 쇼츠·릴스·틱톡 화면에서 글·버튼이 덮는 곳을 피한다
+SAFE_TOP = 260      # 위쪽 탭 메뉴
+SAFE_BOTTOM = 520   # 아래쪽 캡션·계정 이름
+CX = W // 2 - 60    # 말풍선 가운데(오른쪽 버튼 줄 피해서 조금 왼쪽)
 
 
 def load_lines(ep):
@@ -68,43 +72,43 @@ def wrap(draw, text, font, maxw):
     return lines
 
 
-def calm_spot(img, box_h, taken, bottom_gap=120):
+def calm_spot(img, box_h, taken, bottom_gap=SAFE_BOTTOM):
     """그림에서 가장 덜 복잡한 가로 띠(위/가운데/아래)를 고른다."""
     g = np.asarray(img.convert("L").filter(ImageFilter.FIND_EDGES), dtype=np.float32)
     best, by = None, None
-    for y in range(60, H - box_h - bottom_gap, 40):
+    for y in range(SAFE_TOP, H - box_h - bottom_gap, 40):
         if any(abs(y - t) < box_h + 30 for t in taken):
             continue
         score = g[y:y + box_h, 80:W - 80].mean()
         if best is None or score < best:
             best, by = score, y
-    return by if by is not None else 80
+    return by if by is not None else SAFE_TOP
 
 
 def bubble(img, d, fonts, k, who, text, y, ep):
     F, FB, FS = fonts
-    maxw = 760
+    maxw = 680
     lines = wrap(d, text, F if k != "say" else FB, maxw)
     lh = 60
     tw = max(d.textlength(l, font=FB if k == "say" else F) for l in lines)
     bw, bh = int(tw) + 110, lh * len(lines) + 70
-    x = (W - bw) // 2
+    x = CX - bw // 2
     if k == "say":
         d.ellipse([x - 30, y, x + bw + 30, y + bh + 20], fill="white", outline=(30, 30, 40), width=4)
-        tx = W // 2
+        tx = CX
         d.polygon([(tx - 30, y + bh + 8), (tx + 30, y + bh + 8), (tx + 10, y + bh + 70)], fill="white")
         d.line([(tx - 30, y + bh + 10), (tx + 10, y + bh + 70), (tx + 30, y + bh + 10)], fill=(30, 30, 40), width=4)
         d.rectangle([tx - 26, y + bh, tx + 26, y + bh + 12], fill="white")
         d.text((x + bw - 10, y - 6), who, font=FS, fill=(255, 255, 255), stroke_width=4, stroke_fill=(40, 30, 60), anchor="rs")
         for i, l in enumerate(lines):
-            d.text((W // 2, y + 45 + i * lh), l, font=FB, fill=(20, 20, 28), anchor="mt")
+            d.text((CX, y + 45 + i * lh), l, font=FB, fill=(20, 20, 28), anchor="mt")
         return bh + 80
     if k == "think":
         ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
         od.rounded_rectangle([x, y, x + bw, y + bh], 26, fill=(232, 222, 250, 215), outline=(150, 130, 200, 255), width=3)
         img.alpha_composite(ov)
         for i, l in enumerate(lines):
-            d.text((W // 2, y + 35 + i * lh), l, font=F, fill=(60, 40, 100), anchor="mt")
+            d.text((CX, y + 35 + i * lh), l, font=F, fill=(60, 40, 100), anchor="mt")
         return bh + 30
     if k == "text":
         ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
@@ -112,7 +116,7 @@ def bubble(img, d, fonts, k, who, text, y, ep):
         img.alpha_composite(ov)
         d.text((x + 10, y - 10), who, font=FS, fill="white", stroke_width=4, stroke_fill=(30, 30, 30), anchor="ls")
         for i, l in enumerate(lines):
-            d.text((W // 2, y + 35 + i * lh), l, font=F, fill=(30, 30, 30), anchor="mt")
+            d.text((CX, y + 35 + i * lh), l, font=F, fill=(30, 30, 30), anchor="mt")
         return bh + 40
     return 0
 
@@ -122,13 +126,13 @@ def caption(img, d, fonts, text, top=True):
     tw = d.textlength(text, font=FB)
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
     if top:
-        od.rectangle([40, 70, 40 + tw + 60, 160], fill=(15, 10, 25, 190))
+        od.rectangle([40, SAFE_TOP, 40 + tw + 60, SAFE_TOP + 90], fill=(15, 10, 25, 190))
         img.alpha_composite(ov)
-        d.text((70, 115), text, font=FB, fill="white", anchor="lm")
+        d.text((70, SAFE_TOP + 45), text, font=FB, fill="white", anchor="lm")
     else:
-        od.rectangle([0, H - 300, W, H - 150], fill=(15, 10, 25, 200))
+        od.rectangle([0, H - SAFE_BOTTOM - 160, W, H - SAFE_BOTTOM - 20], fill=(15, 10, 25, 200))
         img.alpha_composite(ov)
-        d.text((W // 2, H - 225), text, font=FB, fill=(255, 230, 240), anchor="mm")
+        d.text((W // 2, H - SAFE_BOTTOM - 90), text, font=FB, fill=(255, 230, 240), anchor="mm")
 
 
 def make_png(ep, n, lines, fonts, src, dst):
@@ -144,12 +148,12 @@ def make_png(ep, n, lines, fonts, src, dst):
             caption(img, d, fonts, text, top=True); continue
         if k == "next":
             caption(img, d, fonts, text, top=False); continue
-        est = 60 * max(1, math.ceil(d.textlength(text, font=fonts[0]) / 760)) + 110
+        est = 60 * max(1, math.ceil(d.textlength(text, font=fonts[0]) / 680)) + 110
         if forced:
-            y = {"top": 200, "mid": 760, "bottom": H - est - 360}[forced] + sum(taken and [est + 20] or [0])
+            y = {"top": SAFE_TOP + 120, "mid": 760, "bottom": H - est - SAFE_BOTTOM - 200}[forced] + sum(taken and [est + 20] or [0])
         else:
             has_next = any(kind(l)[0] == "next" for l in lines)
-            y = calm_spot(img, est, taken, 360 if has_next else 120)
+            y = calm_spot(img, est, taken, SAFE_BOTTOM + 190 if has_next else SAFE_BOTTOM)
         taken.append(y)
         bubble(img, d, fonts, k, who, text, y, ep)
     img.convert("RGB").save(dst)

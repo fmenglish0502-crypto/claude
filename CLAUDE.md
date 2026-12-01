@@ -154,6 +154,7 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 - **1화 게시(12-01, 사용자 승인):** 유튜브 https://www.youtube.com/watch?v=jXY2Z6YQEBk · 인스타 https://www.instagram.com/reel/DgZy3VSuiHf/ (post_d83eda2fec666f67). 틱톡은 사용자가 직접(글 `output/webtoon/captions-ep01.md`).
 - **2화 완성(12-01):** 명조체 말풍선(사용자 요청, 2화부터 명조 — make_episode.py GOTHIC_EPS, 글꼴은 `scripts/webtoon/fonts/`), 영상 `output/webtoon/ep02.mp4`(55초), 글 `output/webtoon/captions-ep02.md`. 게시는 사용자 확인 후. 남은 크레딧 48.
   업로드 ID 추가: 서준 603190f6-…, 대준 f79d86da-…, 예린 e8db370c-… (gen_panels.py UPLOAD). 예린이 지은과 닮게 나옴 → 예린 시트 다시 뽑기 권할 것.
+- **안전 구역(12-01, 사용자 피드백 "틱톡 캡션에 말풍선이 가려짐"):** make_episode.py SAFE_TOP 260 / SAFE_BOTTOM 520 / 말풍선 중심 CX=W/2-60(오른쪽 버튼 피함). 예고 띠는 아래 안전선 바로 위. 1·2화 영상 다시 만듦(인스타·유튜브 1화는 옛 배치로 이미 올라감).
 - 로그인: `higgsfield auth login`을 백그라운드로 켜고 `~/higgsfield-auth-*/sign-in.html` 안의 주소를 사용자에게 줌 → 사용자가 로그인 후 오류 화면 주소(localhost:8765/callback?code=…)를 붙여 주면 여기서 curl로 그 주소를 열어 마무리.
 
 ### ★ 새로 넣은 스킬 (2026-11-30, 출처: go.nicksaraev.com/resources 추천 목록)
