@@ -3,24 +3,27 @@
 import importlib.util, glob, os
 
 CH = {
- "T": ("강태준", "Kang Taejun (18-year-old Korean boy, 186cm, lean, messy jet-black hair falling over his forehead, "
-       "sharp elegant eyes, small silver ear piercings, crooked one-sided smile, white school shirt with loosened dark tie, dark navy school blazer)"),
- "J": ("서지은", "Seo Jieun (18-year-old Korean girl, long straight dark-brown hair, elegant cat-like upturned eyes, "
-       "refined face, neat navy school uniform with ribbon tie)"),
- "D": ("강대준", "Kang Daejun (18-year-old Korean boy, tall athletic build, short neat dark-brown hair, clear warm eyes, calm gentle expression, "
-       "navy school uniform with a gray hoodie under the blazer)"),
- "Y": ("최예린", "Choi Yerin (18-year-old Korean girl, long glossy black hair with a side part, sharp expressive eyes, stylish, navy school uniform)"),
- "S": ("윤서준", "Yoon Seojun (18-year-old Korean boy, slightly wavy brown-black hair, soft warm eyes, dry calm expression, navy school uniform)"),
- "M": ("지은 엄마", "Jieun's mother (Korean woman in her late 40s, shoulder-length dark hair, kind but tired eyes, cardigan)"),
- "F": ("태준 아빠", "Taejun's father (Korean man in his late 40s, black hair with gray streaks, handsome but worn-out face, loose shirt)"),
+ "T": ("강태준", "Kang Taejun (18-year-old Korean boy, 186cm, slim and tall, tousled jet-black hair with long bangs falling over his eyes, "
+       "sharp half-lidded dark eyes, pale skin, lazy charming smile, navy school blazer with a gold emblem, white shirt, loosened navy striped tie, gray trousers)", "02_taejun.png"),
+ "J": ("서지은", "Seo Jieun (18-year-old Korean girl, 170cm, very long wavy dark-brown hair with wispy bangs, elegant cat-like upturned eyes, "
+       "pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks)", "01_jieun.png"),
+ "D": ("강대준", "Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, "
+       "warm brown eyes, navy school blazer, white shirt, dark tie)", "04_daejun.png"),
+ "Y": ("최예린", "Choi Yerin (18-year-old Korean girl, long straight dark-brown hair parted to one side, small silver hoop earrings, sharp eyes, "
+       "confident playful smile, navy school blazer, burgundy ribbon tie)", "05_yerin.png"),
+ "S": ("윤서준", "Yoon Seojun (18-year-old Korean boy, fluffy messy brown hair with soft bangs, bright friendly eye-smile, navy school blazer, white shirt, dark tie)", "03_seojun.png"),
+ "M": ("지은 엄마", "Jieun's mother (Korean woman in her late 40s, shoulder-length dark hair, kind but tired eyes, cardigan)", None),
+ "F": ("태준 아빠", "Taejun's father (Korean man in his late 40s, black hair with gray streaks, handsome but worn-out face, loose shirt)", None),
 }
-STYLE = ("Premium Korean vertical romance webtoon, contemporary youth drama manhwa, delicate refined linework, "
-         "cinematic lighting, subtle color gradients, 9:16 vertical panel, consistent character design, "
+LOCK = ("Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, "
+        "hairstyle silhouette, eye shape, skin tone, age impression and school uniform with no changes. Do not redesign anyone.")
+STYLE = ("Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, "
+         "soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, "
          "age-appropriate, no text, no speech bubbles.")
 
 HOW = """## 쓰는 법 (힉스필드 웹사이트 Mangaka)
 
-1. 캐릭터 시트를 먼저 만들고, 확정한 얼굴 그림을 **참조 그림(reference)** 으로 같이 넣는다.
+1. 컷마다 적힌 **참조 그림**(`output/webtoon/ref/` 안 파일)을 같이 올린다. 얼굴 고정의 핵심.
 2. 각 컷의 `프롬프트`를 그대로 복사해 붙여 넣는다. 인물 생김새와 그림체 문장은 이미 들어 있다.
 3. 대사는 그림에 넣지 않는다(한글이 깨짐). 그림이 다 나오면 대사·말풍선은 따로 넣는다.
 4. 비율은 세로(9:16). 얼굴이 바뀐 컷은 같은 프롬프트로 다시 뽑는다.
@@ -53,7 +56,11 @@ def render(mod, num):
         L.append(f"- 장면: {desc}")
         for ln in filter(None, line.split("\n")):
             L.append(f"- 대사: {ln}")
-        L.append(f"- 프롬프트:\n```\n{prompt.format(**fmt)} {STYLE}\n```\n")
+        refs = [CH[k][2] for k in CH if "{" + k + "}" in prompt and CH[k][2]]
+        if refs:
+            L.append("- 참조 그림: " + ", ".join(refs))
+        head = LOCK + " " if refs else ""
+        L.append(f"- 프롬프트:\n```\n{head}{prompt.format(**fmt)} {STYLE}\n```\n")
     L.append("\n## 다음 화 떡밥\n")
     L += [f"- {x}" for x in mod.NEXT]
     return "\n".join(L) + "\n"
