@@ -144,6 +144,10 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 - `npm i -g @higgsfield/cli`(컨테이너마다 다시 설치 필요) + 스킬 9개 `.claude/skills/higgsfield-*`(`npx skills add higgsfield-ai/skills -y -a claude-code`, 내용 확인함).
 - 환경 허용 주소 추가: clerk.higgsfield.ai, fnf-api-gw.higgsfield.ai, fnf.higgsfield.ai, higgsfield.ai.
 - 2026-12-01 로그인 성공, 워크스페이스 3dd88916-0026-4833-b5b2-fdb45d18221d(lite 플랜, 104크레딧) 선택. 로그인 정보는 `~/.config/higgsfield`(컨테이너가 바뀌면 사라짐 → 다시 로그인). 로그인 대기 시간이 짧으니 사용자에게 "바로 붙여 달라"고 말할 것.
+- 허용 주소 추가(12-01): upload.higgsfield.ai(참조 그림 올리기), d8j0ntlcm91z4.cloudfront.net(결과 받기), d2ol7oe51mr4n9.cloudfront.net(올린 그림).
+- 그리기: `higgsfield upload create <png>` → 업로드 ID, `higgsfield generate create gpt_image_2_6 --prompt "..." --quality medium --aspect_ratio 9:16 --image <ID> --wait` → 결과 주소를 curl로 받기.
+  비용(참조 1장 포함): GPT 2.6 low 0.75 / medium 1 / high 1.25, 나노바나나2 1.5, 나노바나나 Pro 2 크레딧. 실패한 작업은 차감 안 됨.
+  업로드 ID(12-01): 태준 bf7dd771-bcf5-4401-b502-3b51bcaaf089, 지은 b7491231-bdde-4d7a-b631-280dbad89e93. 시험 결과 `output/webtoon/hf/ep01_14_gpt.png` — 시트와 거의 같은 얼굴, 아주 좋음.
 - 로그인: `higgsfield auth login`을 백그라운드로 켜고 `~/higgsfield-auth-*/sign-in.html` 안의 주소를 사용자에게 줌 → 사용자가 로그인 후 오류 화면 주소(localhost:8765/callback?code=…)를 붙여 주면 여기서 curl로 그 주소를 열어 마무리.
 
 ### ★ 새로 넣은 스킬 (2026-11-30, 출처: go.nicksaraev.com/resources 추천 목록)
