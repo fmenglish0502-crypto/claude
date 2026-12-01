@@ -6,7 +6,7 @@ CH = {
  "T": ("강태준", "Kang Taejun (18-year-old Korean boy, 186cm, slim and tall, tousled jet-black hair with long bangs falling over his eyes, "
        "sharp half-lidded dark eyes, pale skin, lazy charming smile, navy school blazer with a gold emblem, white shirt, loosened navy striped tie, gray trousers)", "02_taejun.png"),
  "J": ("서지은", "Seo Jieun (18-year-old Korean girl, 170cm, very long wavy dark-brown hair with wispy bangs, elegant cat-like upturned eyes, "
-       "pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks)", "01_jieun.png"),
+       "pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks)", "06_jieun_front.png"),
  "D": ("강대준", "Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, "
        "warm brown eyes, navy school blazer, white shirt, dark tie)", "04_daejun.png"),
  "Y": ("최예린", "Choi Yerin (18-year-old Korean girl, long straight dark-brown hair parted to one side, small silver hoop earrings, sharp eyes, "
@@ -16,7 +16,7 @@ CH = {
  "F": ("태준 아빠", "Taejun's father (Korean man in his late 40s, black hair with gray streaks, handsome but worn-out face, loose shirt)", None),
 }
 LOCK = ("Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, "
-        "hairstyle silhouette, eye shape and skin tone with no changes. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone.")
+        "hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone.")
 STYLE = ("Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, "
          "soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, "
          "single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.")

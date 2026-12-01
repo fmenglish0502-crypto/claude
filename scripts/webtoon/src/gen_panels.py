@@ -12,6 +12,7 @@ UPLOAD = {
     "03_seojun.png": "603190f6-ba5b-42d5-b11d-63f79684ffb0",
     "04_daejun.png": "f79d86da-1e9b-472b-adae-c13b9073f4c4",
     "05_yerin.png": "e8db370c-3254-4640-983c-8be5fec06187",
+    "06_jieun_front.png": "947e8556-1207-4765-bf3f-eec67e0b34cb",
 }
 MODEL = "gpt_image_2_6"
 QUALITY = os.environ.get("HF_QUALITY", "low")  # 크레딧 아끼기: low 0.75 / medium 1

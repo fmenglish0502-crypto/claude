@@ -159,6 +159,10 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
   휴대폰 화면 컷은 편 파일 PHONE={컷:(chat/calendar/lock, 내용)} → `phone_panels.py <화>`가 무료로 그림(gen_panels가 건너뜀, 말풍선 도구는 그 컷의 '(문자)' 줄을 생략).
 - **이야기 시간 맞춤:** 1·2화가 고2 봄(벚꽃)이라 지은 생일을 **4월 25일(토)** 로 바꿈(3·4화). 앞으로 계절 묘사 주의.
 - **3화 완성(12-01):** `output/webtoon/ep03.mp4`(57초), 글 `captions-ep03.md`. 게시는 사용자 확인 후. 4화 휴대폰 컷 5개는 미리 그려 둠. 남은 크레딧 31.5(4화 약 15 필요).
+- **3화 예약(12-01, 사용자 승인):** 유튜브·인스타 12-03 19:45 KST post_596a7ce69072017e.
+- **얼굴 각도(12-01, 사용자: 지은이 오른쪽 각도만 나옴):** 원인은 참조 시트의 큰 얼굴 각도. 지은 참조를 정면+전신 `ref/06_jieun_front.png`(업로드 947e8556-…)로 바꾸고,
+  고정 문장에 "참조는 얼굴만, 각도·자세는 장면대로"를 넣음. 새 화를 쓸 땐 컷마다 각도(front view / facing LEFT / profile / high angle…)를 적을 것.
+- **4화 완성(12-01):** `output/webtoon/ep04.mp4`(54초), 글 `captions-ep04.md`, 틱톡 1~4화 합본 `output/webtoon/webtoon-ep1-4-compilation.mp4`(3분 42초). 4화 게시는 사용자 확인 후. 남은 크레딧 15.76.
 - **안전 구역(12-01, 사용자 피드백 "틱톡 캡션에 말풍선이 가려짐"):** make_episode.py SAFE_TOP 260 / SAFE_BOTTOM 520 / 말풍선 중심 CX=W/2-60(오른쪽 버튼 피함). 예고 띠는 아래 안전선 바로 위. 1·2화 영상 다시 만듦(인스타·유튜브 1화는 옛 배치로 이미 올라감).
 - 로그인: `higgsfield auth login`을 백그라운드로 켜고 `~/higgsfield-auth-*/sign-in.html` 안의 주소를 사용자에게 줌 → 사용자가 로그인 후 오류 화면 주소(localhost:8765/callback?code=…)를 붙여 주면 여기서 curl로 그 주소를 열어 마무리.
 
