@@ -52,6 +52,10 @@ if __name__ == "__main__":
     jobs = []
     from phone_panels import phone_cuts
     skip = set(phone_cuts(ep))  # 휴대폰 화면 컷은 phone_panels.py가 그림
+    import importlib.util as iu
+    sp = iu.spec_from_file_location("e", os.path.join(os.path.dirname(os.path.abspath(__file__)), f"ep{ep}.py"))
+    em = iu.module_from_spec(sp); sp.loader.exec_module(em)
+    skip |= set(getattr(em, "NO_AI", set()))  # 다시 쓰거나 확대로 만드는 컷
     for n, refs, prompt in cuts(ep):
         if n in skip:
             continue

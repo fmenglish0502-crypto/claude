@@ -163,6 +163,8 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 - **얼굴 각도(12-01, 사용자: 지은이 오른쪽 각도만 나옴):** 원인은 참조 시트의 큰 얼굴 각도. 지은 참조를 정면+전신 `ref/06_jieun_front.png`(업로드 947e8556-…)로 바꾸고,
   고정 문장에 "참조는 얼굴만, 각도·자세는 장면대로"를 넣음. 새 화를 쓸 땐 컷마다 각도(front view / facing LEFT / profile / high angle…)를 적을 것.
 - **4화 완성(12-01):** `output/webtoon/ep04.mp4`(54초), 글 `captions-ep04.md`, 틱톡 1~4화 합본 `output/webtoon/webtoon-ep1-4-compilation.mp4`(3분 42초). 4화 게시는 사용자 확인 후. 남은 크레딧 15.76.
+- **5화(보류용) 완성(12-01):** `output/webtoon/ep05.mp4`(59초), 글 `captions-ep05.md`. 1~4화 반응 보고 게시. AI 19컷 + 휴대폰 2컷 + 다시 쓰기 1컷(4화 23) + 확대 3컷(4←3, 9←8, 19←17).
+  편 파일에 EXTRA={컷: 덧붙일 영어 문장}(사복·각도), NO_AI={컷…}(AI로 안 그리는 컷) 쓸 수 있음. **남은 크레딧 1.51 → 다음 충전(약 한 달 뒤)까지 새 그림 불가.**
 - **안전 구역(12-01, 사용자 피드백 "틱톡 캡션에 말풍선이 가려짐"):** make_episode.py SAFE_TOP 260 / SAFE_BOTTOM 520 / 말풍선 중심 CX=W/2-60(오른쪽 버튼 피함). 예고 띠는 아래 안전선 바로 위. 1·2화 영상 다시 만듦(인스타·유튜브 1화는 옛 배치로 이미 올라감).
 - 로그인: `higgsfield auth login`을 백그라운드로 켜고 `~/higgsfield-auth-*/sign-in.html` 안의 주소를 사용자에게 줌 → 사용자가 로그인 후 오류 화면 주소(localhost:8765/callback?code=…)를 붙여 주면 여기서 curl로 그 주소를 열어 마무리.
 

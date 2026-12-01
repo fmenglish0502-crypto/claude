@@ -56,11 +56,12 @@ def render(mod, num):
         L.append(f"- 장면: {desc}")
         for ln in filter(None, line.split("\n")):
             L.append(f"- 대사: {ln}")
-        refs = [CH[k][2] for k in CH if "{" + k + "}" in prompt and CH[k][2]]
+        refs = [CH[k][2] for k in CH if "{" + k + "}" in prompt + getattr(mod, "EXTRA", {}).get(n, "") and CH[k][2]]
         if refs:
             L.append("- 참조 그림: " + ", ".join(refs))
         head = LOCK + " " if refs else ""
-        L.append(f"- 프롬프트:\n```\n{head}{prompt.format(**fmt)} {STYLE}\n```\n")
+        extra = getattr(mod, "EXTRA", {}).get(n, "")
+        L.append(f"- 프롬프트:\n```\n{head}{prompt.format(**fmt)}{extra} {STYLE}\n```\n")
     L.append("\n## 다음 화 떡밥\n")
     L += [f"- {x}" for x in mod.NEXT]
     return "\n".join(L) + "\n"
