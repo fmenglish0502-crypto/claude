@@ -7,7 +7,7 @@ NEXT = [
 CUTS = [
  ("SEQ", "① 생일 아침"),
  (1, "중간", "토요일 아침. 지은이 거울 앞에서 머리를 묶었다 푼다.",
-  "자막: 11월 28일, 토요일.", "Saturday morning, {J} in front of a bedroom mirror trying different hairstyles, a little nervous, soft morning light, casual weekend clothes."),
+  "자막: 4월 25일, 토요일.", "Saturday morning, {J} in front of a bedroom mirror trying different hairstyles, a little nervous, soft morning light, casual weekend clothes."),
  (2, "클로즈업", "휴대폰 알림: 엄마, 예린, 반 친구들의 생일 축하. 태준 이름은 없다.",
   "", "Close-up of a phone screen filling with birthday messages and cake emojis, a girl's thumb scrolling, searching for one particular name, soft light."),
  (3, "클로즈업", "지은, 웃으며 휴대폰을 내려놓는다.",
@@ -61,3 +61,12 @@ CUTS = [
  (25, "클로즈업", "새벽, 태준 휴대폰에 마지막 서준 메시지 미리보기: '오늘 지은이 생일이었다, 이 새끼야'.",
   "서준(문자): 오늘 지은이 생일이었다.\n자막: 5화 — 「젤리 하나」", "Close-up of a glowing lock-screen notification on a phone in a dark room at dawn, a sleeping boy's hand beside it, ominous blue light."),
 ]
+
+# 휴대폰 화면 컷은 그림 AI 대신 phone_panels.py로 직접 그림(크레딧 0)
+PHONE = {
+ 2: ("lock", {"time": "8:03", "date": "4월 25일 토요일", "notes": [("엄마", "우리 딸 생일 축하해 ♥"), ("최예린", "서지은 생일 축하해!!! 오늘 주인공"), ("2학년 3반", "지은아 생일 축하해~ (12명)")]}),
+ 6: ("lock", {"time": "7:05", "date": "4월 25일 토요일", "notes": [("서지은", "부재중 전화 1통")], "dim": True}),
+ 9: ("chat", {"name": "강태준", "msgs": [("R", "어디야?"), ("R", "나 편의점 앞이야"), ("R", "태준아?")]}),
+ 20: ("chat", {"name": "강태준", "msgs": [("R", "어디야?"), ("R", "나 편의점 앞이야"), ("R", "태준아?"), ("L", "아 맞다 7시ㅋㅋ 미안 깜빡함. 내일 맛있는 거 사줄게~")]}),
+ 25: ("lock", {"time": "5:48", "date": "4월 26일 일요일", "notes": [("윤서준", "오늘 지은이 생일이었다."), ("윤서준", "부재중 전화 5통")], "dim": True}),
+}

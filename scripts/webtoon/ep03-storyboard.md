@@ -162,7 +162,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 - 참조 그림: 02_taejun.png, 01_jieun.png
 - 프롬프트:
 ```
-Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. After school, Seo Jieun (18-year-old Korean girl, 170cm, very long wavy dark-brown hair with wispy bangs, elegant cat-like upturned eyes, pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks) speaking to Kang Taejun (18-year-old Korean boy, 186cm, slim and tall, tousled jet-black hair with long bangs falling over his eyes, sharp half-lidded dark eyes, pale skin, lazy charming smile, navy school blazer with a gold emblem, white shirt, loosened navy striped tie, gray trousers) on the street, hands clasped behind her back, nervous, autumn ginkgo trees, golden light. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. After school, Seo Jieun (18-year-old Korean girl, 170cm, very long wavy dark-brown hair with wispy bangs, elegant cat-like upturned eyes, pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks) speaking to Kang Taejun (18-year-old Korean boy, 186cm, slim and tall, tousled jet-black hair with long bangs falling over his eyes, sharp half-lidded dark eyes, pale skin, lazy charming smile, navy school blazer with a gold emblem, white shirt, loosened navy striped tie, gray trousers) on the street, hands clasped behind her back, nervous, spring street lined with cherry blossom trees, petals falling, golden light. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 17 · 중간
@@ -175,7 +175,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ```
 
 ### 컷 18 · 클로즈업
-- 장면: 지은 휴대폰 달력: '11/28 토 ♡'.
+- 장면: 지은 휴대폰 달력: '4/25 토 ♡'.
 - 대사: 지은(속마음): 무슨 날인지는 말 안 할 거야. 기억해 주면 좋겠으니까.
 - 프롬프트:
 ```
@@ -249,5 +249,5 @@ Close-up of a phone placed face down on a bed, the edge of a new message notific
 
 ## 다음 화 떡밥
 
-- 토요일, 11월 28일. 지은의 생일. 태준은 소희와 영화를 보러 간다. 지은은 7시 편의점 앞에서 기다린다.
+- 토요일, 4월 25일. 지은의 생일. 태준은 소희와 영화를 보러 간다. 지은은 7시 편의점 앞에서 기다린다.
 - 4화 「7시, 편의점 앞」

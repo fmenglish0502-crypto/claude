@@ -155,6 +155,10 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 - **2화 완성(12-01):** 명조체 말풍선(사용자 요청, 2화부터 명조 — make_episode.py GOTHIC_EPS, 글꼴은 `scripts/webtoon/fonts/`), 영상 `output/webtoon/ep02.mp4`(55초), 글 `output/webtoon/captions-ep02.md`. 게시는 사용자 확인 후. 남은 크레딧 48.
   업로드 ID 추가: 서준 603190f6-…, 대준 f79d86da-…, 예린 e8db370c-… (gen_panels.py UPLOAD). 예린이 지은과 닮게 나옴 → 예린 시트 다시 뽑기 권할 것.
 - **2화 예약(12-01, 사용자 승인):** 유튜브·인스타 12-02 19:45 KST(10:45Z) post_9fd648f9de161898. 틱톡은 사용자가 직접(글 `output/webtoon/captions-ep02.md`). 날짜 지나면 get_post로 확인.
+- **크레딧 아끼기(12-01, 사용자: 월 1달러 요금제라 한 달에 크레딧 고정):** gen_panels 기본 품질 low(0.75, 보통과 차이 거의 없음, HF_QUALITY=medium로 바꿀 수 있음).
+  휴대폰 화면 컷은 편 파일 PHONE={컷:(chat/calendar/lock, 내용)} → `phone_panels.py <화>`가 무료로 그림(gen_panels가 건너뜀, 말풍선 도구는 그 컷의 '(문자)' 줄을 생략).
+- **이야기 시간 맞춤:** 1·2화가 고2 봄(벚꽃)이라 지은 생일을 **4월 25일(토)** 로 바꿈(3·4화). 앞으로 계절 묘사 주의.
+- **3화 완성(12-01):** `output/webtoon/ep03.mp4`(57초), 글 `captions-ep03.md`. 게시는 사용자 확인 후. 4화 휴대폰 컷 5개는 미리 그려 둠. 남은 크레딧 31.5(4화 약 15 필요).
 - **안전 구역(12-01, 사용자 피드백 "틱톡 캡션에 말풍선이 가려짐"):** make_episode.py SAFE_TOP 260 / SAFE_BOTTOM 520 / 말풍선 중심 CX=W/2-60(오른쪽 버튼 피함). 예고 띠는 아래 안전선 바로 위. 1·2화 영상 다시 만듦(인스타·유튜브 1화는 옛 배치로 이미 올라감).
 - 로그인: `higgsfield auth login`을 백그라운드로 켜고 `~/higgsfield-auth-*/sign-in.html` 안의 주소를 사용자에게 줌 → 사용자가 로그인 후 오류 화면 주소(localhost:8765/callback?code=…)를 붙여 주면 여기서 curl로 그 주소를 열어 마무리.
 

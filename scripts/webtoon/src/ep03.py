@@ -1,7 +1,7 @@
 TITLE = "3화 — 「우산을 기억하는 사람」"
 CORE = "지은을 기억하는 전학생 대준. 태준은 신경 안 쓰는 척하면서, 지은 생일날 다른 여자와 약속을 잡는다."
 NEXT = [
- "토요일, 11월 28일. 지은의 생일. 태준은 소희와 영화를 보러 간다. 지은은 7시 편의점 앞에서 기다린다.",
+ "토요일, 4월 25일. 지은의 생일. 태준은 소희와 영화를 보러 간다. 지은은 7시 편의점 앞에서 기다린다.",
  "4화 「7시, 편의점 앞」",
 ]
 CUTS = [
@@ -39,10 +39,10 @@ CUTS = [
   "", "Close-up of {J}'s eyes as the small spark of hope fades out, her face becoming still, cool light."),
  ("SEQ", "③ 생일 약속"),
  (16, "중간", "하교길. 지은이 용기 내 말을 꺼낸다.",
-  "지은: 태준아, 토요일에… 저녁 7시. 정류장 앞 편의점.", "After school, {J} speaking to {T} on the street, hands clasped behind her back, nervous, autumn ginkgo trees, golden light."),
+  "지은: 태준아, 토요일에… 저녁 7시. 정류장 앞 편의점.", "After school, {J} speaking to {T} on the street, hands clasped behind her back, nervous, spring street lined with cherry blossom trees, petals falling, golden light."),
  (17, "중간", "태준이 휴대폰을 보며 건성으로 대답.",
   "태준: 어어, 7시. 알지.", "{T} looking at his phone while answering lazily, not looking at her, golden afternoon light."),
- (18, "클로즈업", "지은 휴대폰 달력: '11/28 토 ♡'.",
+ (18, "클로즈업", "지은 휴대폰 달력: '4/25 토 ♡'.",
   "지은(속마음): 무슨 날인지는 말 안 할 거야. 기억해 주면 좋겠으니까.", "Close-up of a smartphone calendar screen in a girl's hand with a birthday heart mark on a Saturday, soft pink glow."),
  ("SEQ", "④ 같은 날, 다른 약속"),
  (19, "전체", "그날 밤 태준 방. 메시지 알림.",
@@ -61,3 +61,11 @@ CUTS = [
  (25, "클로즈업", "태준 휴대폰에 서준 메시지 미리보기. 태준은 보지 않고 휴대폰을 엎어 둔다.",
   "자막: 4화 — 「7시, 편의점 앞」", "Close-up of a phone placed face down on a bed, the edge of a new message notification glowing underneath, a boy's hand turning away, dark room, ominous."),
 ]
+
+# 휴대폰 화면 컷은 그림 AI 대신 phone_panels.py로 직접 그림(크레딧 0)
+PHONE = {
+ 18: ("calendar", {"month": 4, "day": 25, "start_wday": 3, "days": 30, "label": "토"}),
+ 20: ("chat", {"name": "소희♡", "msgs": [("L", "태준아 뭐해?"), ("L", "토요일 저녁 영화 콜? 7시 거♡")]}),
+ 22: ("chat", {"name": "소희♡", "msgs": [("L", "태준아 뭐해?"), ("L", "토요일 저녁 영화 콜? 7시 거♡"), ("R", "콜ㅋㅋ")]}),
+ 25: ("lock", {"time": "1:12", "date": "4월 23일 목요일", "notes": [("윤서준", "…야, 토요일이 며칠인지 알고 이러냐?"), ("윤서준", "부재중 전화 3통")], "dim": True}),
+}

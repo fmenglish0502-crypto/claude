@@ -13,7 +13,8 @@ UPLOAD = {
     "04_daejun.png": "f79d86da-1e9b-472b-adae-c13b9073f4c4",
     "05_yerin.png": "e8db370c-3254-4640-983c-8be5fec06187",
 }
-MODEL, QUALITY = "gpt_image_2_6", "medium"
+MODEL = "gpt_image_2_6"
+QUALITY = os.environ.get("HF_QUALITY", "low")  # 크레딧 아끼기: low 0.75 / medium 1
 
 
 def cuts(ep):
@@ -48,7 +49,11 @@ if __name__ == "__main__":
     d = os.path.join(ROOT, "output/webtoon/hf", f"ep{ep}")
     os.makedirs(d, exist_ok=True)
     jobs = []
+    from phone_panels import phone_cuts
+    skip = set(phone_cuts(ep))  # 휴대폰 화면 컷은 phone_panels.py가 그림
     for n, refs, prompt in cuts(ep):
+        if n in skip:
+            continue
         out = os.path.join(d, f"{n:02d}.png")
         if only and n not in only:
             continue

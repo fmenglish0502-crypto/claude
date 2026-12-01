@@ -140,6 +140,8 @@ def make_png(ep, n, lines, fonts, src, dst):
     d = ImageDraw.Draw(img)
     taken = []
     forced = POS.get(ep, {}).get(n)
+    from phone_panels import phone_cuts
+    on_phone = n in phone_cuts(ep)  # 문자 내용이 이미 화면에 있음
     for line in lines:
         if ep not in GOTHIC_EPS:  # 명조 글꼴에 「」가 없어서 바꿔 씀
             line = line.replace("「", "“").replace("」", "”")
@@ -148,6 +150,8 @@ def make_png(ep, n, lines, fonts, src, dst):
             caption(img, d, fonts, text, top=True); continue
         if k == "next":
             caption(img, d, fonts, text, top=False); continue
+        if k == "text" and on_phone:
+            continue
         est = 60 * max(1, math.ceil(d.textlength(text, font=fonts[0]) / 680)) + 110
         if forced:
             y = {"top": SAFE_TOP + 120, "mid": 760, "bottom": H - est - SAFE_BOTTOM - 200}[forced] + sum(taken and [est + 20] or [0])
