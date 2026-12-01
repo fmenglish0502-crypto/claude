@@ -16,10 +16,10 @@ CH = {
  "F": ("태준 아빠", "Taejun's father (Korean man in his late 40s, black hair with gray streaks, handsome but worn-out face, loose shirt)", None),
 }
 LOCK = ("Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, "
-        "hairstyle silhouette, eye shape, skin tone, age impression and school uniform with no changes. Do not redesign anyone.")
+        "hairstyle silhouette, eye shape and skin tone with no changes. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone.")
 STYLE = ("Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, "
          "soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, "
-         "age-appropriate, no text, no speech bubbles.")
+         "single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.")
 
 HOW = """## 쓰는 법 (힉스필드 웹사이트 Mangaka)
 

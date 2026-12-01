@@ -148,6 +148,9 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 - 그리기: `higgsfield upload create <png>` → 업로드 ID, `higgsfield generate create gpt_image_2_6 --prompt "..." --quality medium --aspect_ratio 9:16 --image <ID> --wait` → 결과 주소를 curl로 받기.
   비용(참조 1장 포함): GPT 2.6 low 0.75 / medium 1 / high 1.25, 나노바나나2 1.5, 나노바나나 Pro 2 크레딧. 실패한 작업은 차감 안 됨.
   업로드 ID(12-01): 태준 bf7dd771-bcf5-4401-b502-3b51bcaaf089, 지은 b7491231-bdde-4d7a-b631-280dbad89e93. 시험 결과 `output/webtoon/hf/ep01_14_gpt.png` — 시트와 거의 같은 얼굴, 아주 좋음.
+- **웹툰 1화 시험판 완성(12-01):** 그림 `output/webtoon/hf/ep01/NN.png`(GPT 2.6 보통, 시트 참조), 말풍선 `…/bubbled/`, 영상 `output/webtoon/ep01.mp4`(56초, 잔잔한 배경음). 약 30크레딧 사용(남은 73).
+  도구: `scripts/webtoon/src/gen_panels.py <화> [컷번호…]`(있는 컷 건너뜀, 번호 주면 다시 그림), `make_episode.py <화> <폰트폴더>`(말풍선: 말=흰 타원, 속마음=연보라 칸, 문자=노란 칸, 자막=위 띠, 'N화 —' 자막=아래 띠; 빈 곳 자동 배치, 편별 POS로 강제 가능).
+  주의: 미래·사복 장면은 문장에 "NOT school uniform"을 꼭 넣기. 물건 컷도 인물이 보이면 {T}를 넣어 참조 붙이기. 그림체 문장에 'single panel' 넣음(칸 쪼개짐 방지).
 - 로그인: `higgsfield auth login`을 백그라운드로 켜고 `~/higgsfield-auth-*/sign-in.html` 안의 주소를 사용자에게 줌 → 사용자가 로그인 후 오류 화면 주소(localhost:8765/callback?code=…)를 붙여 주면 여기서 curl로 그 주소를 열어 마무리.
 
 ### ★ 새로 넣은 스킬 (2026-11-30, 출처: go.nicksaraev.com/resources 추천 목록)
