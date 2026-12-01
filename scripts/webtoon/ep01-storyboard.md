@@ -1,15 +1,15 @@
-# 《네가 나를 사랑하는 동안》 1화 콘티 (50컷)
+# 《네가 나를 사랑하는 동안》 1화 — 「다정함의 유효기간」 — 콘티 (50컷)
 
-장르: 현대 학원 로맨스 · 후회물 · 소꿉친구. 1화 핵심: **태준은 다정하지만 끝내 마음은 주지 않고, 지은이 먼저 그만둔다.** 엔딩은 2화 떡밥.
+장르: 현대 학원 로맨스 · 후회물 · 소꿉친구. 이번 화 핵심: **태준은 다정하지만 끝내 마음은 주지 않고, 지은이 먼저 그만둔다.** 엔딩은 다음 화 떡밥.
 
 ## 쓰는 법 (힉스필드 웹사이트 Mangaka)
 
 1. 캐릭터 시트를 먼저 만들고, 확정한 얼굴 그림을 **참조 그림(reference)** 으로 같이 넣는다.
 2. 각 컷의 `프롬프트`를 그대로 복사해 붙여 넣는다. 인물 생김새와 그림체 문장은 이미 들어 있다.
-3. 대사는 그림에 넣지 않는다(한글이 깨짐). 그림이 다 나오면 대사·말풍선은 여기서 넣는다.
+3. 대사는 그림에 넣지 않는다(한글이 깨짐). 그림이 다 나오면 대사·말풍선은 따로 넣는다.
 4. 비율은 세로(9:16). 얼굴이 바뀐 컷은 같은 프롬프트로 다시 뽑는다.
 
-## 등장인물 고정 문장
+## 이번 화 등장인물 고정 문장
 
 - **강태준**: `Kang Taejun (18-year-old Korean boy, 186cm, lean, messy jet-black hair falling over his forehead, sharp elegant eyes, small silver ear piercings, crooked one-sided smile, white school shirt with loosened dark tie, dark navy school blazer)`
 - **서지은**: `Seo Jieun (18-year-old Korean girl, long straight dark-brown hair, elegant cat-like upturned eyes, refined face, neat navy school uniform with ribbon tie)`
@@ -430,7 +430,7 @@ Next morning, Kang Taejun (18-year-old Korean boy, 186cm, lean, messy jet-black 
 ```
 
 
-## 2화 예고 (다음 화 떡밥)
+## 다음 화 떡밥
 
 - 늘 먼저 연락하던 지은이 연락하지 않는다. 태준은 '내일이면 또 오겠지' 하다가 사흘째 처음으로 먼저 문자를 보낸다. 답장은 '응.' 한 글자.
 - 대준이 지은 반으로 전학 온 이유? 서준만 알고 있는 태준의 비밀(사랑을 피하는 이유)은?
