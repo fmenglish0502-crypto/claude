@@ -140,6 +140,11 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
   태준은 계속 늦고 더 잘못해야 함(후회가 빠르면 안 됨). 한 화 = 25컷(쇼츠 40~50초). 1~5화 콘티를 느린 호흡으로 다시 씀(1화 오프닝 = 2부 '떠나기 전 마지막 날' 미리보기). 컷별 그림 → 영상 방향이 사용자가 제일 좋아함.
 - 다음: 컷 그림 받기 → 말풍선 넣어 세로 웹툰/쇼츠로.
 
+### ★ 힉스필드 CLI (2026-12-01, 사용자 요청)
+- `npm i -g @higgsfield/cli`(컨테이너마다 다시 설치 필요) + 스킬 9개 `.claude/skills/higgsfield-*`(`npx skills add higgsfield-ai/skills -y -a claude-code`, 내용 확인함).
+- 환경 허용 주소 추가: clerk.higgsfield.ai, fnf-api-gw.higgsfield.ai, fnf.higgsfield.ai, higgsfield.ai.
+- 로그인: `higgsfield auth login`을 백그라운드로 켜고 `~/higgsfield-auth-*/sign-in.html` 안의 주소를 사용자에게 줌 → 사용자가 로그인 후 오류 화면 주소(localhost:8765/callback?code=…)를 붙여 주면 여기서 curl로 그 주소를 열어 마무리.
+
 ### ★ 새로 넣은 스킬 (2026-11-30, 출처: go.nicksaraev.com/resources 추천 목록)
 - `.claude/skills/remotion` (Remotion 공식 스킬 묶음: React 코드로 움직이는 영상 → "애니메이션 아님" 피드백 해결용. 다음 시험판에 써 보기로 함)
 - `humanizer`(AI 티 지우기, 영어 기준) + `copywriting`(marketingskills 중 하나) → fm-marketing 블로그 틀 7번에 연결.
