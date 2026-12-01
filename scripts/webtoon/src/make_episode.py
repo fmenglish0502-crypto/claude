@@ -1,5 +1,5 @@
 # 그림(output/webtoon/hf/epNN/NN.png)에 말풍선을 얹고 쇼츠 영상으로 이어 붙인다.
-#   python3 make_episode.py 01 <폰트폴더>            → 말풍선 그림 + 영상
+#   python3 make_episode.py 01                      → 말풍선 그림 + 영상 (글꼴은 scripts/webtoon/fonts)
 #   python3 make_episode.py 01 <폰트폴더> --only-png → 말풍선 그림만
 # 결과: output/webtoon/hf/ep01/bubbled/NN.png, output/webtoon/ep01.mp4
 # 말풍선 자리를 직접 정하려면 POS에 {컷번호: "top"/"mid"/"bottom"} 을 적는다(편마다 아래 POS 사전).
@@ -10,6 +10,17 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 W, H = 1080, 1920
 POS = {"01": {}}
+GOTHIC_EPS = {"01"}  # 1화만 고딕, 2화부터 명조
+
+
+def font_set(ep, fontdir):
+    if ep in GOTHIC_EPS:
+        return (ImageFont.truetype(os.path.join(fontdir, "NanumGothic.ttf"), 44),
+                ImageFont.truetype(os.path.join(fontdir, "NanumGothicExtraBold.ttf"), 46),
+                ImageFont.truetype(os.path.join(fontdir, "NanumGothicBold.ttf"), 36))
+    return (ImageFont.truetype(os.path.join(fontdir, "NanumMyeongjo-700.ttf"), 46),
+            ImageFont.truetype(os.path.join(fontdir, "NanumMyeongjo-800.ttf"), 48),
+            ImageFont.truetype(os.path.join(fontdir, "NanumMyeongjo-800.ttf"), 36))
 FPS = 30
 
 
@@ -126,6 +137,8 @@ def make_png(ep, n, lines, fonts, src, dst):
     taken = []
     forced = POS.get(ep, {}).get(n)
     for line in lines:
+        if ep not in GOTHIC_EPS:  # 명조 글꼴에 「」가 없어서 바꿔 씀
+            line = line.replace("「", "“").replace("」", "”")
         k, who, text = kind(line)
         if k == "cap":
             caption(img, d, fonts, text, top=True); continue
@@ -195,10 +208,9 @@ def soft_bgm(sec, out):
 
 
 if __name__ == "__main__":
-    ep, fontdir = sys.argv[1], sys.argv[2]
-    fonts = (ImageFont.truetype(os.path.join(fontdir, "NanumGothic.ttf"), 44),
-             ImageFont.truetype(os.path.join(fontdir, "NanumGothicExtraBold.ttf"), 46),
-             ImageFont.truetype(os.path.join(fontdir, "NanumGothicBold.ttf"), 36))
+    ep = sys.argv[1]
+    fontdir = sys.argv[2] if len(sys.argv) > 2 and not sys.argv[2].startswith("--") else os.path.join(ROOT, "scripts/webtoon/fonts")
+    fonts = font_set(ep, fontdir)
     src = os.path.join(ROOT, "output/webtoon/hf", f"ep{ep}")
     dst = os.path.join(src, "bubbled"); os.makedirs(dst, exist_ok=True)
     allines = load_lines(ep)

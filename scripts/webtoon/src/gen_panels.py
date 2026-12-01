@@ -10,6 +10,8 @@ UPLOAD = {
     "02_taejun.png": "bf7dd771-bcf5-4401-b502-3b51bcaaf089",
     "01_jieun.png": "b7491231-bdde-4d7a-b631-280dbad89e93",
     "03_seojun.png": "603190f6-ba5b-42d5-b11d-63f79684ffb0",
+    "04_daejun.png": "f79d86da-1e9b-472b-adae-c13b9073f4c4",
+    "05_yerin.png": "e8db370c-3254-4640-983c-8be5fec06187",
 }
 MODEL, QUALITY = "gpt_image_2_6", "medium"
 
