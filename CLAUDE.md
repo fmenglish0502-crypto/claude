@@ -143,6 +143,7 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 ### ★ 힉스필드 CLI (2026-12-01, 사용자 요청)
 - `npm i -g @higgsfield/cli`(컨테이너마다 다시 설치 필요) + 스킬 9개 `.claude/skills/higgsfield-*`(`npx skills add higgsfield-ai/skills -y -a claude-code`, 내용 확인함).
 - 환경 허용 주소 추가: clerk.higgsfield.ai, fnf-api-gw.higgsfield.ai, fnf.higgsfield.ai, higgsfield.ai.
+- 2026-12-01 로그인 성공, 워크스페이스 3dd88916-0026-4833-b5b2-fdb45d18221d(lite 플랜, 104크레딧) 선택. 로그인 정보는 `~/.config/higgsfield`(컨테이너가 바뀌면 사라짐 → 다시 로그인). 로그인 대기 시간이 짧으니 사용자에게 "바로 붙여 달라"고 말할 것.
 - 로그인: `higgsfield auth login`을 백그라운드로 켜고 `~/higgsfield-auth-*/sign-in.html` 안의 주소를 사용자에게 줌 → 사용자가 로그인 후 오류 화면 주소(localhost:8765/callback?code=…)를 붙여 주면 여기서 curl로 그 주소를 열어 마무리.
 
 ### ★ 새로 넣은 스킬 (2026-11-30, 출처: go.nicksaraev.com/resources 추천 목록)
