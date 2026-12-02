@@ -58,3 +58,6 @@ CUTS = [
  (25, "클로즈업", "대준.",
   "대준: 찾았다.\n자막: 15화 — 「업힌 등」", "Close-up of {D} smiling with relief and exhaustion, flashlight glow on his face, fog behind. Straight front view."),
 ]
+
+# 각도 보충
+EXTRA = {15: ' Full body, three-quarter view turned to the LEFT.'}

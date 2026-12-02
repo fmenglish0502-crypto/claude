@@ -58,3 +58,6 @@ CUTS = [
  (25, "중간", "기내. 28열. 창가에 태준, 그 옆자리로 목발을 짚은 지은이 다가온다.",
   "자막: 19화 — 「돌아오는 비행기」", "Airplane cabin, {T} sitting by the window in row 28 looking up in surprise as {J} on crutches arrives at the seat next to him. Front view."),
 ]
+
+# 각도 보충
+EXTRA = {5: ' Side profile facing LEFT.', 10: ' Full body, wide shot.'}

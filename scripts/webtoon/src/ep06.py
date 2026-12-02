@@ -62,3 +62,6 @@ CUTS = [
   "대준: 어? 같은 방향이네?\n자막: 7화 — 「같은 방향」", "The gate of the house across the street opening, {D} stepping out with his schoolbag and noticing {J} with a surprised warm smile, morning light, wide shot."),
 ]
 NO_AI = set()
+
+# 각도 보충
+EXTRA = {17: ' Three-quarter view turned to the LEFT, seen slightly from behind.'}

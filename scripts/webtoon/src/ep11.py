@@ -59,3 +59,6 @@ CUTS = [
   "자막: 12화 — 「밤바다」", "View from a hotel window at night, a tall boy's silhouette standing alone on the dark beach under the lighthouse beam, waiting. Wide shot."),
 ]
 PHONE = {23: ("lock", {"time": "0:03", "date": "5월 12일 화요일", "notes": [("강태준", "자? 나와 봐. 바다 보러 가자.")]})}
+
+# 각도 보충
+EXTRA = {7: ' Back view from the row behind.'}

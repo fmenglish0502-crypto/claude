@@ -66,3 +66,6 @@ PHONE = {
  19: ("chat", {"name": "서지은", "msgs": [("L", "응 들어가"), ("R", "메시지가 삭제되었습니다.")]}),
 }
 NO_AI = set()
+
+# 각도 보충
+EXTRA = {15: ' Side profile facing LEFT.'}
