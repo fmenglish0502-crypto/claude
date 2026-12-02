@@ -74,7 +74,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 - 대사: 하은: (속삭임) 대박. 말을 한마디도 안 해. 근데 30분마다 동시에 물 마셔.
 - 프롬프트:
 ```
-Close-up of Park Haeun (20-year-old Korean college freshman, short wavy light-brown hair, round glasses, freckles, cheerful round face, oversized pastel hoodie, casual clothes, aura of bubbly talkative warmth) covering her mouth in excitement and whispering to herself, glasses glinting, afternoon light. Front view. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Close-up of Park Haeun (20-year-old Korean college freshman, short wavy light-brown hair, round glasses, freckles, cheerful round face, oversized pastel hoodie, casual clothes, aura of bubbly talkative warmth) covering her mouth in excitement and whispering to herself, glasses glinting, afternoon light. Front view. excited face. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 8 · 중간
@@ -100,7 +100,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 - 대사: 하은: 11년?!
 - 프롬프트:
 ```
-Close-up of Park Haeun (20-year-old Korean college freshman, short wavy light-brown hair, round glasses, freckles, cheerful round face, oversized pastel hoodie, casual clothes, aura of bubbly talkative warmth) clapping both hands over her mouth to muffle a scream, eyes enormous behind her glasses, lamp light. Front view. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Close-up of Park Haeun (20-year-old Korean college freshman, short wavy light-brown hair, round glasses, freckles, cheerful round face, oversized pastel hoodie, casual clothes, aura of bubbly talkative warmth) clapping both hands over her mouth to muffle a scream, eyes enormous behind her glasses, lamp light. Front view. shocked face. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 

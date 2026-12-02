@@ -137,7 +137,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 - 대사: 하은: 근데 아무한테도 안 줬대. '기다리는 사람 있다'고.
 - 프롬프트:
 ```
-Close-up of Park Haeun (20-year-old Korean college freshman, short wavy light-brown hair, round glasses, freckles, cheerful round face, oversized pastel hoodie, casual clothes, aura of bubbly talkative warmth) leaning in with a dramatic gasp and sparkling eyes, lamp light. Front view. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Close-up of Park Haeun (20-year-old Korean college freshman, short wavy light-brown hair, round glasses, freckles, cheerful round face, oversized pastel hoodie, casual clothes, aura of bubbly talkative warmth) leaning in with a dramatic gasp and sparkling eyes, lamp light. Front view. excited face. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 15 · 클로즈업

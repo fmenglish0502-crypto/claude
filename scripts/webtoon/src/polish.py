@@ -348,11 +348,14 @@ EXPR = {
   3: ' stiff, controlled face.',
   8: ' startled face.',
   9: ' calm face.',
+  14: ' excited face.',
   18: ' focused face.',
  },
  "103": {
   6: ' excited curious face.',
+  7: ' excited face.',
   9: ' embarrassed.',
+  10: ' shocked face.',
   13: ' peaceful sleeping face. calm sleeping face.',
  },
  "104": {
@@ -409,6 +412,52 @@ EXPR = {
   17: ' embarrassed face.',
   23: ' cheerful faces.',
  },
+ "111": {
+  4: ' worried face.',
+  6: ' cheerful faces.',
+  13: ' relaxed calm faces.',
+ },
+ "112": {
+  12: ' cheerful face.',
+  14: ' suspicious face.',
+  17: ' calm sad face.',
+ },
+ "113": {
+  2: ' cheerful smiles.',
+  23: ' holding the phone.',
+ },
+ "114": {
+  7: ' focused, holding a soldering iron.',
+  14: ' relaxed faces.',
+  23: ' worried face.',
+ },
+ "115": {
+  2: ' walking and holding a tray.',
+ },
+ "116": {
+  17: ' excited face.',
+  20: ' lonely, resolute face.',
+ },
+ "117": {
+  9: ' shocked face.',
+  11: ' shocked, sad face.',
+  15: ' crying face.',
+  18: ' nervous, calm faces.',
+  21: ' worried face, running.',
+ },
+ "118": {
+  8: ' nervous hopeful face.',
+  11: ' sad face.',
+  17: ' lonely, calm face.',
+  21: ' sad, tired face.',
+ },
+ "119": {
+  1: ' no people.',
+  6: ' sad face.',
+  8: ' suspicious face.',
+  16: ' relaxed calm faces.',
+  21: ' peaceful sleeping face. calm sleeping face.',
+ },
  "12": {
   1: ' Conflicted, biting her lip, eyes wavering.',
   4: ' Bored and confident at first, glancing at his phone.',
@@ -417,6 +466,61 @@ EXPR = {
   10: ' A sad fond smile, eyes wet.',
   17: ' Calm, steady, quietly brave eyes.',
   23: " Stiff awkward smiles, everyone avoiding each other's eyes.",
+ },
+ "120": {
+  6: ' hesitant face. hesitating, nervous face.',
+  11: ' bored, relaxed face.',
+  13: ' shocked face.',
+  15: ' excited face.',
+  21: ' panicked face.',
+  22: ' sleepy amused face. sleepy smile.',
+ },
+ "121": {
+  2: ' Full body, front view.',
+  10: ' excited face.',
+  17: ' cheerful, eager face.',
+  21: ' standing at the windows.',
+  22: ' Seen from behind, wide shot.',
+ },
+ "122": {
+  2: ' Front view.',
+  6: ' terrified, panic.',
+  9: ' Side view.',
+  13: ' embarrassed face.',
+  16: ' Side view, wide shot.',
+  18: ' Wide shot, side view.',
+  23: ' confused face.',
+ },
+ "123": {
+  2: ' Wide shot, front view.',
+  4: ' High angle, wide shot.',
+  20: ' Side view.',
+  23: ' Full body, side view.',
+ },
+ "124": {
+  2: ' Front view.',
+  11: ' Over-the-shoulder shot.',
+  19: ' Seen from behind, wide shot.',
+ },
+ "125": {
+  2: ' Side view, wide shot.',
+  4: ' sad face.',
+  7: ' shocked face.',
+  18: ' tearful smile.',
+ },
+ "127": {
+  13: ' crying face.',
+  17: ' worried face.',
+  20: ' hopeful smile.',
+ },
+ "128": {
+  2: ' Side view.',
+  13: ' confused face.',
+  16: ' confused face.',
+ },
+ "129": {
+  3: ' sad face.',
+  16: ' desperate face.',
  },
  "13": {
   1: ' Cheerful chatter in front, {J} quiet at the back.',
@@ -431,6 +535,13 @@ EXPR = {
   20: ' Patient but anxious, checking the time.',
   21: ' Hopeful eyes, stubborn and fragile.',
   25: ' Eyes wide with terror, mouth open in a cry.',
+ },
+ "130": {
+  1: ' desperate panicked face, running.',
+  19: ' crying face.',
+  21: ' desperate face.',
+  22: ' determined faces.',
+  23: ' panicked face.',
  },
  "14": {
   1: ' Dazed and in pain, eyes squeezed shut.',
