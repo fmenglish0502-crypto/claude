@@ -11,7 +11,7 @@ KINDS = [("정면", r"front view|frontal|facing the camera|symmetrical"),
          ("뒷모습", r"from behind|back view"),
          ("어깨 너머", r"over-the-shoulder|over the shoulder|over his shoulder|over her shoulder"),
          ("넓게", r"wide shot|wide lonely shot|establishing")]
-PEOPLE = re.compile(r"\{[TJDYSHMF]\}")
+PEOPLE = re.compile(r"\{[TJDYSHMFU]\}")
 
 def load(ep):
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), f"ep{ep}.py")

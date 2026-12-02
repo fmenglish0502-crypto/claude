@@ -14,6 +14,8 @@ CH = {
  "S": ("윤서준", "Yoon Seojun (18-year-old Korean boy, fluffy messy brown hair with soft bangs, bright friendly eye-smile, navy school blazer, white shirt, dark tie)", "03_seojun.png"),
  "H": ("한소희", "Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, "
        "cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie)", None),
+ "U": ("이유나", "Lee Yuna (18-year-old Korean girl, long wavy light ash-blonde dyed hair, bright laughing eyes, big expressive smile, "
+       "navy school blazer worn open, loosened burgundy ribbon tie, small earrings)", None),
  "M": ("지은 엄마", "Jieun's mother (Korean woman in her late 40s, shoulder-length dark hair, kind but tired eyes, cardigan)", None),
  "F": ("태준 아빠", "Taejun's father (Korean man in his late 40s, black hair with gray streaks, handsome but worn-out face, loose shirt)", None),
 }
@@ -40,11 +42,12 @@ AURA = {
  "Y": "aura of fierce loyal energy, bold expressive gestures",
  "S": "aura of dry observant calm, the friend who sees through everything",
  "H": "aura of sweet doll-like charm hiding sharp possessive jealousy",
+ "U": "aura of sunny chaotic mood-maker energy, honest and warm underneath",
  "M": "aura of warm motherly tiredness",
  "F": "aura of a broken, lonely, regretful father",
 }
 SHORT_HAIR_FROM = 36
-SHORT = {"T": "Taejun", "J": "Jieun", "D": "Daejun", "Y": "Yerin", "S": "Seojun", "H": "Sohee", "M": "Jieun's mother", "F": "Taejun's father"}
+SHORT = {"T": "Taejun", "J": "Jieun", "D": "Daejun", "Y": "Yerin", "S": "Seojun", "H": "Sohee", "U": "Yuna", "M": "Jieun's mother", "F": "Taejun's father"}
 try:
     import polish
 except ImportError:
