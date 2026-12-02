@@ -283,6 +283,11 @@ MOOD = {
         'pale cold morning light on the platform, farewell',
         'long morning shadows, quiet protection',
         'bright fresh spring morning light, new beginning'],
+ "69": ['harsh fluorescent bus terminal light at night',
+        'warm streetlights on a summer night road',
+        'city lights reflected on a dark river, intimate',
+        'soft night breeze and warm streetlight, breathless',
+        'warm porch light turning into cold darkness, dread'],
 }
 
 EXPR = {
@@ -723,5 +728,50 @@ EXPR = {
  },
  "60": {
   21: " {J}'s face sad and tired, {T}'s face quiet.",
+ },
+ "62": {
+  2: ' stern serious face.',
+  13: ' standing up suddenly.',
+  14: " {T}'s face shocked, {J} startled.",
+  18: ' her face calm, flushed.',
+  19: ' curious face. surprised face.',
+ },
+ "63": {
+  1: ' cheerful grinning faces.',
+  16: ' sleepy exhausted face.',
+  18: ' determined.',
+  24: ' no people.',
+ },
+ "64": {
+  3: ' panicked hurried face, running.',
+  5: ' nervous hopeful smile.',
+  18: ' tired face.',
+ },
+ "65": {
+  1: ' sleepy relaxed face.',
+  7: ' excited grinning face.',
+  16: ' cold calm face, startled boys.',
+  19: ' shoulders stiff, sad.',
+ },
+ "66": {
+  7: ' relaxed faces.',
+  15: ' serious focused face, reading.',
+  18: " {T}'s face focused, {J} curious and uneasy.",
+ },
+ "67": {
+  2: ' shocked faces.',
+  14: ' longing eyes.',
+ },
+ "68": {
+  19: ' sad smile, tears.',
+  24: ' tired face, sleeping.',
+ },
+ "69": {
+  3: ' stern face.',
+  10: ' embarrassed face.',
+  24: ' worried face.',
+ },
+ "70": {
+  23: ' shoulders shaking, crying.',
  },
 }
