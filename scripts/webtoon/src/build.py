@@ -118,7 +118,7 @@ def render(mod, num):
 
 here = os.path.dirname(os.path.abspath(__file__))
 for p in sorted(glob.glob(os.path.join(here, "ep*.py"))):
-    num = os.path.basename(p)[2:4]
+    num = os.path.basename(p)[2:-3]
     spec = importlib.util.spec_from_file_location("ep", p)
     mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
     nums = [c[0] for c in mod.CUTS if isinstance(c[0], int)]

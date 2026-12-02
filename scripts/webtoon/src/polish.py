@@ -331,6 +331,14 @@ EXPR = {
   9: ' Cowardly guilt, jaw clenched.',
   16: ' He looks anxious and apologetic, hurrying after her.',
  },
+ "100": {
+  4: ' surprised face.',
+  10: ' desperate face.',
+  12: ' worried face.',
+  16: ' both faces stunned. both faces shocked.',
+  17: ' frozen, tense faces.',
+  18: ' nervous smile.',
+ },
  "11": {
   6: ' Excited chatter; {J} looks quiet and withdrawn.',
   14: ' A careless, teasing shrug.',
@@ -881,5 +889,51 @@ EXPR = {
   15: ' flushed face.',
   18: ' hopeful face.',
   19: ' proud gentle smile, standing and ironing.',
+ },
+ "91": {
+  11: ' solemn, nervous face.',
+  24: ' anxious face. worried face.',
+ },
+ "92": {
+  2: ' nervous face.',
+  6: ' excited face, {J} surprised.',
+  10: ' sad calm face.',
+  12: ' serious, nervous face.',
+  15: ' nervous, trembling face.',
+  17: ' uncertain face. nervous worried face.',
+  21: ' anxious face. worried face.',
+  25: ' earnest face.',
+ },
+ "93": {
+  1: ' earnest, trembling face.',
+  13: ' ashamed face.',
+  15: ' hopeful, nervous face.',
+ },
+ "94": {
+  13: ' sad faces.',
+  14: ' sad calm face.',
+  16: ' sad face.',
+  20: ' stiff tense faces.',
+ },
+ "95": {
+  15: ' sad face.',
+  22: ' no people.',
+  23: ' wet eyes.',
+  25: ' crying face.',
+ },
+ "96": {
+  5: ' movers carrying boxes, calm faces.',
+  12: ' sad face.',
+  22: ' stunned face. shocked face.',
+  23: ' desperate face.',
+ },
+ "97": {
+  17: ' tired focused face, typing.',
+  20: ' panicked, excited faces.',
+ },
+ "99": {
+  13: ' curious face. calm face.',
+  20: ' worried face.',
+  24: ' nervous face.',
  },
 }
