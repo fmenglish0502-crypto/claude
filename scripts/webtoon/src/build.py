@@ -1,6 +1,6 @@
 # 웹툰 콘티 만들기: python3 build.py  →  ../epXX-storyboard.md 전부 다시 만듦
 # 인물 생김새·그림체 문장은 여기 한 곳만 고치면 모든 화에 반영된다.
-import importlib.util, glob, os
+import importlib.util, glob, os, re
 
 CH = {
  "T": ("강태준", "Kang Taejun (18-year-old Korean boy, 186cm, slim and tall, tousled jet-black hair with long bangs falling over his eyes, "
@@ -32,8 +32,37 @@ HOW = """## 쓰는 법 (힉스필드 웹사이트 Mangaka)
 """
 
 
+# 인물마다 늘 풍기는 분위기(아우라). 인물 문장 끝에 붙는다.
+AURA = {
+ "T": "aura of effortless lazy charisma and dangerous charm, relaxed confident body language, eyes that hide something",
+ "J": "aura of quiet elegance and proud cat-like poise, composed posture, emotions held behind her eyes",
+ "D": "aura of steady warm reliability, calm grounded posture, kind attentive eyes",
+ "Y": "aura of fierce loyal energy, bold expressive gestures",
+ "S": "aura of dry observant calm, the friend who sees through everything",
+ "H": "aura of sweet doll-like charm hiding sharp possessive jealousy",
+ "M": "aura of warm motherly tiredness",
+ "F": "aura of a broken, lonely, regretful father",
+}
+SHORT = {"T": "Taejun", "J": "Jieun", "D": "Daejun", "Y": "Yerin", "S": "Seojun", "H": "Sohee", "M": "Jieun's mother", "F": "Taejun's father"}
+try:
+    import polish
+except ImportError:
+    polish = None
+MOOD_RX = re.compile(r"light|lighting|glow|sunlight|sunset|sunrise|dusk|dawn|moonlight|lamp|fluorescent|firelight|neon|rain|mist|fog|snow|sepia|"
+                     r"golden hour|morning light|night sky|streetlight", re.I)
+
+
+def short(txt):
+    for k, v in SHORT.items():
+        txt = txt.replace("{" + k + "}", v)
+    return txt
+
+
 def render(mod, num):
-    fmt = {k: v[1] for k, v in CH.items()}
+    fmt = {k: (v[1][:-1] + ", " + AURA[k] + ")" if k in AURA and v[1].endswith(")") else v[1]) for k, v in CH.items()}
+    moods = (polish.MOOD.get(num, []) if polish else [])
+    exprs = (polish.EXPR.get(num, {}) if polish else {})
+    seq_i = -1
     used = set()
     for c in mod.CUTS:
         if isinstance(c[0], int):
@@ -50,6 +79,7 @@ def render(mod, num):
     L.append(f"- **그림체(모든 컷 끝에 붙음)**: `{STYLE}`\n")
     for c in mod.CUTS:
         if c[0] == "SEQ":
+            seq_i += 1
             L.append(f"\n## {c[1]}\n"); continue
         if c[0] == "TITLE":
             L.append(f"> {c[1]}\n"); continue
@@ -69,7 +99,9 @@ def render(mod, num):
         if refs:
             L.append("- 참조 그림: " + ", ".join(refs))
         head = LOCK + " " if refs else ""
-        extra = getattr(mod, "EXTRA", {}).get(n, "")
+        extra = getattr(mod, "EXTRA", {}).get(n, "") + short(exprs.get(n, ""))
+        if 0 <= seq_i < len(moods) and not MOOD_RX.search(prompt):
+            extra += f" Mood: {moods[seq_i]}."
         L.append(f"- 프롬프트:\n```\n{head}{prompt.format(**fmt)}{extra} {STYLE}\n```\n")
     L.append("\n## 다음 화 떡밥\n")
     L += [f"- {x}" for x in mod.NEXT]
