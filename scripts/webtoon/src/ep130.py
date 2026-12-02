@@ -1,6 +1,6 @@
 W = " He is a 20-year-old college student wearing a black wool coat over a gray hoodie, NOT a school uniform."
 TITLE = "130화 — 「우편함」"
-CORE = "우편함 속 봉투. 네 컷 사진 반쪽, 쪽지 한 장 \"이번엔 내가 먼저 갈게. 기다리지 마.\" 그리고 비행기표 사본. 시계는 9시 52분. 12분 늦었다. 태준이 뛰기 시작한다."
+CORE = "우편함 속 봉투. 네 컷 사진 반쪽, 쪽지 한 장 \"이번엔 내가 먼저 갈게. 기다리지 마.\", 열 살 때 나눠 낀 실 팔찌 하나. 엄마가 말한 9시 40분. 시계는 9시 52분. 12분 늦었다. 태준이 뛰기 시작한다."
 NEXT = ["공항. 전광판 '출발함'.", "131화 「공항」"]
 CUTS = [
  ("SEQ", "① 우편함"),
@@ -22,19 +22,19 @@ CUTS = [
  (8, "클로즈업", "쪽지 다음 줄.",
   "지은(쪽지): 어제 하루, 11년 중에 제일 행복했어. 그러니까 이제 기다리지 마.", "Close-up of {T} pressing the note against his forehead, eyes squeezed shut, tears falling, bright light. Front view."),
  ("SEQ", "③ 비행기표"),
- (9, "클로즈업", "봉투 바닥. 접힌 종이 한 장 더. 비행기표 사본.",
-  "", "Close-up of {T} pulling one more folded paper from the bottom of the envelope, a photocopy of a flight ticket, bright light. No face."),
- (10, "클로즈업", "사본. '인천 → 뉴욕 1월 9일 09:40'. 모서리에 작은 글씨.",
-  "", "Close-up of a photocopied flight ticket with a small handwritten line in the corner, bright cold light. No people."),
- (11, "클로즈업", "모서리 글씨.",
-  "지은(쪽지): 혹시 궁금할까 봐. 몇 시인지. 이번엔 너도 알았으면 해서.", "Close-up of {T} reading the corner note, his face twisting between grief and a desperate laugh, bright light. Front view."),
- (12, "회상 (세피아)", "1부 68화. \"몇 시 버스인지 몰라서 세 시간째.\" 터미널에서 기다리던 태준.",
-  "", "Sepia flashback of a boy dozing in a bus terminal waiting room with empty coffee cups beside him, faded glow. Front view."),
+ (9, "클로즈업", "봉투 바닥. 작고 딱딱한 것이 하나 더 굴러 나온다.",
+  "", "Close-up of a small faded friendship bracelet of braided blue and white thread sliding out of the envelope into {T}'s palm, bright light. No face."),
+ (10, "클로즈업", "실 팔찌. 색이 바랬다. 매듭에 작은 하트 구슬. 81화 '보물' 상자에 있던 그것.",
+  "", "Close-up of a worn childhood friendship bracelet with a tiny heart bead on the knot, resting in a gloved palm, bright cold light. No people."),
+ (11, "클로즈업", "쪽지 마지막 줄.",
+  "지은(쪽지): 열 살 때 나눠 낀 팔찌. 네 건 잃어버렸지? 내 거 줄게. 나는 사진 반쪽 가져갈게.", "Close-up of {T} closing his fist around the bracelet and pressing it to his chest, his face twisting with grief, bright light. Front view."),
+ (12, "회상 (세피아)", "열 살. 문방구 앞. 똑같은 팔찌를 서로 묶어 주는 두 아이.",
+  "태준(10): 이거 평생 안 빼. 약속.", "Sepia flashback of two 10-year-olds in front of a small stationery shop tying matching thread bracelets onto each other's wrists, grinning, faded warm glow. Side view."),
  ("SEQ", "④ 9시 52분"),
  (13, "클로즈업", "태준이 시계를 본다. 9시 52분.",
-  "", "Close-up of {T}'s wristwatch showing 9:52, his hand gripping the ticket copy, bright light. No face."),
+  "", "Close-up of {T}'s wristwatch showing 9:52, his hand gripping the faded bracelet, bright light. No face."),
  (14, "클로즈업", "태준.",
-  "태준(속마음): 12분. 12분 늦었어.", "Close-up of {T} staring at the watch with hollow, horrified eyes, bright cold light. Front view."),
+  "태준(속마음): 12분. 12분 늦었어.", "Close-up of {T} staring at the watch with hollow, horrified eyes, the bracelet wrapped around his fingers, bright cold light. Front view."),
  (15, "클로즈업", "태준.",
   "태준(속마음): 아니. 비행기 연착될 수도 있잖아. 아직… 아직 모르잖아.", "Close-up of {T} lifting his head with a wild, desperate light in his eyes, bright light. Low angle, front view."),
  ("SEQ", "⑤ 아빠"),
