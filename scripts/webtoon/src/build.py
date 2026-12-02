@@ -43,6 +43,7 @@ AURA = {
  "M": "aura of warm motherly tiredness",
  "F": "aura of a broken, lonely, regretful father",
 }
+SHORT_HAIR_FROM = 36
 SHORT = {"T": "Taejun", "J": "Jieun", "D": "Daejun", "Y": "Yerin", "S": "Seojun", "H": "Sohee", "M": "Jieun's mother", "F": "Taejun's father"}
 try:
     import polish
@@ -60,6 +61,10 @@ def short(txt):
 
 def render(mod, num):
     fmt = {k: (v[1][:-1] + ", " + AURA[k] + ")" if k in AURA and v[1].endswith(")") else v[1]) for k, v in CH.items()}
+    lock = LOCK
+    if int(num) >= SHORT_HAIR_FROM:  # 35화 끝에서 지은이 머리를 자름
+        fmt["J"] = fmt["J"].replace("very long wavy dark-brown hair with wispy bangs", "sleek shoulder-length dark-brown bob with wispy bangs (hair cut short, NOT long)")
+        lock = LOCK + " Exception: Jieun's hair is now cut to shoulder length, unlike the reference."
     moods = (polish.MOOD.get(num, []) if polish else [])
     exprs = (polish.EXPR.get(num, {}) if polish else {})
     seq_i = -1
@@ -98,7 +103,7 @@ def render(mod, num):
         refs = [CH[k][2] for k in CH if "{" + k + "}" in prompt + getattr(mod, "EXTRA", {}).get(n, "") and CH[k][2]]
         if refs:
             L.append("- 참조 그림: " + ", ".join(refs))
-        head = LOCK + " " if refs else ""
+        head = lock + " " if refs else ""
         extra = getattr(mod, "EXTRA", {}).get(n, "") + short(exprs.get(n, ""))
         if 0 <= seq_i < len(moods) and not MOOD_RX.search(prompt):
             extra += f" Mood: {moods[seq_i]}."
