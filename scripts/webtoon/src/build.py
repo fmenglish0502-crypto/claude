@@ -12,6 +12,8 @@ CH = {
  "Y": ("최예린", "Choi Yerin (18-year-old Korean girl, long straight dark-brown hair parted to one side, small silver hoop earrings, sharp eyes, "
        "confident playful smile, navy school blazer, burgundy ribbon tie)", "05_yerin.png"),
  "S": ("윤서준", "Yoon Seojun (18-year-old Korean boy, fluffy messy brown hair with soft bangs, bright friendly eye-smile, navy school blazer, white shirt, dark tie)", "03_seojun.png"),
+ "H": ("한소희", "Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, "
+       "cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie)", None),
  "M": ("지은 엄마", "Jieun's mother (Korean woman in her late 40s, shoulder-length dark hair, kind but tired eyes, cardigan)", None),
  "F": ("태준 아빠", "Taejun's father (Korean man in his late 40s, black hair with gray streaks, handsome but worn-out face, loose shirt)", None),
 }
@@ -52,6 +54,13 @@ def render(mod, num):
         if c[0] == "TITLE":
             L.append(f"> {c[1]}\n"); continue
         n, size, desc, line, prompt = c
+        if not prompt:  # 휴대폰 화면 컷
+            L.append(f"### 컷 {n} · {size}")
+            L.append(f"- 장면: {desc}")
+            for ln in filter(None, line.split("\n")):
+                L.append(f"- 대사: {ln}")
+            L.append("- 휴대폰 화면 컷: 그림 AI 안 씀(phone_panels.py로 직접 그림, 크레딧 0)\n")
+            continue
         L.append(f"### 컷 {n} · {size}")
         L.append(f"- 장면: {desc}")
         for ln in filter(None, line.split("\n")):
