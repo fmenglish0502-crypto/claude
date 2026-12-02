@@ -774,4 +774,50 @@ EXPR = {
  "70": {
   23: ' shoulders shaking, crying.',
  },
+ "71": {
+  13: ' cheerful clouds, relaxed.',
+  16: ' suspicious face.',
+ },
+ "73": {
+  7: ' desperate face.',
+  12: ' lying on the bed.',
+  20: ' lying on the bed, eyes half open.',
+ },
+ "74": {
+  1: ' stern face.',
+  3: ' serious face.',
+  5: ' standing face to face.',
+  14: ' sad face.',
+ },
+ "75": {
+  1: ' tired focused face.',
+ },
+ "76": {
+  10: ' tense worried faces.',
+  11: ' desperate face.',
+  14: ' determined face.',
+ },
+ "77": {
+  6: ' ashamed face.',
+  9: ' serious focused face, writing. serious focused face, holding a pencil and writing.',
+  10: ' writing. holding a pencil.',
+  21: ' surprised smiling faces.',
+ },
+ "78": {
+  4: ' excited faces.',
+  10: ' sitting and eating.',
+  23: ' sad face.',
+  25: ' tearful face.',
+ },
+ "79": {
+  3: ' embarrassed face.',
+  7: ' tense face.',
+  11: ' sad faces.',
+  12: ' devastated, numb.',
+ },
+ "80": {
+  1: ' sitting and laughing, cheerful faces.',
+  16: ' worried face.',
+  24: ' lonely face.',
+ },
 }
