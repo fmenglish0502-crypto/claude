@@ -1491,6 +1491,13 @@ EXPR = {
  "310": {
   1: ' standing, holding a container',
  },
+ "312": {
+  3: ' sad, quiet expression',
+ },
+ "315": {
+  5: ' standing, holding a remote, pointing at the screen',
+  23: ' calm expression',
+ },
  "32": {
   17: ' Shame and cowardice in his trembling jaw.',
   24: ' Her shoulders are rigid with suppressed pain.',
