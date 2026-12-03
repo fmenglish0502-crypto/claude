@@ -70,6 +70,22 @@ COLLEGE = {
  "D": "Kang Daejun (20-year-old Korean college student, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, "
       "warm brown eyes, casual clothes NOT school uniform: navy coat)",
 }
+# 3부(201화~): 스물여섯, 직장인. 얼굴·머리는 그대로, 옷과 분위기만 어른.
+WORK_FROM = 201
+WORK = {
+ "T": "Kang Taejun (26-year-old Korean man who runs his father's small metal factory, 186cm, lean and tall, tousled jet-black hair with long bangs falling over his eyes, "
+      "sharp tired half-lidded dark eyes, faint stubble, pale skin, rarely smiles, work clothes NOT school uniform: navy work jacket with a small factory name patch over a gray tee, dark work pants, or a plain black suit for meetings)",
+ "J": "Seo Jieun (26-year-old Korean advertising agency assistant manager, 170cm, sleek shoulder-length dark-brown bob with wispy bangs (hair short, NOT long), elegant cat-like upturned eyes, "
+      "pale skin, soft pink lips, cool composed face, office clothes NOT school uniform: tailored ivory blouse, slim slacks or pencil skirt, long camel coat, employee ID badge on a lanyard)",
+ "Y": "Choi Yerin (26-year-old Korean woman, long straight dark-brown hair parted to one side, small silver hoop earrings, sharp eyes, confident playful smile, smart casual clothes NOT school uniform)",
+ "S": "Yoon Seojun (26-year-old Korean man, fluffy messy brown hair with soft bangs, bright friendly eye-smile, office casual clothes NOT school uniform: cardigan over a shirt)",
+ "U": "Lee Yuna (26-year-old Korean woman, long wavy light ash-blonde dyed hair, bright laughing eyes, big expressive smile, colorful stylish clothes NOT school uniform)",
+ "R": "Park Haeun (26-year-old Korean graphic designer at an ad agency, short wavy light-brown hair, round glasses, freckles, cheerful round face, oversized pastel cardigan, employee ID badge)",
+ "E": "Jayden Ha (29-year-old Korean-American man, 185cm, strikingly handsome, slightly long wavy dark-brown hair, warm amber-brown eyes, gentle easy smile with a dimple, small silver ear cuff, smart casual clothes: soft knit and long coat)",
+ "O": "Oh Daeun (23-year-old Korean woman, ad agency intern, high ponytail with wispy curled bangs, round bright puppy-like eyes, rosy cheeks, petite, neat office clothes and an intern ID badge)",
+ "F": "Taejun's father (Korean man in his mid 50s, mostly gray hair, thinner since a factory fire, worn-out kind face, a slight cough, old cardigan or work vest)",
+ "M": "Jieun's mother (Korean woman in her early 50s, shoulder-length dark hair with a little gray, kind but tired eyes, cardigan)",
+}
 SHORT = {"T": "Taejun", "J": "Jieun", "D": "Daejun", "Y": "Yerin", "S": "Seojun", "H": "Sohee", "U": "Yuna", "R": "Haeun", "E": "Jayden", "O": "Daeun", "M": "Jieun's mother", "F": "Taejun's father"}
 try:
     import polish
@@ -97,10 +113,16 @@ def render(mod, num):
         lock = LOCK.replace("Keep their school uniform unless the scene describes other clothes.",
                             "Everyone is now a college student in casual clothes, NOT school uniform; they look about two years older but have the same faces.") + \
                " Exception: Jieun's hair is shoulder length, unlike the reference."
+    if int(num) >= WORK_FROM:  # 3부: 직장인
+        for k, v in WORK.items():
+            fmt[k] = v[:-1] + ", " + AURA[k] + ")"
+        lock = LOCK.replace("Keep their school uniform unless the scene describes other clothes.",
+                            "Everyone is now an adult in their mid-twenties in office or work clothes, NOT school uniform; they look about nine years older but have the same faces.") + \
+               " Exception: Jieun's hair is shoulder length, unlike the reference."
     if BUZZ_FROM <= int(num) < BUZZ_TO:  # 입대~복학 직후: 태준 머리 짧음
         fmt["T"] = fmt["T"].replace("tousled jet-black hair with long bangs falling over his eyes", "very short military buzz-cut black hair (NOT long bangs)")
         lock = lock + " Exception: Taejun's hair is now a very short military buzz cut, unlike the reference."
-    if GROW_FROM <= int(num) < GROW_TO:
+    if GROW_FROM <= int(num) < GROW_TO or getattr(mod, "FLASH_GROW", False):  # FLASH_GROW: 3부 속 3년 전 회상 화
         fmt["T"] = fmt["T"].replace("tousled jet-black hair with long bangs falling over his eyes", "short tousled jet-black hair with short bangs above the eyebrows (shorter than in the reference, grown out after the army)")
         lock = lock + " Exception: Taejun's hair is now short with short bangs, shorter than in the reference."
     moods = (polish.MOOD.get(num, []) if polish else [])
@@ -111,14 +133,14 @@ def render(mod, num):
         if isinstance(c[0], int):
             used |= {k for k in CH if "{" + k + "}" in c[4]}
     L = [f"# 《네가 나를 사랑하는 동안》 {mod.TITLE} — 콘티 ({sum(isinstance(c[0], int) for c in mod.CUTS)}컷)\n",
-         f"장르: {'현대 캠퍼스 로맨스' if int(num) >= COLLEGE_FROM else '현대 학원 로맨스'} · 후회물 · 소꿉친구. 이번 화 핵심: **{mod.CORE}** 엔딩은 다음 화 떡밥.\n"]
+         f"장르: {'현대 오피스 로맨스' if int(num) >= WORK_FROM else '현대 캠퍼스 로맨스' if int(num) >= COLLEGE_FROM else '현대 학원 로맨스'} · 후회물 · 소꿉친구. 이번 화 핵심: **{mod.CORE}** 엔딩은 다음 화 떡밥.\n"]
     if getattr(mod, "HOLD", False):
         L.append("> 보류용: 1~4화 반응을 보고 올린다.\n")
     L.append(HOW)
     L.append("## 이번 화 등장인물 고정 문장\n")
     for k in CH:
         if k in used:
-            desc_k = COLLEGE.get(k, CH[k][1]) if int(num) >= COLLEGE_FROM else CH[k][1]
+            desc_k = WORK.get(k, COLLEGE.get(k, CH[k][1])) if int(num) >= WORK_FROM else COLLEGE.get(k, CH[k][1]) if int(num) >= COLLEGE_FROM else CH[k][1]
             L.append(f"- **{CH[k][0]}**: `{desc_k}`")
     L.append(f"- **그림체(모든 컷 끝에 붙음)**: `{STYLE}`\n")
     for c in mod.CUTS:

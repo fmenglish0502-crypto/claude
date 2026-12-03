@@ -1034,6 +1034,38 @@ EXPR = {
   4: ' {F} with a sad, gentle face; {J} crying.',
   6: ' {T} with a shocked, desperate face.',
  },
+ "201": {
+  2: ' calm, cool face.',
+  19: ' tired, sad face.',
+  22: ' worried face.',
+ },
+ "202": {
+  18: ' tense, sad face.',
+ },
+ "204": {
+  1: ' sad, crying face.',
+  2: ' crying.',
+ },
+ "205": {
+  17: ' sad, worried face.',
+  22: ' sad, guilty face.',
+ },
+ "206": {
+  8: ' calm, cool face.',
+  10: ' {J} sitting at her desk holding the papers with a calm, tense face.',
+ },
+ "207": {
+  6: ' worried face.',
+  10: ' tense, focused face.',
+ },
+ "208": {
+  19: ' calm face.',
+  21: ' angry, worried face.',
+ },
+ "209": {
+  5: ' tired, sad face.',
+  14: ' sad face.',
+ },
  "21": {
   6: ' A carefree teenage grin, unaware.',
   12: ' A decisive nod, sad but resolved eyes.',
@@ -1043,6 +1075,11 @@ EXPR = {
   20: " Restless, longing eyes he can't control.",
   22: ' She is startled and stumbling.',
   24: ' Oblivious, swept along by the crowd.',
+ },
+ "210": {
+  3: ' tense, worried face.',
+  5: ' tired, sleeping face.',
+  13: ' sad, calm face.',
  },
  "22": {
   5: ' A sharp realization in his eyes, then they harden coldly.',
