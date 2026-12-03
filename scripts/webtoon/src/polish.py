@@ -1524,6 +1524,14 @@ EXPR = {
  "325": {
   19: ' calm expression',
  },
+ "326": {
+  11: ' sitting, writing',
+ },
+ "328": {
+  5: ' shocked expression',
+  11: ' tense expression',
+  13: ' calm expression',
+ },
  "33": {
   1: ' {J} stands rigid; {T} looks guilty and hesitant.',
   2: ' Her shoulders are tense, controlled anger.',
