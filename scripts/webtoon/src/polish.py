@@ -1435,6 +1435,29 @@ EXPR = {
  "290": {
   11: ' shy expression',
  },
+ "291": {
+  15: ' running',
+  19: ' shocked expression',
+ },
+ "293": {
+  24: ' smiling, standing at the gate',
+ },
+ "294": {
+  8: ' calm, sitting on the bench',
+ },
+ "295": {
+  7: ' holding the umbrella, walking',
+ },
+ "297": {
+  13: ' sitting at the desk holding the phone',
+ },
+ "298": {
+  9: ' holding the umbrella, standing',
+ },
+ "299": {
+  1: ' standing, holding a suitcase',
+  4: ' walking',
+ },
  "30": {
   1: ' Nervous, guilty, determined to apologize.',
   3: ' Deep remorse, tears in her eyes.',
@@ -1443,6 +1466,10 @@ EXPR = {
   14: ' Honest and sorry, trembling lips.',
   15: ' Pleading for understanding, wet eyes.',
   23: ' Sly, suspicious, nervous glances.',
+ },
+ "300": {
+  1: ' tense, shy expression',
+  17: ' tense expression',
  },
  "31": {
   11: ' Her face is cold and secretive.',
