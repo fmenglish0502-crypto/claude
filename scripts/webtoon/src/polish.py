@@ -1294,6 +1294,35 @@ EXPR = {
  "260": {
   18: ' a calm, focused face',
  },
+ "261": {
+  10: ' a scared face a worried face',
+  15: ' a scared face a worried face',
+ },
+ "262": {
+  15: ' a calm, happy face',
+  20: ' a calm face',
+ },
+ "263": {
+  1: ' walking fast, an angry face',
+  11: ' a crying face',
+  18: ' a shy face',
+ },
+ "264": {
+  1: ' standing at the glass',
+ },
+ "265": {
+  1: ' a quiet, tense face',
+ },
+ "267": {
+  7: ' a tired, calm face',
+ },
+ "268": {
+  9: ' {T} walking beside them with a tense face',
+ },
+ "269": {
+  12: ' sitting at the table',
+  16: ' a calm, relieved face',
+ },
  "27": {
   1: ' An empty, depressing feeling, no one in frame but signs of neglect.',
   3: ' Clumsy frustration, annoyed and lost.',

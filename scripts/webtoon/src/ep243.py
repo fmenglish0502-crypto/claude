@@ -32,7 +32,7 @@ CUTS = [
  (13, "클로즈업", "김 반장이 불을 붙이지 않은 담배를 귀에 꽂는다.",
   "김 반장: 그거 태울 거면 진작 태웠겠죠. 세 시간 들고 있는 건 태우는 사람이 아니라 지키는 사람이에요.", "Close-up of the foreman tucking the unlit cigarette behind his ear with a wise, gentle smile, ember light. Front view."),
  (14, "클로즈업", "김 반장.",
-  "김 반장: 우리 영감님도 사모님 편지 한 장을 30년 지갑에 넣고 다녀요. 사장님은 그거 닮았어요.", "Close-up of the foreman nodding toward the dark office window with a nostalgic, sad smile, ember light. Front view."),
+  "김 반장: 우리 영감님도 사모님 편지 한 장을 10년 넘게 지갑에 넣고 다녀요. 사장님은 그거 닮았어요.", "Close-up of the foreman nodding toward the dark office window with a nostalgic, sad smile, ember light. Front view."),
  (15, "클로즈업", "태준이 처음으로 돌아본다.",
   "", "Close-up of {T} turning to look at the foreman with red eyes and a surprised, crying face, ember light. Front view."),
  ("SEQ", "④ 서랍으로"),

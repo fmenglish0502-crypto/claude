@@ -129,7 +129,7 @@ Close-up of the foreman tucking the unlit cigarette behind his ear with a wise, 
 
 ### 컷 14 · 클로즈업
 - 장면: 김 반장.
-- 대사: 김 반장: 우리 영감님도 사모님 편지 한 장을 30년 지갑에 넣고 다녀요. 사장님은 그거 닮았어요.
+- 대사: 김 반장: 우리 영감님도 사모님 편지 한 장을 10년 넘게 지갑에 넣고 다녀요. 사장님은 그거 닮았어요.
 - 프롬프트:
 ```
 Close-up of the foreman nodding toward the dark office window with a nostalgic, sad smile, ember light. Front view. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
