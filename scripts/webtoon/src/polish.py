@@ -1498,9 +1498,18 @@ EXPR = {
   5: ' standing, holding a remote, pointing at the screen',
   23: ' calm expression',
  },
+ "318": {
+  9: ' walking',
+ },
  "32": {
   17: ' Shame and cowardice in his trembling jaw.',
   24: ' Her shoulders are rigid with suppressed pain.',
+ },
+ "320": {
+  6: ' smile, surprised expression',
+  9: ' smile, calm expression',
+  13: ' calm, sad mood',
+  17: ' smile, calm expression',
  },
  "33": {
   1: ' {J} stands rigid; {T} looks guilty and hesitant.',
