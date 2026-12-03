@@ -1081,6 +1081,37 @@ EXPR = {
   5: ' tired, sleeping face.',
   13: ' sad, calm face.',
  },
+ "211": {
+  10: ' calm, tense face.',
+ },
+ "213": {
+  9: ' crying, sad.',
+  10: ' {T} sitting at the end of the table with a calm face, {J} sitting stiffly with a tense face.',
+  15: ' tense face.',
+ },
+ "214": {
+  1: ' calm face.',
+  19: ' tense, focused face.',
+ },
+ "215": {
+  11: ' sad face.',
+  14: ' crying, sad face.',
+ },
+ "217": {
+  8: ' calm face.',
+  20: ' tense face.',
+ },
+ "218": {
+  5: ' calm face.',
+  17: ' calm face.',
+  22: ' calm face.',
+  23: ' tense.',
+ },
+ "219": {
+  1: ' {J} sitting at her desk holding a coffee with a calm face.',
+  3: ' calm face.',
+  16: ' calm face.',
+ },
  "22": {
   5: ' A sharp realization in his eyes, then they harden coldly.',
   6: ' {F} looks broken and drunk; the boy is frozen and hurt.',
