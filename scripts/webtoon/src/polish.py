@@ -1174,7 +1174,7 @@ EXPR = {
   23: ' Agonized, tempted, guilty eyes.',
  },
  "230": {
-  14: ' terrified face.',
+  14: ' terrified face. shocked, scared face.',
   19: ' crying, sad.',
  },
  "24": {
