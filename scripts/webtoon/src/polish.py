@@ -1212,6 +1212,34 @@ EXPR = {
  "240": {
   17: ' a sad face',
  },
+ "241": {
+  1: ' standing face to face',
+  11: ' sitting, front view through the glass, a calm, happy face',
+ },
+ "242": {
+  24: ' a worried face',
+ },
+ "243": {
+  1: ' a sad, tired face',
+  4: ' a sad face',
+ },
+ "244": {
+  1: ' sitting at the desk',
+  24: ' a sad face',
+ },
+ "245": {
+  11: ' standing at the desk',
+  20: ' a sad face',
+ },
+ "246": {
+  17: ' a shy smile',
+ },
+ "247": {
+  20: ' sitting at the table',
+ },
+ "249": {
+  17: ' a calm smile',
+ },
  "25": {
   4: ' Thoughtful, anxious eyes.',
   6: ' A wry little smile of denial.',
@@ -1224,6 +1252,10 @@ EXPR = {
   19: ' Tired and gloomy, rain dripping from his hair. He trudges toward the door, shaking rain from his umbrella.',
   21: ' Sudden shock, eyes wide.',
   22: " {J} looks gentle and caring; {T}'s view is stunned.",
+ },
+ "250": {
+  4: ' a worried face',
+  14: ' a shy face',
  },
  "26": {
   1: ' Flustered and caught, nervous eyes.',

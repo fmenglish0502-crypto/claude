@@ -124,10 +124,10 @@ Close-up of a single black heel lying on its side on the courthouse steps, after
 ```
 
 ### 컷 13 · 회상 (세피아)
-- 장면: 15화. 제주, 구두 대신 업혀 가던 길.
+- 장면: 15화. 대준의 등에 업힌 열일곱의 지은. 태준의 "내가 업을게"를 처음 거절하던 날.
 - 프롬프트:
 ```
-Sepia flashback of a teenage boy carrying a teenage girl piggyback along a seaside road, one of her sneakers dangling from his hand, faded glow. Full body, back view. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Sepia flashback of a teenage girl riding piggyback on one boy's back, turning her face away from another boy who reaches his arms out toward her, faded glow. Full body, side view. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 
