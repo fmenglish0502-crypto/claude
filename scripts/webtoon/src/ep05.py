@@ -62,3 +62,24 @@ CUTS = [
  (25, "클로즈업", "문 앞에서 멈춰 선 지은. 손에 든 바나나우유가 떨어진다.",
   "자막: 6화 — 「축하해」", "Close-up of {J} frozen in the classroom doorway, a banana milk carton slipping from her hand and falling, her face pale, dramatic slow-motion feel."),
 ]
+
+# 일요일(4월 26일) 사복, 컷마다 각도
+TC = " Taejun wears a gray hoodie and black track pants, NOT a school uniform."
+JC = " Jieun wears a cream knit cardigan over a white T-shirt, NOT a school uniform."
+YC = " Yerin wears a black leather jacket over a striped top, NOT a school uniform."
+EXTRA = {
+ 1: TC, 2: TC + " Three-quarter view turned to the LEFT.", 3: TC,
+ 5: TC + JC, 6: JC + " Head tilted down, three-quarter view turned to the LEFT.",
+ 7: JC + " Straight front view.", 8: TC + JC,
+ 10: JC + YC, 11: JC + " Front view, eyes lowered.", 12: JC + YC,
+ 13: JC + " Straight front view, symmetrical framing.", 14: JC, 15: YC,
+ 24: " Jieun is seen from the side, walking in from the LEFT.",
+ 25: " Straight front view.",
+}
+# 휴대폰 화면(무료)
+PHONE = {
+ 20: ("chat", {"name": "소희♡", "msgs": [("L", "태준아 어제 영화 재밌었다"), ("L", "우리 오늘부터 1일 할까?♡")]}),
+ 22: ("chat", {"name": "소희♡", "msgs": [("L", "태준아 어제 영화 재밌었다"), ("L", "우리 오늘부터 1일 할까?♡"), ("R", "그래ㅋㅋ")]}),
+}
+# AI로 그리지 않는 컷: 다른 그림을 다시 쓰거나 확대해서 만든다(make_reuse.py)
+NO_AI = {4, 9, 19, 23}
