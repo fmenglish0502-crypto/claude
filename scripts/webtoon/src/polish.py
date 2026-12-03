@@ -1381,6 +1381,45 @@ EXPR = {
  "280": {
   23: ' a calm, happy face',
  },
+ "281": {
+  3: ' a shy face',
+  7: ' walking and holding the milk',
+  15: ' a worried face',
+  20: ' a surprised face',
+  21: ' a shy face',
+ },
+ "282": {
+  19: ' sitting at the table',
+ },
+ "283": {
+  3: ' a calm face',
+  13: ' a calm face',
+ },
+ "284": {
+  12: ' holding the box',
+ },
+ "285": {
+  18: ' a surprised face',
+  23: ' a surprised face',
+  25: ' tender, shy faces',
+ },
+ "286": {
+  7: ' angry expression',
+  10: ' sitting at the desk holding the phone',
+ },
+ "287": {
+  1: ' happy expression smile, calm face',
+  3: ' standing',
+  6: ' angry, shy expression',
+  23: ' running',
+ },
+ "288": {
+  5: ' calm expression',
+  13: ' running',
+ },
+ "289": {
+  17: ' sitting quietly, no people visible',
+ },
  "29": {
   3: ' Terrified, wet eyes, real panic.',
   4: ' Focused and urgent.',
@@ -1392,6 +1431,9 @@ EXPR = {
   19: ' Her face going still and cold.',
   23: ' Shock and dawning guilt.',
   25: ' Painful guilty realization.',
+ },
+ "290": {
+  11: ' shy expression',
  },
  "30": {
   1: ' Nervous, guilty, determined to apologize.',
