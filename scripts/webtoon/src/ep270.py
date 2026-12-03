@@ -32,7 +32,7 @@ CUTS = [
  (13, "클로즈업", "태준의 손목. 시계 줄에 묶인 낡은 실 팔찌.",
   "", "Close-up of {T}'s wrist with the faded old thread bracelet tied around his watch strap, golden light. No face."),
  (14, "클로즈업", "지은이 그 팔찌를 손끝으로 만진다.",
-  "지은: 아직도 차네. 군대에서 군번줄에 묶었다며.", "Close-up of {J} touching the bracelet with a fingertip, a tender, surprised smile, golden light. Front view."),
+  "지은: 내 팔찌, 아직도 차네. 군대에서 군번줄에 묶었다며.", "Close-up of {J} touching the bracelet with a fingertip, a tender, surprised smile, golden light. Front view."),
  (15, "클로즈업", "태준.",
   "태준: 이거 하나는 못 팔겠더라. 4억 줘도.", "Close-up of {T} with a quiet, shy smile, golden light. Front view."),
  ("SEQ", "④ 대문 하나"),

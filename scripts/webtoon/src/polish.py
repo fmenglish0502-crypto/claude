@@ -1342,6 +1342,29 @@ EXPR = {
   24: ' Watching carefully for a reaction.',
   25: ' Shock turning into fierce jealousy.',
  },
+ "271": {
+  14: ' standing at the shelf',
+  23: ' a focused face',
+ },
+ "272": {
+  14: ' a worried face',
+  24: ' a moved, tender face',
+ },
+ "275": {
+  3: ' sitting at her desk',
+  6: ' a confused, tired face',
+  24: ' a worried face',
+ },
+ "277": {
+  11: ' kneeling and standing',
+  17: ' a happy, tired face',
+ },
+ "278": {
+  2: ' holding the straps',
+ },
+ "279": {
+  8: ' a calm face',
+ },
  "28": {
   1: ' Shy and quiet, a nervous happiness.',
   7: ' Restless and sleepless, a troubled frown.',
@@ -1354,6 +1377,9 @@ EXPR = {
   22: ' Panicked and frightened, running.',
   23: ' Patient, hopeful waiting.',
   25: " {T}'s faint reflection looks guilty and conflicted.",
+ },
+ "280": {
+  23: ' a calm, happy face',
  },
  "29": {
   3: ' Terrified, wet eyes, real panic.',

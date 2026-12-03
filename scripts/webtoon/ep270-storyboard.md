@@ -129,7 +129,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 
 ### 컷 14 · 클로즈업
 - 장면: 지은이 그 팔찌를 손끝으로 만진다.
-- 대사: 지은: 아직도 차네. 군대에서 군번줄에 묶었다며.
+- 대사: 지은: 내 팔찌, 아직도 차네. 군대에서 군번줄에 묶었다며.
 - 참조 그림: 06_jieun_front.png
 - 프롬프트:
 ```
