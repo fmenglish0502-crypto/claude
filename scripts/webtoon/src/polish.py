@@ -1545,6 +1545,13 @@ EXPR = {
   23: ' Stern and certain.',
   25: ' Cold, accusing eyes.',
  },
+ "332": {
+  18: ' a worried, happy face',
+  20: ' a tense, nervous face',
+ },
+ "335": {
+  22: ' {J} standing and smiling while he is holding a strand of hair',
+ },
  "34": {
   1: ' {T} looks furious and ashamed; {H} looks defiant.',
   8: ' {Y} looks outraged.',
