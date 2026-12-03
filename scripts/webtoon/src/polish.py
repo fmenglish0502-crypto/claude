@@ -1477,9 +1477,19 @@ EXPR = {
  "305": {
   9: ' sad expression',
  },
+ "308": {
+  3: ' sad, sorry expression',
+ },
+ "309": {
+  22: ' smiling, happy expression',
+  23: ' standing, holding an apron',
+ },
  "31": {
   11: ' Her face is cold and secretive.',
   18: ' Her eyes are wide awake and cold.',
+ },
+ "310": {
+  1: ' standing, holding a container',
  },
  "32": {
   17: ' Shame and cowardice in his trembling jaw.',
