@@ -984,6 +984,43 @@ EXPR = {
   20: ' serious face.',
   23: ' nervous, serious face.',
  },
+ "191": {
+  1: ' tense, serious face.',
+  3: ' {E} sitting still behind the wheel with a sad, tense face.',
+  14: ' worried face.',
+  21: ' sad, tired face.',
+  23: ' worried, surprised face.',
+ },
+ "192": {
+  1: ' {J} with a calm, serious face; {E} with a surprised face.',
+  11: ' sad, surprised face.',
+  20: ' both with calm, sad faces.',
+ },
+ "194": {
+  21: ' {T} sitting at the desk holding a pen with a calm, serious face.',
+  22: ' tense, sad face.',
+ },
+ "195": {
+  1: ' {T} sitting at the desk holding a pen with a calm, serious face.',
+  6: ' hopeful, calm face.',
+  11: ' tired face.',
+  12: ' shocked, terrified face.',
+  14: ' panicked, terrified face.',
+  16: ' worried, sad face.',
+  17: ' worried, terrified face.',
+  22: ' shocked, sad face.',
+  25: ' desperate, tense face.',
+ },
+ "196": {
+  13: ' tired, sad face.',
+ },
+ "197": {
+  6: ' {J} with a tense, calm face; {E} with a nervous, hopeful face.',
+  24: ' worried, desperate face.',
+ },
+ "199": {
+  7: ' all three standing still in the snow.',
+ },
  "20": {
   5: ' Calm and silent, a steady protective expression.',
   8: ' {H} is crying angrily; {T} looks flustered and desperate.',
@@ -992,6 +1029,10 @@ EXPR = {
   20: ' {S} looks furious and cold; {T} looks irritated.',
   22: ' A cutting, quiet, disappointed look.',
   23: ' A sad, determined expression.',
+ },
+ "200": {
+  4: ' {F} with a sad, gentle face; {J} crying.',
+  6: ' {T} with a shocked, desperate face.',
  },
  "21": {
   6: ' A carefree teenage grin, unaware.',
