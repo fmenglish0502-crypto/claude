@@ -1,7 +1,7 @@
 A = " He wears a Korean army dress uniform with a discharge corsage, NOT casual clothes."
 TITLE = "170화 — 「전역」"
 CORE = "11월. 태준 전역. 위병소 앞에 아빠·서준·유나가 기다린다. 태준: \"나 이제 안 늦을 거야.\" 그날 저녁, 서준 휴대폰에 예린 문자가 온다."
-NEXT = ["예린 문자: \"지은이 다음 달에 한국 들어온대. 복학한대. 남자친구랑.\"", "171화 「남자친구랑」"]
+NEXT = ["예린 문자: \"지은이 내년 8월에 한국 들어온대. 2학기 복학한대. 남자친구랑.\"", "171화 「남자친구랑」"]
 CUTS = [
  ("SEQ", "① 위병소"),
  (1, "전체", "11월. 부대 정문. 단풍이 떨어진다. 가족들.",
@@ -60,4 +60,4 @@ CUTS = [
  (25, "클로즈업", "끓어 넘치는 라면.",
   "자막: 171화 — 「남자친구랑」", "Close-up of a pot of instant noodles boiling over on the stove, foam spilling, warm light. No people."),
 ]
-PHONE = {21: ("chat", {"name": "최예린", "msgs": [("L", "서준아"), ("L", "지은이 다음 달에 한국 들어온대. 복학한대."), ("L", "근데… 남자친구랑 같이 온대.")]})}
+PHONE = {21: ("chat", {"name": "최예린", "msgs": [("L", "서준아"), ("L", "지은이 내년 8월에 한국 들어온대. 2학기 복학한대."), ("L", "근데… 남자친구랑 같이 온대.")]})}

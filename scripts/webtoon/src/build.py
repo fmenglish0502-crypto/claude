@@ -18,6 +18,7 @@ CH = {
        "navy school blazer worn open, loosened burgundy ribbon tie, small earrings)", None),
  "R": ("박하은", "Park Haeun (20-year-old Korean college freshman, short wavy light-brown hair, round glasses, freckles, cheerful round face, oversized pastel hoodie, casual clothes)", None),
  "E": ("제이든 하", "Jayden Ha (21-year-old Korean-American college student, 185cm, strikingly handsome, slightly long wavy dark-brown hair, warm amber-brown eyes, gentle easy smile with a dimple, small silver ear cuff, casual clothes: denim jacket or soft plain sweater)", None),
+ "O": ("오다은", "Oh Daeun (20-year-old Korean college freshman, high ponytail with wispy curled bangs, round bright puppy-like eyes, rosy cheeks, petite, sporty pastel zip-up jacket and jeans)", None),
  "M": ("지은 엄마", "Jieun's mother (Korean woman in her late 40s, shoulder-length dark hair, kind but tired eyes, cardigan)", None),
  "F": ("태준 아빠", "Taejun's father (Korean man in his late 40s, black hair with gray streaks, handsome but worn-out face, loose shirt)", None),
 }
@@ -47,13 +48,15 @@ AURA = {
  "U": "aura of sunny chaotic mood-maker energy, honest and warm underneath",
  "R": "aura of bubbly talkative warmth",
  "E": "aura of sunny calm warmth hiding an old private grief, attentive patient eyes",
+ "O": "aura of bright earnest puppy-like energy, eager to please",
  "M": "aura of warm motherly tiredness",
  "F": "aura of a broken, lonely, regretful father",
 }
 SHORT_HAIR_FROM = 36
 # 2부(101화~): 대학생. 교복 대신 사복. 얼굴·머리는 그대로.
 COLLEGE_FROM = 101
-BUZZ_FROM, BUZZ_TO = 137, 176  # 136화 머리 깎음 ~ 175화 복학(조금 자란 짧은 머리)
+BUZZ_FROM, BUZZ_TO = 137, 172  # 136화 머리 깎음 ~ 171화(전역 직후)
+GROW_FROM, GROW_TO = 172, 201  # 전역 뒤 9개월: 짧게 자란 머리
 COLLEGE = {
  "T": "Kang Taejun (20-year-old Korean college freshman, 186cm, slim and tall, tousled jet-black hair with long bangs falling over his eyes, "
       "sharp half-lidded dark eyes, pale skin, lazy charming smile, casual clothes NOT school uniform: black wool coat or dark jacket over a gray hoodie or plain knit, dark jeans)",
@@ -67,7 +70,7 @@ COLLEGE = {
  "D": "Kang Daejun (20-year-old Korean college student, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, "
       "warm brown eyes, casual clothes NOT school uniform: navy coat)",
 }
-SHORT = {"T": "Taejun", "J": "Jieun", "D": "Daejun", "Y": "Yerin", "S": "Seojun", "H": "Sohee", "U": "Yuna", "R": "Haeun", "E": "Jayden", "M": "Jieun's mother", "F": "Taejun's father"}
+SHORT = {"T": "Taejun", "J": "Jieun", "D": "Daejun", "Y": "Yerin", "S": "Seojun", "H": "Sohee", "U": "Yuna", "R": "Haeun", "E": "Jayden", "O": "Daeun", "M": "Jieun's mother", "F": "Taejun's father"}
 try:
     import polish
 except ImportError:
@@ -97,6 +100,9 @@ def render(mod, num):
     if BUZZ_FROM <= int(num) < BUZZ_TO:  # 입대~복학 직후: 태준 머리 짧음
         fmt["T"] = fmt["T"].replace("tousled jet-black hair with long bangs falling over his eyes", "very short military buzz-cut black hair (NOT long bangs)")
         lock = lock + " Exception: Taejun's hair is now a very short military buzz cut, unlike the reference."
+    if GROW_FROM <= int(num) < GROW_TO:
+        fmt["T"] = fmt["T"].replace("tousled jet-black hair with long bangs falling over his eyes", "short tousled jet-black hair with short bangs above the eyebrows (shorter than in the reference, grown out after the army)")
+        lock = lock + " Exception: Taejun's hair is now short with short bangs, shorter than in the reference."
     moods = (polish.MOOD.get(num, []) if polish else [])
     exprs = (polish.EXPR.get(num, {}) if polish else {})
     seq_i = -1

@@ -19,7 +19,7 @@ RULES = {
  "분위기": r"golden|summer heat|hot july|dim|dark|bright|pale|harsh|hush|silence|silent|quiet|tension|tense|chaos|noisy|air|sepia|memory|light|glow|sun|sunset|dusk|dawn|morning|night|evening|rain|mist|fog|snow|shadow|lamp|moon|fluorescent|neon|bokeh|"
            r"atmosphere|mood|cinematic|dramatic|warm|cold blue|gray|grey|sky|sea|wind|spring|summer|petal|cherry|firelight|fire|sparks",
 }
-PEOPLE = re.compile(r"\{[TJDYSHMFURE]\}")
+PEOPLE = re.compile(r"\{[TJDYSHMFUREO]\}")
 
 def load(ep):
     s = importlib.util.spec_from_file_location("e", os.path.join(HERE, f"ep{ep}.py")); m = importlib.util.module_from_spec(s); s.loader.exec_module(m)

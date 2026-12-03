@@ -239,5 +239,5 @@ Close-up of a pot of instant noodles boiling over on the stove, foam spilling, w
 
 ## 다음 화 떡밥
 
-- 예린 문자: "지은이 다음 달에 한국 들어온대. 복학한대. 남자친구랑."
+- 예린 문자: "지은이 내년 8월에 한국 들어온대. 2학기 복학한대. 남자친구랑."
 - 171화 「남자친구랑」
