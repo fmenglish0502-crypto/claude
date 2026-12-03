@@ -1177,6 +1177,30 @@ EXPR = {
   14: ' terrified face. shocked, scared face.',
   19: ' crying, sad.',
  },
+ "231": {
+  7: ' standing at the laptop table',
+ },
+ "232": {
+  4: ' a sad, tense face',
+ },
+ "234": {
+  8: ' a sad, worried face',
+ },
+ "235": {
+  3: ' walking fast behind him',
+  16: ' a sad, tired face',
+ },
+ "236": {
+  6: ' sitting behind the wheel, holding it tight',
+  7: ' sitting at his desk, holding the phone',
+  12: ' an angry face',
+  13: ' a shocked face',
+ },
+ "239": {
+  5: ' a worried, tense face',
+  10: ' running',
+  18: ' a tense, worried face',
+ },
  "24": {
   8: ' Overwhelmed, eyes squeezed shut, tears falling onto the letter.',
   9: ' {F} looks drunk and miserable.',
@@ -1184,6 +1208,9 @@ EXPR = {
   14: ' A cold, hardening face.',
   15: ' Fearful determination, shutting his heart.',
   23: ' Ordinary morning calm, about to be shocked.',
+ },
+ "240": {
+  17: ' a sad face',
  },
  "25": {
   4: ' Thoughtful, anxious eyes.',
