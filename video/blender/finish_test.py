@@ -77,7 +77,7 @@ for start, who, _, text, end in LINES:
                 f"x=(w-text_w)/2:y=h*0.70:borderw=7:bordercolor=black:enable='{en}'")
 # 끝: 시청자에게 질문(댓글 유도)
 q = "between(t,8.3,10)"
-draw.append(f"drawbox=x=0:y=h*0.12:w=w:h=150:color=black@0.55:t=fill:enable='{q}'")
+draw.append(f"drawbox=x=0:y=ih*0.12:w=iw:h=150:color=black@0.55:t=fill:enable='{q}'")
 draw.append(f"drawtext=fontfile={FONT}:text='여러분이라면?':fontcolor=white:fontsize=52:"
             f"x=(w-text_w)/2:y=h*0.12+18:enable='{q}'")
 draw.append(f"drawtext=fontfile={FONT}:text='봐준다 vs 이른다':fontcolor=0xFFD23F:fontsize=56:"
