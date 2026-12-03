@@ -1124,6 +1124,42 @@ EXPR = {
   24: ' Desperate and pained, limping fast.',
   25: ' Conflicted and guilty, unable to move.',
  },
+ "221": {
+  7: ' {R} and {O} sitting in the van with calm faces.',
+  16: ' surprised faces.',
+ },
+ "222": {
+  15: ' calm, focused faces.',
+  23: ' surprised, tense face.',
+ },
+ "223": {
+  1: ' worried, surprised face.',
+  10: ' sad faces.',
+  12: ' surprised face.',
+ },
+ "224": {
+  6: ' calm face.',
+  13: ' surprised face.',
+ },
+ "225": {
+  10: ' calm face.',
+  17: ' calm faces.',
+ },
+ "226": {
+  24: ' sad, surprised face.',
+ },
+ "227": {
+  8: ' surprised face.',
+  14: ' High angle, close-up.',
+ },
+ "228": {
+  5: ' calm face.',
+  10: ' calm, flustered face.',
+  11: ' both sitting at their desks with tired, calm faces.',
+ },
+ "229": {
+  18: ' worried face.',
+ },
  "23": {
   1: ' Anxious and focused, biting her lip.',
   2: ' Worried and determined.',
@@ -1136,6 +1172,10 @@ EXPR = {
   18: ' Gentle, careful curiosity.',
   22: ' A long, tormented, conflicted stare. His eyes are dark and conflicted, brows knitted.',
   23: ' Agonized, tempted, guilty eyes.',
+ },
+ "230": {
+  14: ' terrified face.',
+  19: ' crying, sad.',
  },
  "24": {
   8: ' Overwhelmed, eyes squeezed shut, tears falling onto the letter.',
