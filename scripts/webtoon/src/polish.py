@@ -1552,6 +1552,12 @@ EXPR = {
  "335": {
   22: ' {J} standing and smiling while he is holding a strand of hair',
  },
+ "337": {
+  14: ' a shocked, worried face',
+ },
+ "339": {
+  22: ' a tired, surprised face',
+ },
  "34": {
   1: ' {T} looks furious and ashamed; {H} looks defiant.',
   8: ' {Y} looks outraged.',
