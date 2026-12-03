@@ -1471,6 +1471,12 @@ EXPR = {
   1: ' tense, shy expression',
   17: ' tense expression',
  },
+ "302": {
+  18: ' calm, peaceful expression',
+ },
+ "305": {
+  9: ' sad expression',
+ },
  "31": {
   11: ' Her face is cold and secretive.',
   18: ' Her eyes are wide awake and cold.',
