@@ -1257,6 +1257,26 @@ EXPR = {
   4: ' a worried face',
   14: ' a shy face',
  },
+ "251": {
+  4: ' a shy smile',
+ },
+ "253": {
+  9: ' sitting at a desk',
+  13: ' a crying, sad face',
+ },
+ "254": {
+  16: ' driving {T} sitting behind the wheel, holding it',
+  19: ' sitting at the desk, holding the phone',
+ },
+ "255": {
+  20: ' a calm, tense face',
+ },
+ "257": {
+  24: ' a worried face',
+ },
+ "258": {
+  8: ' a calm, sad face',
+ },
  "26": {
   1: ' Flustered and caught, nervous eyes.',
   2: ' Stunned disbelief.',
@@ -1270,6 +1290,9 @@ EXPR = {
   20: ' Hollow and lost.',
   21: ' Self-hatred and pain, eyes squeezed shut.',
   24: ' A lonely, broken figure.',
+ },
+ "260": {
+  18: ' a calm, focused face',
  },
  "27": {
   1: ' An empty, depressing feeling, no one in frame but signs of neglect.',
