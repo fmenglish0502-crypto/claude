@@ -166,6 +166,15 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 - **안전 구역(12-01, 사용자 피드백 "틱톡 캡션에 말풍선이 가려짐"):** make_episode.py SAFE_TOP 260 / SAFE_BOTTOM 520 / 말풍선 중심 CX=W/2-60(오른쪽 버튼 피함). 예고 띠는 아래 안전선 바로 위. 1·2화 영상 다시 만듦(인스타·유튜브 1화는 옛 배치로 이미 올라감).
 - 로그인: `higgsfield auth login`을 백그라운드로 켜고 `~/higgsfield-auth-*/sign-in.html` 안의 주소를 사용자에게 줌 → 사용자가 로그인 후 오류 화면 주소(localhost:8765/callback?code=…)를 붙여 주면 여기서 curl로 그 주소를 열어 마무리.
 
+### ★ 참고 영상 분석 + 블렌더 3D 시험 (2026-12-03) — **영상 만들기 전에 `scripts/research/2026-12-03-tiktok-refs.md` 먼저 읽기**
+- 사용자가 보낸 틱톡 4개 분석: ① 로블록스풍 3D 쇼츠 공식(첫 2초 이상한 능력, 3~8초 일화가 커짐, 끝에 시청자 질문, 컷=낱말, 1.5배+음높이↑)
+  ② 지도 해설 정보 영상(사람 얼굴 없음 → 만들기 쉬움, 2~3분, 시사보다 잘 안 변하는 상식 주제 추천) ③④ 스킬 소개 → HyperFrames 스킬 설치.
+- 틱톡 받기: 환경에 tiktok·영상 서버 주소 허용됨. 방법은 위 문서 맨 위.
+- **블렌더 3D 시험판:** `video/blender/block_test.py`(직접 만든 블록 캐릭터 민지·준호, 교실, 10초, 컷 5개) → `finish_test.py`(목소리·효과음·자막·끝 질문).
+  설치: `python3.11 -m pip install bpy`(블렌더 5.0, apt는 서버 시간 초과). EEVEE는 그래픽카드 없어 안 됨 → CYCLES CPU(16샘플, 540x960 한 장 약 5~9초).
+  주의: 상자 만들 때 원점에서 만들고 위치를 나중에 줘야 함(안 그러면 몸이 흩어짐). 팔이 카메라 쪽으로 뻗으면 얼굴 가림 → 상대 쪽으로.
+  로블록스 공식 옷·얼굴은 쓰지 않음(로블록스 소유).
+
 ### ★ 새로 넣은 스킬 (2026-11-30, 출처: go.nicksaraev.com/resources 추천 목록)
 - `.claude/skills/remotion` (Remotion 공식 스킬 묶음: React 코드로 움직이는 영상 → "애니메이션 아님" 피드백 해결용. 다음 시험판에 써 보기로 함)
 - `humanizer`(AI 티 지우기, 영어 기준) + `copywriting`(marketingskills 중 하나) → fm-marketing 블로그 틀 7번에 연결.
