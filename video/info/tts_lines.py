@@ -1,7 +1,7 @@
 """정보 영상 해설 목소리 만들기.
 
 사용법: HF_HUB_DISABLE_XET=1 python3 tts_lines.py <lines.json> <출력폴더> [목소리 M3] [속도 1.12]
-결과: <출력폴더>/<id>.wav (44.1kHz 모노) + timing.json([{id,text,dur}])
+"say"(읽는 글, 숫자는 한글로)가 있으면 그걸 읽음. 결과: <출력폴더>/<id>.wav (44.1kHz 모노) + timing.json([{id,text,dur}])
 """
 import json
 import os
@@ -23,7 +23,7 @@ tts = TTS(auto_download=True)
 style = tts.get_voice_style(voice)
 res = []
 for ln in lines:
-    w, _ = tts.synthesize(ln["text"], voice_style=style, lang="ko", speed=speed, total_steps=10)
+    w, _ = tts.synthesize(ln.get("say", ln["text"]), voice_style=style, lang="ko", speed=speed, total_steps=10)
     w = np.asarray(w, dtype=np.float32).reshape(-1)
     raw = f"{out}/{ln['id']}_raw.wav"
     with wave.open(raw, "wb") as f:

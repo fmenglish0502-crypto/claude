@@ -24,7 +24,7 @@ shutil.copy(GSAP, os.path.join(PROJ, "assets", "gsap.min.js"))
 
 timing = json.load(open(os.path.join(WORK, "voice", "timing.json"), encoding="utf-8"))
 MAP = json.load(open(os.path.join(WORK, "map.json")))
-GAP, LEAD, TAIL = 0.35, 0.4, 1.6
+GAP, LEAD, TAIL = 0.12, 0.2, 1.2  # 12-04 피드백 "속도감 없음" → 줄 사이 간격 줄임
 
 # ── 해설 이어 붙이기 + 장면 시간표 ──
 t = LEAD
@@ -46,7 +46,7 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex",
 json.dump({"total": TOTAL, "cue": cue}, open(os.path.join(WORK, "cues.json"), "w"), indent=1)
 
 # ── 자막: 문장부호로 나눠 글자 수 비율로 시간 배분 ──
-KEY = ["5%", "5241", "8000", "650만", "500억", "20%", "5.92%", "사이드카", "절반", "10조 4천억", "11.7%", "9,579억",
+KEY = ["5%", "5241", "8000", "650만", "500억", "20%", "5.92%", "사이드카", "절반", "10조 4천억", "11.7%", "9579억", "폭락", "650만 원",
        "금리", "환율", "관세", "빚투", "증시안정펀드", "18년", "성적표", "미국 선거", "트럼프", "투자 권유", "오픈AI", "삼성전자", "SK하이닉스"]
 
 
@@ -90,6 +90,7 @@ for ln in timing:
 
 # ── 장면 그래픽 ──
 H, J = [], []  # html, js
+WHOOSH = []  # 장면 바뀔 때 휙 소리 시각
 P = MAP["pts"]
 
 
@@ -106,8 +107,9 @@ def frag(sid, html, end=None):
     H.append(f'<div id="g_{sid}" class="grp">{html}</div>')
     a = T(sid) - 0.05
     b = end if end is not None else E(sid) + GAP
-    J.append(f'tl.fromTo("#g_{sid}",{{autoAlpha:0}},{{autoAlpha:1,duration:0.2}},{a});'
-             f'tl.to("#g_{sid}",{{autoAlpha:0,duration:0.2}},{b - 0.2:.3f});')
+    J.append(f'tl.fromTo("#g_{sid}",{{autoAlpha:0,scale:1.06,y:24}},{{autoAlpha:1,scale:1,y:0,duration:0.18,ease:"power3.out"}},{a});'
+             f'tl.to("#g_{sid}",{{autoAlpha:0,scale:0.97,duration:0.12}},{b - 0.12:.3f});')
+    WHOOSH.append(round(max(a, 0), 3))
 
 
 def pop(sel, at, d=0.45, frm="scale:0.6", ease="back.out(1.8)"):
@@ -505,3 +507,4 @@ shutil.copy(os.path.join(WORK, "land.png"), os.path.join(PROJ, "assets", "land.p
 shutil.copy(os.path.join(WORK, "narration.wav"), os.path.join(PROJ, "assets", "narration.wav"))
 open(os.path.join(PROJ, "index.html"), "w", encoding="utf-8").write(html)
 print("total", TOTAL, "scenes", len(cue), "captions", n)
+json.dump({"total": TOTAL, "whoosh": sorted(set(WHOOSH))}, open(os.path.join(WORK, "sfx.json"), "w"))
