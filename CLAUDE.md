@@ -290,7 +290,7 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 - **작업 순서 (2026-12-04 사용자 지시): 줄거리 먼저 짜서 보여 주고 → 허가 받고 → 그다음 영상 제작.** 허가 전엔 그림·렌더 시작 금지.
 - [로블] 1편 대본 초안 `scripts/roblox/ep01.md`(누나는 무개념을 멈춘다, 허가 대기).
 - **[정보] 1편 완성(12-04, 허가 받고 제작):** `output/info/info01-kospi.mp4`(**2차판 2분 6초**, 1080x1920). 2차 피드백 반영: 숫자는 lines.json `say`에 한글로(자막은 숫자), 존댓말 뉴스체, 목소리 M5 속도 1.3(해설 전용, 다른 시리즈와 겹치지 않게), 배경음악 없음 + 장면 전환 '휙' 소리, 줄 간격 0.12초. 목소리 비교 `output/info/voice-samples-1F3-2F4-3M4-4M5.m4a`, 게시 글 `output/info/captions-info01.md`(게시는 사용자 확인 후).
-  1~10편 방향 `scripts/info/series-plan.md`(2편부터 허가 대기). 만드는 법: `video/info/ep01_lines.json`(대사) → `tts_lines.py`(M3, 1.05) →
+  1~10편 방향 `scripts/info/series-plan.md`(2편부터 허가 대기). **12-04 사용자: 주식만 말고 세계정세·경제·사회·문화까지 → `scripts/info/world-plan.md`(2~9편 콘티, 허가 대기; 2 트럼프 참패 → 3 호르무즈 → 4 이란 → 5 러·우 → 6 환율 → 7 스시자로 → 8 달라지는 돈).** 1편 틱톡 글 `output/info/tiktok-info01-caption.txt`, 업리카 미디어 med_7152c57416a612b8(게시 승인 대기). 만드는 법: `video/info/ep01_lines.json`(대사) → `tts_lines.py`(M3, 1.05) →
   `map.mjs`(지도 경로, npm d3-geo·world-atlas·topojson-client) + `land.js`(땅 PNG) → `build_ep01.py`(HyperFrames 형식 HTML, GSAP) →
   `render_frames.js`(Playwright로 프레임마다 찍기, 4개 동시에 약 3분) → ffmpeg(+tension BGM, -14.5 LUFS).
   주의: cdn.jsdelivr는 막힘 → gsap은 npm으로 받아 assets에. 나눔고딕은 TSI 표를 지워야 브라우저가 읽음(fontTools).
