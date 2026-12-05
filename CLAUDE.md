@@ -165,7 +165,8 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 - **4화 완성(12-01):** `output/webtoon/ep04.mp4`(54초), 글 `captions-ep04.md`, 틱톡 1~4화 합본 `output/webtoon/webtoon-ep1-4-compilation.mp4`(3분 42초). 4화 게시는 사용자 확인 후. 남은 크레딧 15.76.
 - **5화(보류용) 완성(12-01):** `output/webtoon/ep05.mp4`(59초), 글 `captions-ep05.md`. 1~4화 반응 보고 게시. AI 19컷 + 휴대폰 2컷 + 다시 쓰기 1컷(4화 23) + 확대 3컷(4←3, 9←8, 19←17).
   편 파일에 EXTRA={컷: 덧붙일 영어 문장}(사복·각도), NO_AI={컷…}(AI로 안 그리는 컷) 쓸 수 있음. **남은 크레딧 1.51 → 다음 충전(약 한 달 뒤)까지 새 그림 불가.**
-- **4화 예약(12-02, 사용자 승인):** 유튜브·인스타 12-04 19:45 KST post_545fd323b935dc39.
+- **4화 게시됨(12-04):** 유튜브 https://www.youtube.com/watch?v=7bbL_JX9FEs · 인스타 https://www.instagram.com/reel/DghhSsNI0K6/ (post_545fd323b935dc39).
+- **5화 예약(12-05, 사용자 "웹툰 5회 먼저"):** 유튜브·인스타 12-05 19:45 KST post_a1eb6c496d64ca43. 틱톡은 사용자가 직접(글 `captions-ep05.md`).
 - **6~10화 콘티 완성(12-02, 사용자 요청 "10화까지"):** `scripts/webtoon/ep06~10-storyboard.md`. 새 인물 한소희(태준 여친, build.py CH "H", 참조 그림 아직 없음 → 그리기 전에 소희 시트 1장 만들기).
   6 축하해 → 7 같은 방향(대준이 맞은편 집) → 8 떨어져(소문, 태준 침묵) → 9 위로받으러 온 남자(밤 놀이터) → 10 같은 조(태준의 거짓말, 수학여행 3조) → 11화 떡밥 「제주행 비행기」.
   휴대폰 컷 7개는 미리 그려 둠(output/webtoon/hf/ep06~10). 그림은 다음 달 크레딧 충전 후(한 화 약 15~17크레딧).
@@ -290,7 +291,8 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 - **작업 순서 (2026-12-04 사용자 지시): 줄거리 먼저 짜서 보여 주고 → 허가 받고 → 그다음 영상 제작.** 허가 전엔 그림·렌더 시작 금지.
 - [로블] 1편 대본 초안 `scripts/roblox/ep01.md`(누나는 무개념을 멈춘다, 허가 대기).
 - **[정보] 1편 완성(12-04, 허가 받고 제작):** `output/info/info01-kospi.mp4`(**2차판 2분 6초**, 1080x1920). 2차 피드백 반영: 숫자는 lines.json `say`에 한글로(자막은 숫자), 존댓말 뉴스체, 목소리 M5 속도 1.3(해설 전용, 다른 시리즈와 겹치지 않게), 배경음악 없음 + 장면 전환 '휙' 소리, 줄 간격 0.12초. 목소리 비교 `output/info/voice-samples-1F3-2F4-3M4-4M5.m4a`, 게시 글 `output/info/captions-info01.md`(게시는 사용자 확인 후).
-  1~10편 방향 `scripts/info/series-plan.md`(2편부터 허가 대기). **12-04 사용자: 주식만 말고 세계정세·경제·사회·문화까지 → `scripts/info/world-plan.md`(2~9편 콘티, 허가 대기; 2 트럼프 참패 → 3 호르무즈 → 4 이란 → 5 러·우 → 6 환율 → 7 스시자로 → 8 달라지는 돈).** 1편 틱톡 글 `output/info/tiktok-info01-caption.txt`, 업리카 미디어 med_7152c57416a612b8(게시 승인 대기). 만드는 법: `video/info/ep01_lines.json`(대사) → `tts_lines.py`(M3, 1.05) →
+  1~10편 방향 `scripts/info/series-plan.md`(2편부터 허가 대기). **12-04 사용자: 주식만 말고 세계정세·경제·사회·문화까지 → `scripts/info/world-plan.md`(2~9편 콘티, 허가 대기; 2 트럼프 참패 → 3 호르무즈 → 4 이란 → 5 러·우 → 6 환율 → 7 스시자로 → 8 달라지는 돈).** 1편 틱톡 글 `output/info/tiktok-info01-caption.txt`. **1편 예약(12-05, 사용자 승인): 유튜브·인스타 12-05 21:00 KST post_e3df74f208f958ba.** 콘티 2~9편은 사용자 "응"(12-05) → 2편(트럼프)부터 제작 가능(만들기 직전 숫자 다시 검색).
+- **계정 운영(12-05 사용자): 지금은 한 계정(레이지오너/penguin)에 여러 줄기를 실험으로 올리고, 반응 좋은 줄기부터 하나씩 계정을 분리한다.** 만드는 법: `video/info/ep01_lines.json`(대사) → `tts_lines.py`(M3, 1.05) →
   `map.mjs`(지도 경로, npm d3-geo·world-atlas·topojson-client) + `land.js`(땅 PNG) → `build_ep01.py`(HyperFrames 형식 HTML, GSAP) →
   `render_frames.js`(Playwright로 프레임마다 찍기, 4개 동시에 약 3분) → ffmpeg(+tension BGM, -14.5 LUFS).
   주의: cdn.jsdelivr는 막힘 → gsap은 npm으로 받아 assets에. 나눔고딕은 TSI 표를 지워야 브라우저가 읽음(fontTools).
