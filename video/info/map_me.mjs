@@ -1,6 +1,6 @@
 // [정보] 3편용 중동~한국 지도 (중심 경도 90도). 사용법: node map_me.mjs <out.json>  (tools 폴더에서 실행)
 import fs from 'fs';
-import {geoEquirectangular, geoPath} from 'd3-geo';
+import {geoEquirectangular, geoPath, geoContains} from 'd3-geo';
 import {feature} from 'topojson-client';
 const topo = JSON.parse(fs.readFileSync('node_modules/world-atlas/countries-10m.json'));
 const all = feature(topo, topo.objects.countries);
@@ -24,5 +24,10 @@ const routes={
   gulf:line([[50.2,26.7],[53,26.4],[56.4,26.55],[58,24],[62,20],[72,10],[80,5]]),
   sea:line([[80,5],[95,6],[103,1.5],[110,10],[120,22],[126,32],[129.3,35.4]]),
   red:line([[38.06,24.09],[40.5,19],[43.4,12.6],[51,11.5],[65,8],[80,5]])};
-fs.writeFileSync(process.argv[2], JSON.stringify({W,H,land,hl,pts,routes}));
+// 이란 안의 고른 점들(시위·파업 표시용)
+const irF=all.features.find(f=>f.id==='364'); const irDots=[];
+for(let la=38.5;la>26;la-=1.6) for(let lo=45.5;lo<62;lo+=1.7){ if(geoContains(irF,[lo,la])) irDots.push(P([lo,la])); }
+pts.TEH=P([51.4,35.7]); pts.BND=P([56.27,27.18]);
+fs.writeFileSync(process.argv[2], JSON.stringify({W,H,land,hl,pts,routes,irDots}));
+console.log('irDots', irDots.length);
 console.log(pts, land.length);
