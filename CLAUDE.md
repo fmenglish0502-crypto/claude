@@ -168,6 +168,9 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 - **안전 구역(12-01, 사용자 피드백 "틱톡 캡션에 말풍선이 가려짐"):** make_episode.py SAFE_TOP 260 / SAFE_BOTTOM 520 / 말풍선 중심 CX=W/2-60(오른쪽 버튼 피함). 예고 띠는 아래 안전선 바로 위. 1·2화 영상 다시 만듦(인스타·유튜브 1화는 옛 배치로 이미 올라감).
 - 로그인: `higgsfield auth login`을 백그라운드로 켜고 `~/higgsfield-auth-*/sign-in.html` 안의 주소를 사용자에게 줌 → 사용자가 로그인 후 오류 화면 주소(localhost:8765/callback?code=…)를 붙여 주면 여기서 curl로 그 주소를 열어 마무리.
 
+### ★ 손그림 만화 쇼츠 자료 (2026-12-07)
+- 사용자가 보낸 https://aitrend-library.pages.dev/g/claude-cartoon-shorts/ (허용 주소에 추가함). @treyscalez 만화 프롬프트 한국어판: 그림을 전부 코드(파이썬 SVG→rsvg-convert→ffmpeg)로 그리는 옛날 잉크 만화풍 + 그림 AI용 프롬프트 틀. 남의 자료라 저장소에 복사하지 않음. 힉스필드 크레딧 없이 시험해 볼 수 있음.
+
 ### ★ 새로 넣은 스킬 (2026-11-30, 출처: go.nicksaraev.com/resources 추천 목록)
 - `.claude/skills/remotion` (Remotion 공식 스킬 묶음: React 코드로 움직이는 영상 → "애니메이션 아님" 피드백 해결용. 다음 시험판에 써 보기로 함)
 - `humanizer`(AI 티 지우기, 영어 기준) + `copywriting`(marketingskills 중 하나) → fm-marketing 블로그 틀 7번에 연결.
