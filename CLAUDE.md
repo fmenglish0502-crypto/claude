@@ -171,6 +171,10 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 ### ★ 손그림 만화 쇼츠 자료 (2026-12-07)
 - 사용자가 보낸 https://aitrend-library.pages.dev/g/claude-cartoon-shorts/ (허용 주소에 추가함). @treyscalez 만화 프롬프트 한국어판: 그림을 전부 코드(파이썬 SVG→rsvg-convert→ffmpeg)로 그리는 옛날 잉크 만화풍 + 그림 AI용 프롬프트 틀. 남의 자료라 저장소에 복사하지 않음. 힉스필드 크레딧 없이 시험해 볼 수 있음.
 
+### ★ AutoClip 스킬 (2026-12-08, 사용자 요청: 롱폼→숏폼 자동 자르기)
+- `.claude/skills/autoclip` (github.com/zhouxiaoka/autoclip, MIT, 내용 확인함). 스킬은 설명서일 뿐, 실제 프로그램은 `pip install autoclip-mcp` 필요.
+- 12-08 프로그램 설치는 자동 안전 검사가 막음 → 사용자가 허용하면 설치. 키 없는 방식: `autoclip ingest <영상>` → 내가 자막 보고 자를 곳 계획 → `autoclip render <id> --plan plan.json`.
+
 ### ★ 새로 넣은 스킬 (2026-11-30, 출처: go.nicksaraev.com/resources 추천 목록)
 - `.claude/skills/remotion` (Remotion 공식 스킬 묶음: React 코드로 움직이는 영상 → "애니메이션 아님" 피드백 해결용. 다음 시험판에 써 보기로 함)
 - `humanizer`(AI 티 지우기, 영어 기준) + `copywriting`(marketingskills 중 하나) → fm-marketing 블로그 틀 7번에 연결.
