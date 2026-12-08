@@ -183,6 +183,14 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 - **안전 구역(12-01, 사용자 피드백 "틱톡 캡션에 말풍선이 가려짐"):** make_episode.py SAFE_TOP 260 / SAFE_BOTTOM 520 / 말풍선 중심 CX=W/2-60(오른쪽 버튼 피함). 예고 띠는 아래 안전선 바로 위. 1·2화 영상 다시 만듦(인스타·유튜브 1화는 옛 배치로 이미 올라감).
 - 로그인: `higgsfield auth login`을 백그라운드로 켜고 `~/higgsfield-auth-*/sign-in.html` 안의 주소를 사용자에게 줌 → 사용자가 로그인 후 오류 화면 주소(localhost:8765/callback?code=…)를 붙여 주면 여기서 curl로 그 주소를 열어 마무리.
 
+### ★ 손그림 만화 쇼츠 자료 (2026-12-07)
+- 사용자가 보낸 https://aitrend-library.pages.dev/g/claude-cartoon-shorts/ (허용 주소에 추가함). @treyscalez 만화 프롬프트 한국어판: 그림을 전부 코드(파이썬 SVG→rsvg-convert→ffmpeg)로 그리는 옛날 잉크 만화풍 + 그림 AI용 프롬프트 틀. 남의 자료라 저장소에 복사하지 않음. 힉스필드 크레딧 없이 시험해 볼 수 있음.
+
+### ★ AutoClip 스킬 (2026-12-08, 사용자 요청: 롱폼→숏폼 자동 자르기)
+- `.claude/skills/autoclip` (github.com/zhouxiaoka/autoclip, MIT, 내용 확인함). 스킬은 설명서일 뿐, 실제 프로그램은 `pip install autoclip-mcp` 필요.
+- 12-08 설치 완료(사용자 허용). 컨테이너가 바뀌면 다시: `python3 -m venv /root/autoclip-venv && /root/autoclip-venv/bin/pip install -U pip setuptools wheel && /root/autoclip-venv/bin/pip install autoclip-mcp faster-whisper && ln -sf /root/autoclip-venv/bin/autoclip /usr/local/bin/autoclip` (시스템 pip은 pysrt 빌드 실패). `autoclip doctor`로 확인, 모델 키 ✗는 무시(키 없는 방식 사용).
+- 틱톡 사진 게시물(/photo/)은 여기서 내용이 안 열림(데이터 서버 막힘) → 사용자에게 캡처 받기. 키 없는 방식: `autoclip ingest <영상>` → 내가 자막 보고 자를 곳 계획 → `autoclip render <id> --plan plan.json`.
+
 ### ★ 참고 영상 분석 + 블렌더 3D 시험 (2026-12-03) — **영상 만들기 전에 `scripts/research/2026-12-03-tiktok-refs.md` 먼저 읽기**
 - 사용자가 보낸 틱톡 4개 분석: ① 로블록스풍 3D 쇼츠 공식(첫 2초 이상한 능력, 3~8초 일화가 커짐, 끝에 시청자 질문, 컷=낱말, 1.5배+음높이↑)
   ② 지도 해설 정보 영상(사람 얼굴 없음 → 만들기 쉬움, 2~3분, 시사보다 잘 안 변하는 상식 주제 추천) ③④ 스킬 소개 → HyperFrames 스킬 설치.
