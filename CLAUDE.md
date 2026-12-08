@@ -173,7 +173,8 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 
 ### ★ AutoClip 스킬 (2026-12-08, 사용자 요청: 롱폼→숏폼 자동 자르기)
 - `.claude/skills/autoclip` (github.com/zhouxiaoka/autoclip, MIT, 내용 확인함). 스킬은 설명서일 뿐, 실제 프로그램은 `pip install autoclip-mcp` 필요.
-- 12-08 프로그램 설치는 자동 안전 검사가 막음 → 사용자가 허용하면 설치. 키 없는 방식: `autoclip ingest <영상>` → 내가 자막 보고 자를 곳 계획 → `autoclip render <id> --plan plan.json`.
+- 12-08 설치 완료(사용자 허용). 컨테이너가 바뀌면 다시: `python3 -m venv /root/autoclip-venv && /root/autoclip-venv/bin/pip install -U pip setuptools wheel && /root/autoclip-venv/bin/pip install autoclip-mcp faster-whisper && ln -sf /root/autoclip-venv/bin/autoclip /usr/local/bin/autoclip` (시스템 pip은 pysrt 빌드 실패). `autoclip doctor`로 확인, 모델 키 ✗는 무시(키 없는 방식 사용).
+- 틱톡 사진 게시물(/photo/)은 여기서 내용이 안 열림(데이터 서버 막힘) → 사용자에게 캡처 받기. 키 없는 방식: `autoclip ingest <영상>` → 내가 자막 보고 자를 곳 계획 → `autoclip render <id> --plan plan.json`.
 
 ### ★ 새로 넣은 스킬 (2026-11-30, 출처: go.nicksaraev.com/resources 추천 목록)
 - `.claude/skills/remotion` (Remotion 공식 스킬 묶음: React 코드로 움직이는 영상 → "애니메이션 아님" 피드백 해결용. 다음 시험판에 써 보기로 함)
