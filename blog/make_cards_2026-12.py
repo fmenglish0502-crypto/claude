@@ -113,6 +113,11 @@ def exam(im, d, title, sub, items, foot):
             # 위쪽 일부만 보여주고 아래는 흐리게 (유출 방지)
             s = cw / pg.width; pg = pg.resize((cw, int(pg.height*s)))
             pg = pg.crop((0, 0, cw, min(pg.height, ah)))
+            if os.path.basename(p).startswith("cover_"):  # 표지는 내용이 없어 흐림 없이
+                x = area[0]+i*(cw+gap); im.paste(pg, (x, area[1])); d.rectangle([x, area[1], x+cw, area[1]+pg.height], outline=SOFT, width=3)
+                pgh = pg.height
+            else:
+                pgh = None
             cut = int(pg.height*0.45)
             low = pg.crop((0, cut, cw, pg.height)).filter(ImageFilter.GaussianBlur(9))
             pg.paste(low, (0, cut))
@@ -121,7 +126,7 @@ def exam(im, d, title, sub, items, foot):
                 fd.line([0, yy, cw, yy], fill=int(200*(yy-cut)/(pg.height-cut)))
             pg = Image.composite(Image.new("RGB", pg.size, BG), pg, fade)
             x = area[0]+i*(cw+gap); y = area[1]
-            im.paste(pg, (x, y)); d.rectangle([x, y, x+cw, y+pg.height], outline=SOFT, width=3)
+            if not pgh: im.paste(pg, (x, y)); d.rectangle([x, y, x+cw, y+pg.height], outline=SOFT, width=3)
             if labels[i]:
                 lb = labels[i]; lf = fitf(d, lb, F(30, "ExtraBold"), cw-30)
                 bb = d.textbbox((0, 0), lb, font=lf)
@@ -213,6 +218,15 @@ POSTS = {
  ("quote", "3단계 · 먼저 겪어본 사람으로서", ["재능은 시작을 정하지만,", "끝은 습관이 정한다.", "", "— 스무 살 과외부터 17년, Grace T"], [("끝까지 웃는 아이는 머리 좋은 아이가 아니라", 0), ("매일 하는 아이였어요", 1)]),
  ("boxes", "학부모님께", "좋은 문제집 열 권보다", "매일 한마디", [("\"오늘 단어", "20개 쳤어?\""), ("작은 것 하나", "매일 하게 돕기")], "혼자 안 되는 부분이 보이면, 그때 도움을 받으세요"),
  ("contact", "다음 한 걸음은, 아이가 직접 ^^"),
+],
+"09": [
+ ("cover", "에프엠 자체 제작 교재", [("중1 → 중2", 0), ("브릿지 교재,", 0), ("직접 만들었어요", 1)], ["초5 · 초6 아이들과 함께 검토 중"]),
+ ("compare", "왜 직접 만들었냐면요", ("시중 교재", ["중1 문법 교재 많음", "중2 문법 교재 많음", "그 사이 다리는?", "거의 없어요"]), ("에프엠 1.5권", ["중1과 중2 사이", "to부정사 · 동명사", "분사 · 수동태", "무너지는 구간 잡기"])),
+ ("exam", "기출적중 영문법 1.5", "본책 + 워크북 · 합쳐서 500쪽이 넘어요", [("cover_book.png", "본책"), ("cover_wb.png", "워크북")], "1권과 2권 사이, 중1과 중2 사이라서 1.5 ^^"),
+ ("rows", "6권 · 18챕터로 쪼갰어요", "한 권씩 끝내는 맛을 느끼게", [("1 · 2권", "동사 · 시제 · 조동사 · 문장 형식 · to부정사"), ("3 · 4권", "동명사 · 분사 · 수동태 · 명사 · 대명사 · 형용사"), ("5 · 6권", "비교 · 접속사 · 관계사 · 전치사 · 가정법")]),
+ ("exam", "한 챕터 안에서도 계단처럼", "개념 → 개념 확인 → 빈칸 시험 → 챕터 테스트 → 누적", [("r_ch1.png", "Chapter 1 첫 페이지")], "워크북엔 같은 시험을 회차별로 더"),
+ ("rows", "지금은 함께 검토 중", "아이들이 풀어보면 제가 못 본 게 보여요", [("지금", "초5 · 초6과 1.5권 검토"), ("다음", "2.5권 브릿지 (중2 → 중3) 테스트"), ("그 다음", "방학특강 교재도 자체 제작")]),
+ ("contact", "중1 → 중2 계단, 한 칸씩 같이 올라가요"),
 ],
 }
 
