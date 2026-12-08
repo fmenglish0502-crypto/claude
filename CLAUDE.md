@@ -165,6 +165,21 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 - **4화 완성(12-01):** `output/webtoon/ep04.mp4`(54초), 글 `captions-ep04.md`, 틱톡 1~4화 합본 `output/webtoon/webtoon-ep1-4-compilation.mp4`(3분 42초). 4화 게시는 사용자 확인 후. 남은 크레딧 15.76.
 - **5화(보류용) 완성(12-01):** `output/webtoon/ep05.mp4`(59초), 글 `captions-ep05.md`. 1~4화 반응 보고 게시. AI 19컷 + 휴대폰 2컷 + 다시 쓰기 1컷(4화 23) + 확대 3컷(4←3, 9←8, 19←17).
   편 파일에 EXTRA={컷: 덧붙일 영어 문장}(사복·각도), NO_AI={컷…}(AI로 안 그리는 컷) 쓸 수 있음. **남은 크레딧 1.51 → 다음 충전(약 한 달 뒤)까지 새 그림 불가.**
+- **4화 게시됨(12-04):** 유튜브 https://www.youtube.com/watch?v=7bbL_JX9FEs · 인스타 https://www.instagram.com/reel/DghhSsNI0K6/ (post_545fd323b935dc39).
+- **5화 예약(12-05, 사용자 "웹툰 5회 먼저"):** 유튜브·인스타 12-05 19:45 KST post_a1eb6c496d64ca43. 틱톡은 사용자가 직접(글 `captions-ep05.md`).
+- **6~10화 콘티 완성(12-02, 사용자 요청 "10화까지"):** `scripts/webtoon/ep06~10-storyboard.md`. 새 인물 한소희(태준 여친, build.py CH "H", 참조 그림 아직 없음 → 그리기 전에 소희 시트 1장 만들기).
+  6 축하해 → 7 같은 방향(대준이 맞은편 집) → 8 떨어져(소문, 태준 침묵) → 9 위로받으러 온 남자(밤 놀이터) → 10 같은 조(태준의 거짓말, 수학여행 3조) → 11화 떡밥 「제주행 비행기」.
+  휴대폰 컷 7개는 미리 그려 둠(output/webtoon/hf/ep06~10). 그림은 다음 달 크레딧 충전 후(한 화 약 15~17크레딧).
+- **11~20화 콘티 완성(12-02, 사용자 "11화부터 10개"):** `scripts/webtoon/ep11~20-storyboard.md`, 제주 수학여행 편. 21화 떡밥 「보내지 못한 편지」. 휴대폰 컷 3개 미리 그림.
+- **21~30화 콘티 완성(12-02):** 편지·아빠 편. 31화 떡밥 「사진첩」. 휴대폰 컷 3개 미리 그림.
+- **각도 점검 도구(12-02, 사용자 "각도 여러 군데서 나오게"):** `scripts/webtoon/src/angle_check.py [화…]` — 사람 나오는 컷에 각도 문장이 없으면 번호를 알려 줌. 6~30화는 빈 곳 0.
+  새 화를 쓰면 반드시 돌려서 0으로 만들 것. 빈 곳은 편 파일 EXTRA={컷: " 각도 문장"}로 채움.
+- **31~40화 콘티 완성(12-02):** 편지 유출·단발·바닷마을·태풍 편. 41화 떡밥 「먼저 서 있는 사람」. **지은은 36화부터 단발**(build.py SHORT_HAIR_FROM=36이 인물 문장·고정 문장을 자동으로 바꿈). 4요소 점검 0.
+- **41~100화 이야기 전체(12-02, 사용자 "100화까지 궁금"):** `scripts/webtoon/part1-41-100-story.md`(화마다 줄거리·떡밥). **1~100화(1부 전체) 콘티 완성(12-02)**, 휴대폰 컷 57·58·64·67·79·81·92·97·99·100화 미리 그림. **2부(101~200화) 화별 줄거리 `scripts/webtoon/part2-101-200-story.md`(12-02)**, **101~200화(2부 전체) 콘티 완성(12-03)**(휴대폰 컷 101·107·108·110·116·120·123·128·131·133·135·156·158·162·165·170·186·188·197화 미리 그림). 2부 엔딩: 195 화재로 여든한 번째 편지·머리핀은 서울 책상에 남음(3부 회수용) → 200 장례식 사진 "너였어? 그날, 터미널." → 3년 뒤. **3부(201~300) 화별 줄거리 `scripts/webtoon/part3-201-300-story.md`(12-03), 201~210화 콘티 완성**(휴대폰 컷 203·205·207화 미리 그림). 3부 설정: 스물여섯, 지은=하루애드 브랜드팀 대리(얼음 대리, 하은도 같은 회사), 태준=강철정밀 사장(자퇴, 빚 4억, 머리핀 견본). build.py WORK_FROM=201(직장인 문장), 회상 화는 편 파일 FLASH_GROW=True(3년 전 짧은 머리). 새 조연 팀장·김 반장(문장으로만). 211~300화(3부 전체) 콘티 완성(휴대폰 컷 227·230·233·238·244·245·251·254·267·279·282·293·297·300). 태준 아빠 이름 강상식, 엄마는 태준 15살 때 떠남(266 편지: "더 좋아하는 쪽이 진다"는 원래 엄마 말). 대문 두 짝은 278화에 김 반장 트럭으로 '공방'에 감(정체는 나중에 회수). **4부(301~400) 화별 줄거리 `scripts/webtoon/part4-301-400-story.md`(12-03): 미국·엄마 윤미경(반찬가게 '미경이네', 문장으로만)·다니엘 서(새 연적)·지은 아빠 서진호는 살아 있음(349~)·396화에 드디어 "좋아해"·400 떡밥 「동생」. 301~340화 콘티 완성(휴대폰 컷 305·314·318·320). 다니엘 서 = 안경·남색 정장 30대 초반(문장으로만), 미경 = 짧은 파마·앞치마·손등의 점. 다음: 341화 「문 하나」부터**. 171화부터: 지은 귀국은 이듬해 8월, 태준은 그동안 아빠 공장(낡은 배선=195 화재 복선) 일하고 9월 복학. 새 인물 오다은 {O}. build.py GROW_FROM=172(전역 후 짧게 자란 머리). 편지는 '여든 통'. 151~170화는 시간을 바로잡아 3~5월로(새해 문자→4월 25일 생일 문자, 크리스마스→제이든 엄마 생일 집밥, 장례·포상휴가 5월). 130화 우편함은 비행기표 사본 대신 '열 살 때 나눠 낀 실 팔찌'(사용자: 사본은 짜침) → 태준이 군번줄에 묶어 다니는 소품. build.py BUZZ_FROM/TO=137~175(군대 짧은 머리), 새 인물 제이든 하 {E}(150화에 처음 얼굴 공개, 그 전엔 얼굴 안 보이게). 121~130화 = 떠나기 전 마지막 날(1화 첫 장면과 옷·대사·구도 맞춤, 편 파일 W 변수로 옷 고정). prompt_check는 'hesitant' 같은 낱말을 못 알아봄(hesitating으로). 2부는 build.py COLLEGE_FROM=101이 인물 문장을 대학생·사복으로 바꿈. 새 인물 박하은 {R}(룸메이트). build.py는 100화부터 세 자리 번호도 읽게 고침(전엔 ep100이 ep10을 덮어씀).
+  새 인물 이유나(build.py CH "U", 43화~). polish 보강은 `src/polish_add.py`의 add(MOOD=…, EXPR=…)로.
+- **그림 문장 4요소(12-02, 사용자 "표정·행동·아우라까지 프롬프트에"):** 사람 나오는 컷은 **각도·표정·행동·분위기(빛)** 가 다 있어야 함.
+  `src/prompt_check.py [화…]`로 점검(6~30화 빠진 것 0). 씬별 빛·분위기는 `src/polish.py` MOOD[화]=[씬마다 한 줄](SEQ 순서), 컷별 표정·행동은 EXPR[화]={컷: 문장}.
+  build.py가 인물 문장에 AURA(인물별 분위기)를 붙이고, 컷 문장에 빛 낱말이 없으면 그 씬의 MOOD를, EXPR는 항상 붙임. 새 화를 쓰면 polish.py에 MOOD·EXPR도 같이 쓰고 점검 0 만들기.
 - **안전 구역(12-01, 사용자 피드백 "틱톡 캡션에 말풍선이 가려짐"):** make_episode.py SAFE_TOP 260 / SAFE_BOTTOM 520 / 말풍선 중심 CX=W/2-60(오른쪽 버튼 피함). 예고 띠는 아래 안전선 바로 위. 1·2화 영상 다시 만듦(인스타·유튜브 1화는 옛 배치로 이미 올라감).
 - 로그인: `higgsfield auth login`을 백그라운드로 켜고 `~/higgsfield-auth-*/sign-in.html` 안의 주소를 사용자에게 줌 → 사용자가 로그인 후 오류 화면 주소(localhost:8765/callback?code=…)를 붙여 주면 여기서 curl로 그 주소를 열어 마무리.
 
@@ -175,6 +190,15 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 - `.claude/skills/autoclip` (github.com/zhouxiaoka/autoclip, MIT, 내용 확인함). 스킬은 설명서일 뿐, 실제 프로그램은 `pip install autoclip-mcp` 필요.
 - 12-08 설치 완료(사용자 허용). 컨테이너가 바뀌면 다시: `python3 -m venv /root/autoclip-venv && /root/autoclip-venv/bin/pip install -U pip setuptools wheel && /root/autoclip-venv/bin/pip install autoclip-mcp faster-whisper && ln -sf /root/autoclip-venv/bin/autoclip /usr/local/bin/autoclip` (시스템 pip은 pysrt 빌드 실패). `autoclip doctor`로 확인, 모델 키 ✗는 무시(키 없는 방식 사용).
 - 틱톡 사진 게시물(/photo/)은 여기서 내용이 안 열림(데이터 서버 막힘) → 사용자에게 캡처 받기. 키 없는 방식: `autoclip ingest <영상>` → 내가 자막 보고 자를 곳 계획 → `autoclip render <id> --plan plan.json`.
+
+### ★ 참고 영상 분석 + 블렌더 3D 시험 (2026-12-03) — **영상 만들기 전에 `scripts/research/2026-12-03-tiktok-refs.md` 먼저 읽기**
+- 사용자가 보낸 틱톡 4개 분석: ① 로블록스풍 3D 쇼츠 공식(첫 2초 이상한 능력, 3~8초 일화가 커짐, 끝에 시청자 질문, 컷=낱말, 1.5배+음높이↑)
+  ② 지도 해설 정보 영상(사람 얼굴 없음 → 만들기 쉬움, 2~3분, 시사보다 잘 안 변하는 상식 주제 추천) ③④ 스킬 소개 → HyperFrames 스킬 설치.
+- 틱톡 받기: 환경에 tiktok·영상 서버 주소 허용됨. 방법은 위 문서 맨 위.
+- **블렌더 3D 시험판 완성(12-03):** `output/blender-test01.mp4`(10초, 540x960 렌더 240장 약 35분, 소리 -15 LUFS). `video/blender/block_test.py`(직접 만든 블록 캐릭터 민지·준호, 교실, 10초, 컷 5개) → `finish_test.py`(목소리·효과음·자막·끝 질문).
+  설치: `python3.11 -m pip install bpy`(블렌더 5.0, apt는 서버 시간 초과). EEVEE는 그래픽카드 없어 안 됨 → CYCLES CPU(16샘플, 540x960 한 장 약 5~9초).
+  주의: 상자 만들 때 원점에서 만들고 위치를 나중에 줘야 함(안 그러면 몸이 흩어짐). 팔이 카메라 쪽으로 뻗으면 얼굴 가림 → 상대 쪽으로.
+  로블록스 공식 옷·얼굴은 쓰지 않음(로블록스 소유).
 
 ### ★ 새로 넣은 스킬 (2026-11-30, 출처: go.nicksaraev.com/resources 추천 목록)
 - `.claude/skills/remotion` (Remotion 공식 스킬 묶음: React 코드로 움직이는 영상 → "애니메이션 아님" 피드백 해결용. 다음 시험판에 써 보기로 함)
@@ -230,6 +254,13 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 - 보복운전 2화 「쩍벌남」(post_772b02d44e3f920b) 유튜브가 하루 한도(rate_limited)로 실패, 인스타는 정상. 업리카는 11-26 18:30(한국) 뒤 "재시도"를 권함.
   → **재시도 안 하기로 추천함**(유튜브는 합본만 올리는 방침이고, 11-27 보복운전 합본에 2화가 들어 있음). 사용자가 원하면 그때 retry.
 
+### 반응 기록 (2026-12-05 22:55Z, 유튜브/인스타 조회)
+- **정보 1편(코스피) 유튜브 1,181(게시 11시간, 좋아요 3)** ← 지금까지 최고. 인스타는 1(집계 지연 의심, 다음에 다시 확인).
+- 웹툰 1~5화 유튜브 57/38/66/66/204, 인스타 201/197/182/274/187. 4화 유튜브에 첫 댓글 "젤리"(떡밥 댓글 그대로 옴).
+- 괴담 홈캠 유튜브 17 / 인스타 136. 유튜브 합본들(대정전·시집살이·악플러·종량제·생활민폐·알박기·보복운전·주차·인과응보) 0~13 → **합본은 유튜브에서 거의 안 봄.**
+- 인스타 1부들(대정전·시집살이·악플러·종량제) 119~206.
+- 판단: [정보]가 유튜브에서 확실히 터짐 → 정보 2편 우선 제작, 계정 분리 1순위 후보. 웹툰은 꾸준히 2위.
+
 ### 반응 기록 (2026-11-25 저녁, 인스타 릴스)
 - 인과응보 4·5화 158/146, 주차빌런 1~4화 136/126/122/159(좋아요 각 0~1), 보복운전 1~4화 121/107/118/112, 알박기 1~4화 119/130/126/112.
 - 생활 민폐 1~4화는 게시 직후라 아직 0. **댓글은 전부 0, 좋아요 0~1** → 아직 반응 약함, 5화들은 계속 보류 추천.
@@ -268,6 +299,20 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 - 필요 설치: `pip install torch diffusers transformers accelerate supertonic==1.3.1` (모델은 huggingface에서 자동 다운로드, HF_HUB_DISABLE_XET=1).
 - 그림 1장 약 40초(다른 작업과 동시에 돌리면 느려짐). 그린 그림은 `output/photos/<편>/`에 저장해 두기(세션 끝나면 스크래치는 사라짐).
 - 새 화자는 `video/tts_karma.py` VOICE에, 이름표 색은 make_karma.py SPK_COLOR에 추가.
+
+### 다섯 줄기 + 세션 이름표 (2026-12-03 사용자 합의)
+- 영상 줄기: **[빌런]**(인과응보·생활민폐 등 막장 시리즈) / **[웹툰]** / **[괴담]** / **[로블]**(블렌더 3D) / **[정보]**(지도·상식 해설, 아직 시작 전).
+  그 밖에 [학원](학원 업무·블로그) / [개인] / [설정](도구·연결).
+- **작업 순서 (2026-12-04 사용자 지시): 줄거리 먼저 짜서 보여 주고 → 허가 받고 → 그다음 영상 제작.** 허가 전엔 그림·렌더 시작 금지.
+- [로블] 1편 대본 초안 `scripts/roblox/ep01.md`(누나는 무개념을 멈춘다, 허가 대기).
+- **[정보] 1편 완성(12-04, 허가 받고 제작):** `output/info/info01-kospi.mp4`(**2차판 2분 6초**, 1080x1920). 2차 피드백 반영: 숫자는 lines.json `say`에 한글로(자막은 숫자), 존댓말 뉴스체, 목소리 M5 속도 1.3(해설 전용, 다른 시리즈와 겹치지 않게), 배경음악 없음 + 장면 전환 '휙' 소리, 줄 간격 0.12초. 목소리 비교 `output/info/voice-samples-1F3-2F4-3M4-4M5.m4a`, 게시 글 `output/info/captions-info01.md`(게시는 사용자 확인 후).
+  1~10편 방향 `scripts/info/series-plan.md`(2편부터 허가 대기). **12-04 사용자: 주식만 말고 세계정세·경제·사회·문화까지 → `scripts/info/world-plan.md`(2~9편 콘티, 허가 대기; 2 트럼프 참패 → 3 호르무즈 → 4 이란 → 5 러·우 → 6 환율 → 7 스시자로 → 8 달라지는 돈).** 1편 틱톡 글 `output/info/tiktok-info01-caption.txt`. **1편 예약(12-05, 사용자 승인): 유튜브·인스타 12-05 21:00 KST post_e3df74f208f958ba.** 콘티 2~9편은 사용자 "응"(12-05). **2편 완성(12-05): `output/info/info02-trump.mp4`(1분 31초), 대사 `video/info/ep02_lines.json`, 장면 `video/info/build_ep02.py`(1편 틀 복사 + 장면만 새로), 게시 글 `output/info/captions-info02.md`. **2편 예약(12-06, 사용자 승인): 유튜브·인스타 12-06 21:00 KST post_4ae4fd2d48eccab7, 틱톡 글 `output/info/tiktok-info02-caption.txt`(사용자 직접).** **3편 호르무즈(12-06 제작):** 대사 `video/info/ep03_lines.json`, 장면 `build_ep03.py`, 중동~한국 지도 `map_me.mjs`(중심 경도 90, countries-10m, 몰디브처럼 지구 전체를 덮는 도형은 건너뜀, 땅 PNG는 `land.js … 2`로 2배 해상도), 마무리 `finish.py <작업폴더> <출력>`(휙 소리+음량), 게시 글 `output/info/captions-info03.md`·`tiktok-info03-caption.txt`. 이란 발표는 '주장·확인 안 됨'으로. **3편 예약(12-06, 사용자 승인): 유튜브·인스타 12-07 21:00 KST post_13d8404c52a00e37, 영상 `output/info/info03-hormuz.mp4`(1분 44초). **4편 이란(12-06 제작):** 대사 `video/info/ep04_lines.json`, 장면 `build_ep04.py`(map_me.mjs에 이란 안 점 irDots·테헤란 추가), 게시 글 `output/info/captions-info04.md`·`tiktok-info04-caption.txt`. 물가는 통계마다 달라(통계청 91%·중앙은행 86%·도시 75%) 둘 다 보여 줌. 가운데 정렬은 transform 대신 margin auto(팝 애니메이션이 translateX를 지움). **4편 예약(12-07, 사용자 승인): 유튜브·인스타 12-08 21:00 KST post_358df29e299d8d3f, 영상 `output/info/info04-iran.mp4`(1분 36초). **5편 러·우(12-07 제작):** 대사 `video/info/ep05_lines.json`, 장면 `build_ep05.py`(ep04 틀 이어 붙임), 유럽 지도 `map_eu.mjs`(중심 경도 38, 러·우·UAE 강조, 대략 전선 front), land.js 대기 시간 없앰(유럽 해안선이 촘촘해 48초 걸림). 영상 `output/info/info05-russia-ukraine.mp4`(1분 30초), 글 `captions-info05.md`·`tiktok-info05-caption.txt`. **5편 예약(12-07, 사용자 승인): 유튜브·인스타 12-09 21:00 KST post_6d07dfcacf90931f.** **6~10편 제작(12-08, 사용자 "6~10편 만들고 하나씩 예약"):** 6 환율·칩 달러 / 7 스시자로(마운자로 대마도) / 8 내년에 달라지는 내 돈 / 9 외국인 200조 매도 / 10 바닥 신호 5가지(11편 떡밥: 내년 코스피 6000?). 영상 `output/info/info06-won.mp4`·`info07-mounjaro.mp4`·`info08-money2027.mp4`·`info09-foreign-sell.mp4`·`info10-bottom-signals.mp4`, 글 `captions-info06~10.md`·`tiktok-info06~10-caption.txt`. 1~5편 틱톡 합본 `output/info/info-ep1-5-compilation.mp4`(글 `tiktok-info-ep1-5-caption.txt`). **새 편 만드는 법(6편부터):** 대사 `video/info/epNN_lines.json` → tts_lines.py → 장면 조각 `video/info/scenes/epNN.py`(공통 도우미 `scenes/common.py`·`common.css`: C/bars/cards/src/mapon) → `python3 mk_build.py N "제목" 지도x 지도y 배율`(build_ep05.py 틀에 끼워 build_epNN.py 생성) → `python3 build_epNN.py <작업폴더>` → `./sheet.sh <작업폴더> <tools>`(장면별 한 장 컨택트시트로 겹침 확인) → `./render.sh <작업폴더> <tools> <출력.mp4>`. 작업폴더엔 fonts/ voice/ map.json land.png 필요(지도 없는 편도 info02 지도 복사). 일본 남부 확대 지도 `map_kj.mjs`. 주의: 옛 편 CSS의 #n03·#p08 같은 id와 겹치니 새 편 id는 e8·e9 같은 접두어. 숫자 세기 형식 jop(조)·jo2·p1·p2·eokd·won. 6편 환율은 만들기 전 꼭 다시 확인. **틱톡 직접 올리기 목록 `output/tiktok-queue.md`(사용자가 'N편 줘' 하면 그 줄의 두 파일만 SendUserFile, 올렸다 하면 '올림'으로).**** map.mjs에 CA·IR·UA·RU 추가(단, 지금 지도 회전으로는 이란·유럽이 화면 밖 → 3편은 rotate 값을 바꿔 중동 중심 지도 새로 만들기). 자막 한 줄 14자.
+- **계정 운영(12-05 사용자): 지금은 한 계정(레이지오너/penguin)에 여러 줄기를 실험으로 올리고, 반응 좋은 줄기부터 하나씩 계정을 분리한다.** 만드는 법: `video/info/ep01_lines.json`(대사) → `tts_lines.py`(M3, 1.05) →
+  `map.mjs`(지도 경로, npm d3-geo·world-atlas·topojson-client) + `land.js`(땅 PNG) → `build_ep01.py`(HyperFrames 형식 HTML, GSAP) →
+  `render_frames.js`(Playwright로 프레임마다 찍기, 4개 동시에 약 3분) → ffmpeg(+tension BGM, -14.5 LUFS).
+  주의: cdn.jsdelivr는 막힘 → gsap은 npm으로 받아 assets에. 나눔고딕은 TSI 표를 지워야 브라우저가 읽음(fontTools).
+  page.evaluate에서 타임라인 객체를 돌려주면 멈춤 → `{tl.seek(t)}`처럼 값 없이. 지도는 SVG 대신 PNG로 해야 빠름.
+- 앱에 폴더 기능은 없어서 **세션 제목 앞에 [줄기]를 붙여 묶는다.** 새 세션은 첫 작업을 시작할 때 set_session_title로 이름표를 붙일 것.
 
 ### 늘 할 일
 - 반응 보기: get_insights / list_replies로 조회수·댓글 정리해서 알려주기 (특히 5화 보류분 판단용).
