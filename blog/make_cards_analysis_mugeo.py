@@ -1,7 +1,10 @@
-# 무거고 1학년 공통영어2 기말(2026-12-10) 분석 카드. 사용: python3 blog/make_cards_analysis_mugeo.py <폰트폴더> <출력폴더>
+# 무거고 1학년 공통영어2 기말(2026-12-10) 분석 카드.
+# 사용: python3 blog/make_cards_analysis_mugeo.py <폰트폴더> <출력폴더> [<시험지사진폴더> <zip자료PDF폴더>]
+# 뒤 두 폴더가 있으면 적중 비교 카드(시험 문항 | 우리 문항 일부만 잘라서)를 만든다. 사진·PDF는 저장소에 넣지 않는다.
 # 1차 분석(이 세션): 시험지 사진 + 받은 zip 자료 본문 검색으로 출처·적중 확인. 시험지 원문·정답은 넣지 않는다.
 import sys, os
 src = open(os.path.join(os.path.dirname(__file__), "make_cards_2026-12.py")).read().split("POSTS = {")[0]
+EXDIR, MATDIR = (sys.argv[3], sys.argv[4]) if len(sys.argv) > 4 else (None, None)
 sys.argv = [sys.argv[0], sys.argv[1], sys.argv[2], "/nonexistent"]
 exec(src)
 OUT = sys.argv[2]; os.makedirs(OUT, exist_ok=True)
@@ -46,6 +49,9 @@ def bars(d, y0, rows_, color, rowh=92):
 cov = [q for q in Q if q[5] != "×"]; miss = [q for q in Q if q[5] == "×"]
 covp = round(sum(q[4] for q in cov), 1); missp = round(sum(q[4] for q in miss), 1)
 cards = []
+T = 12
+_b = base
+def base(n, total=None): return _b(n, T)
 im, d = base(1); cover(d, "2026 2학기 기말 · 고1", [("무거고 영어", 0), ("기말고사", 0), ("분석", 1)], ["출처 · 영역 · 문항별 · 다음 준비까지"]); cards.append(im)
 
 im, d = base(2); title(d, "시험 개요 · 어디서 나왔나", "선택형 27문항 · 100점 · 문항당 3.2~4.3점")
@@ -97,7 +103,68 @@ for t in ["문장 삽입 — 같은 문장 · 같은 지문으로 연습", "어�
     d.ellipse([98, y-10, 118, y+10], fill=CORAL); d.text((145, y), t, font=F(30, "Bold"), fill=NAVY, anchor="lm"); y += 72
 C(d, 945, "놓친 건 대화문과 새 지문 — 다음엔 여기를 채워요", F(30, "Bold"), NAVY); cards.append(im)
 
-im, d = base(6); rows(d, "다음 무거고 시험은", "이번 시험에서 보인 것 + 저희가 더할 것", [("교과서 대화문까지", "대화문 3문항 · 표현 쓰임까지"), ("처음 보는 지문 독해", "새 지문 5문항 · 모의고사식 훈련"), ("어법은 '모두' 고르기", "틀린 것 전부 찾는 연습"), ("두 글 비교하기", "모고 + 새 글 연결해서 읽기")]); cards.append(im)
-im, d = base(7); contact(d, "학교마다 시험지를 따로 뜯어봅니다"); cards.append(im)
+# ---- 적중 비교 카드: 시험 문항 일부 | 우리 자료 문항 일부 ----
+import glob, subprocess, tempfile
+from PIL import ImageOps
+def photo(key, boxes):
+    f = glob.glob(os.path.join(EXDIR, key + "*"))[0]
+    im_ = ImageOps.exif_transpose(Image.open(f)).convert("RGB")
+    parts = [im_.crop(b) for b in boxes]
+    return stack(parts)
+def pdfpage(num, page, boxes):
+    tmp = tempfile.mkdtemp(); o = os.path.join(tmp, "p")
+    subprocess.run(["pdftoppm", "-r", "150", "-png", "-f", str(page), "-l", str(page), "-singlefile", os.path.join(MATDIR, f"{num}.pdf"), o], check=True)
+    pg_ = Image.open(o + ".png").convert("RGB")
+    return stack([pg_.crop(b) for b in boxes])
+def stack(parts):
+    w = max(p.width for p in parts); gap = 30 if len(parts) > 1 else 0
+    out = Image.new("RGB", (w, sum(p.height for p in parts) + gap*(len(parts)-1)), "white"); y = 0
+    for j, p in enumerate(parts):
+        out.paste(p, (0, y)); y += p.height
+        if j < len(parts)-1:
+            dd = ImageDraw.Draw(out); dd.text((w//2, y+gap//2), "· · ·", fill="#999999", anchor="mm"); y += gap
+    return out
+def put(im, d, img, y0, h, label, col):
+    d.rounded_rectangle([60, y0, W-60, y0+h], radius=20, fill=WHITE, outline=col, width=4)
+    lf = F(26, "ExtraBold"); bb = d.textbbox((0, 0), label, font=lf)
+    d.rounded_rectangle([80, y0-22, 80+bb[2]-bb[0]+36, y0+22], radius=20, fill=col)
+    d.text((98, y0), label, font=lf, fill=WHITE, anchor="lm")
+    mw, mh = W-160, h-60; s_ = min(mw/img.width, mh/img.height)
+    img = img.resize((int(img.width*s_), int(img.height*s_)), Image.LANCZOS)
+    im.paste(img, (W//2-img.width//2, y0+34+(mh-img.height)//2))
+def hit(n, t, sub, school, ours, lab_s, lab_o, foot):
+    im, d = base(n); title(d, t, sub)
+    put(im, d, school, 225, 310, lab_s, NAVY)
+    put(im, d, ours, 580, 330, lab_o, CORAL)
+    C(d, 950, foot, F(29, "Bold"), NAVY); cards.append(im)
+if EXDIR:
+    hit(6, "적중 ① 문장 삽입", "주어진 문장까지 똑같이",
+        photo("b6a84d8e", [(45, 2265, 1350, 2850)]), pdfpage(64, 6, [(636, 620, 1200, 780), (636, 930, 1200, 1138)]),
+        "무거고 기말 12번", "에프엠 자료 · 능률 3~4과 초초초고난도 30번",
+        "같은 지문 · 같은 문장 · 같은 유형으로 미리 풀어봤어요")
+    hit(7, "적중 ② 어법 '모두' 고르기", "dug up · them · which trees ~ are",
+        photo("b6a84d8e", [(1440, 1758, 2775, 2110), (1400, 3255, 2775, 3750)]), pdfpage(26, 6, [(55, 795, 612, 1062)]),
+        "무거고 기말 15번 (일부)", "에프엠 자료 · 능률 3~4과 초고난도 51번",
+        "밑줄 친 문장 3곳이 그대로 — 간접의문문 어순까지")
+    hit(8, "적중 ③ call + 목적어 + 보어", "called the country (as/was) the \"Land of Tigers\"",
+        photo("f3cc0017", [(1440, 1080, 2775, 1320), (1420, 3655, 2775, 3870)]), pdfpage(64, 2, [(636, 905, 1200, 975), (636, 1240, 1200, 1318)]),
+        "무거고 기말 7번 (일부)", "에프엠 자료 · 능률 3~4과 초초초고난도 8번",
+        "call A B: 보어 앞에 as도 was도 붙지 않아요 — 같은 포인트")
+else:
+    for n_ in (6, 7, 8):
+        im, d = base(n_); title(d, "적중 비교", "시험지 사진 폴더가 필요해요"); cards.append(im)
+
+im, d = base(9); rows(d, "점수가 갈린 곳", "시험지에서 보이는 '흔들리기 쉬운' 문항", [
+    ("처음 보는 지문 5문항 · 18.9점", "외운 본문이 아니라 독해력 그대로"),
+    ("대화문 3문항 · 10.5점", "교과서 대화 표현을 빼고 공부하면 비어요"),
+    ("어법 '틀린 것 모두' · 4.3점", "하나 찾고 멈추면 틀려요"),
+    ("두 글 비교 · 3.8점", "아는 모고 지문 + 낯선 글")]); cards.append(im)
+im, d = base(10); rows(d, "다음 무거고 시험은", "이번 시험에서 보인 것 + 저희가 더할 것", [("교과서 대화문까지", "대화문 3문항 · 표현 쓰임까지"), ("처음 보는 지문 독해", "새 지문 5문항 · 모의고사식 훈련"), ("어법은 '모두' 고르기", "틀린 것 전부 찾는 연습"), ("두 글 비교하기", "모고 + 새 글 연결해서 읽기")]); cards.append(im)
+im, d = base(11); rows(d, "겨울방학에 채울 것", "고2가 되기 전, 이 네 가지", [
+    ("매주 모의고사 새 지문", "처음 보는 글을 시간 안에 읽는 힘"),
+    ("어법 총정리 → '모두' 고르기", "문장마다 맞다 · 틀리다 이유까지"),
+    ("어휘는 문맥으로", "문맥 낱말 문항 3개 · 11.3점"),
+    ("고2 교과서 미리 보기", "대화문 · 본문을 방학에 한 번")]); cards.append(im)
+im, d = base(12); contact(d, "학교마다 시험지를 따로 뜯어봅니다"); cards.append(im)
 for i, im in enumerate(cards, 1): im.save(f"{OUT}/11-{i}.png")
 print("ok", tot, len(cov), covp, len(miss), missp, agg(1), agg(2))
