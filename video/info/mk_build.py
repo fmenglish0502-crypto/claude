@@ -31,6 +31,7 @@ css = open("scenes/common.css", encoding="utf-8").read()
 s = s.replace(".cap{position:absolute", css + "\n.cap{position:absolute", 1)
 s = s.replace('FMT = """', 'FMT = """\nfunction F_eokd(v){return Math.round(v).toLocaleString(\'ko-KR\')+\'억 달러\'}\n'
               'function F_jop(v){return Math.round(v)+\'조\'}\nfunction F_jo2(v){return v.toFixed(2)+\'조\'}\n'
+              'function F_usd(v){return Math.round(v).toLocaleString(\'en-US\')+\'달러\'}\n'
               'function F_p1(v){return v.toFixed(1)+\'%\'}\nfunction F_p2(v){return v.toFixed(2)+\'%\'}\n', 1)
 open(f"build_ep{N:02d}.py", "w", encoding="utf-8").write(s)
 print("ok", f"build_ep{N:02d}.py")
