@@ -13,6 +13,7 @@
 | 정보 | 8편 내년 내 돈 | output/info/info08-money2027.mp4 | output/info/tiktok-info08-caption.txt | 아직 |
 | 정보 | 9편 외국인 매도 | output/info/info09-foreign-sell.mp4 | output/info/tiktok-info09-caption.txt | 아직 |
 | 정보 | 10편 바닥 신호 | output/info/info10-bottom-signals.mp4 | output/info/tiktok-info10-caption.txt | 아직 |
+| 정보 | 6~10편 합본 | output/info/info-ep6-10-compilation.mp4 | output/info/tiktok-info-ep6-10-caption.txt | 아직 |
 | 정보 | 11편 코스피 2027 | output/info/info11-kospi2027.mp4 | output/info/tiktok-info11-caption.txt | 아직 |
 | 정보 | 12편 비트코인 | output/info/info12-bitcoin.mp4 | output/info/tiktok-info12-caption.txt | 아직 |
 | 정보 | 13편 금값 | output/info/info13-gold.mp4 | output/info/tiktok-info13-caption.txt | 아직 |
