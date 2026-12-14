@@ -1,5 +1,5 @@
 TITLE = "73화 — 「D-30」"
-CORE = "밥도 안 먹고 공부하던 지은이 복도에서 쓰러진다(빈혈). 태준이 업고 보건실까지 뛴다. 15화 대준의 등과 겹친다. 지은이 깨어나면 태준은 없고, 바나나우유와 왼손으로 쓴 쪽지만 있다. \"밥 좀 먹어.\""
+CORE = "밥도 안 먹고 공부하던 지은이 복도에서 쓰러진다(빈혈). 태준이 업고 보건실까지 뛴다. 15화 류건의 등과 겹친다. 지은이 깨어나면 태준은 없고, 바나나우유와 왼손으로 쓴 쪽지만 있다. \"밥 좀 먹어.\""
 NEXT = ["지은: \"왼손으로 써도, 네 글씨 알아.\"", "74화 「왼손 글씨」"]
 CUTS = [
  ("SEQ", "① 쓰러짐"),
@@ -18,7 +18,7 @@ CUTS = [
   "", "{T} hoisting the unconscious {J} onto his back, gripping her legs firmly, jaw clenched with determination, hallway light. Full body, front view."),
  (7, "전체", "계단을 뛰어 내려가는 태준.",
   "태준: 비켜! 비켜 줘!", "{T} running down the school stairs two at a time carrying {J} on his back, students jumping aside, motion blur, autumn light. Low angle, wide shot."),
- (8, "회상 (세피아)", "15화. 제주 산길. 지은을 업고 가던 대준의 등.",
+ (8, "회상 (세피아)", "15화. 제주 산길. 지은을 업고 가던 류건의 등.",
   "", "Sepia flashback of a calm boy carrying an injured girl on his back down a foggy mountain path in Jeju, faded misty glow. Seen from behind."),
  (9, "클로즈업", "태준.",
   "태준(속마음): 그때 걔를 업은 건 내가 아니었어. 이번엔.", "Close-up of {T} running with sweat pouring down his face, eyes fierce and wet, breath ragged, autumn light. Front view."),

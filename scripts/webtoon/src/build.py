@@ -7,7 +7,7 @@ CH = {
        "sharp half-lidded dark eyes, pale skin, lazy charming smile, navy school blazer with a gold emblem, white shirt, loosened navy striped tie, gray trousers)", "02_taejun.png"),
  "J": ("서지은", "Seo Jieun (18-year-old Korean girl, 170cm, very long wavy dark-brown hair with wispy bangs, elegant cat-like upturned eyes, "
        "pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks)", "06_jieun_front.png"),
- "D": ("강대준", "Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, "
+ "D": ("류건", "Ryu Geon (18-year-old Korean boy, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, "
        "warm brown eyes, navy school blazer, white shirt, dark tie)", "04_daejun.png"),
  "Y": ("최예린", "Choi Yerin (18-year-old Korean girl, long straight dark-brown hair parted to one side, small silver hoop earrings, sharp eyes, "
        "confident playful smile, navy school blazer, burgundy ribbon tie)", "05_yerin.png"),
@@ -67,7 +67,7 @@ COLLEGE = {
  "S": "Yoon Seojun (20-year-old Korean college student, fluffy messy brown hair with soft bangs, bright friendly eye-smile, casual clothes NOT school uniform: oversized sweatshirt)",
  "U": "Lee Yuna (20-year-old Korean college student, long wavy light ash-blonde dyed hair, bright laughing eyes, big expressive smile, "
       "casual clothes NOT school uniform: colorful cardigan, small earrings)",
- "D": "Kang Daejun (20-year-old Korean college student, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, "
+ "D": "Ryu Geon (20-year-old Korean college student, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, "
       "warm brown eyes, casual clothes NOT school uniform: navy coat)",
 }
 # 3부(201화~): 스물여섯, 직장인. 얼굴·머리는 그대로, 옷과 분위기만 어른.
@@ -86,7 +86,7 @@ WORK = {
  "F": "Taejun's father (Korean man in his mid 50s, mostly gray hair, thinner since a factory fire, worn-out kind face, a slight cough, old cardigan or work vest)",
  "M": "Jieun's mother (Korean woman in her early 50s, shoulder-length dark hair with a little gray, kind but tired eyes, cardigan)",
 }
-SHORT = {"T": "Taejun", "J": "Jieun", "D": "Daejun", "Y": "Yerin", "S": "Seojun", "H": "Sohee", "U": "Yuna", "R": "Haeun", "E": "Jayden", "O": "Daeun", "M": "Jieun's mother", "F": "Taejun's father"}
+SHORT = {"T": "Taejun", "J": "Jieun", "D": "Geon", "Y": "Yerin", "S": "Seojun", "H": "Sohee", "U": "Yuna", "R": "Haeun", "E": "Jayden", "O": "Daeun", "M": "Jieun's mother", "F": "Taejun's father"}
 try:
     import polish
 except ImportError:

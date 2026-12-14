@@ -1,6 +1,6 @@
 # 《네가 나를 사랑하는 동안》 51화 — 「행복해 보여」 — 콘티 (25컷)
 
-장르: 현대 학원 로맨스 · 후회물 · 소꿉친구. 이번 화 핵심: **대준 옆에서 진짜로 웃는 지은. 태준은 그 웃음을 자기가 한 번도 만든 적 없다는 걸 깨닫는다. 지은도 가끔 습관처럼 옆집 창을 본다. 그리고 가을 축제 공연 신청서에 태준이 이름을 적는다.** 엔딩은 다음 화 떡밥.
+장르: 현대 학원 로맨스 · 후회물 · 소꿉친구. 이번 화 핵심: **류건 옆에서 진짜로 웃는 지은. 태준은 그 웃음을 자기가 한 번도 만든 적 없다는 걸 깨닫는다. 지은도 가끔 습관처럼 옆집 창을 본다. 그리고 가을 축제 공연 신청서에 태준이 이름을 적는다.** 엔딩은 다음 화 떡밥.
 
 ## 쓰는 법 (힉스필드 웹사이트 Mangaka)
 
@@ -13,7 +13,7 @@
 
 - **강태준**: `Kang Taejun (18-year-old Korean boy, 186cm, slim and tall, tousled jet-black hair with long bangs falling over his eyes, sharp half-lidded dark eyes, pale skin, lazy charming smile, navy school blazer with a gold emblem, white shirt, loosened navy striped tie, gray trousers)`
 - **서지은**: `Seo Jieun (18-year-old Korean girl, 170cm, very long wavy dark-brown hair with wispy bangs, elegant cat-like upturned eyes, pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks)`
-- **강대준**: `Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie)`
+- **류건**: `Ryu Geon (18-year-old Korean boy, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie)`
 - **이유나**: `Lee Yuna (18-year-old Korean girl, long wavy light ash-blonde dyed hair, bright laughing eyes, big expressive smile, navy school blazer worn open, loosened burgundy ribbon tie, small earrings)`
 - **태준 아빠**: `Taejun's father (Korean man in his late 40s, black hair with gray streaks, handsome but worn-out face, loose shirt)`
 - **그림체(모든 컷 끝에 붙음)**: `Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.`
@@ -22,12 +22,12 @@
 ## ① 웃음
 
 ### 컷 1 · 전체
-- 장면: 10월 아침. 은행잎 길. 지은과 대준이 나란히 걷는다. 지은이 웃는다.
+- 장면: 10월 아침. 은행잎 길. 지은과 류건이 나란히 걷는다. 지은이 웃는다.
 - 대사: 자막: 10월.
 - 참조 그림: 06_jieun_front.png, 04_daejun.png
 - 프롬프트:
 ```
-Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Exception: Jieun's hair is now cut to shoulder length, unlike the reference. October morning on a ginkgo-lined street turning gold, Seo Jieun (18-year-old Korean girl, 170cm, sleek shoulder-length dark-brown bob with wispy bangs (hair cut short, NOT long), elegant cat-like upturned eyes, pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks, aura of quiet elegance and proud cat-like poise, composed posture, emotions held behind her eyes) and Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) walking side by side, Seo Jieun (18-year-old Korean girl, 170cm, sleek shoulder-length dark-brown bob with wispy bangs (hair cut short, NOT long), elegant cat-like upturned eyes, pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks, aura of quiet elegance and proud cat-like poise, composed posture, emotions held behind her eyes) laughing openly at something he said, crisp golden sunlight. Wide shot. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Exception: Jieun's hair is now cut to shoulder length, unlike the reference. October morning on a ginkgo-lined street turning gold, Seo Jieun (18-year-old Korean girl, 170cm, sleek shoulder-length dark-brown bob with wispy bangs (hair cut short, NOT long), elegant cat-like upturned eyes, pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks, aura of quiet elegance and proud cat-like poise, composed posture, emotions held behind her eyes) and Ryu Geon (18-year-old Korean boy, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) walking side by side, Seo Jieun (18-year-old Korean girl, 170cm, sleek shoulder-length dark-brown bob with wispy bangs (hair cut short, NOT long), elegant cat-like upturned eyes, pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks, aura of quiet elegance and proud cat-like poise, composed posture, emotions held behind her eyes) laughing openly at something he said, crisp golden sunlight. Wide shot. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 2 · 클로즈업
@@ -39,11 +39,11 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ```
 
 ### 컷 3 · 클로즈업
-- 장면: 대준이 지은 머리에 붙은 은행잎을 떼어 준다.
+- 장면: 류건이 지은 머리에 붙은 은행잎을 떼어 준다.
 - 참조 그림: 06_jieun_front.png, 04_daejun.png
 - 프롬프트:
 ```
-Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Exception: Jieun's hair is now cut to shoulder length, unlike the reference. Close-up of Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) gently plucking a yellow ginkgo leaf from Seo Jieun (18-year-old Korean girl, 170cm, sleek shoulder-length dark-brown bob with wispy bangs (hair cut short, NOT long), elegant cat-like upturned eyes, pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks, aura of quiet elegance and proud cat-like poise, composed posture, emotions held behind her eyes)'s short hair, tender calm smile, golden light. Three-quarter view turned to the LEFT. Mood: crisp golden autumn sunlight through ginkgo trees, nostalgic glow. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Exception: Jieun's hair is now cut to shoulder length, unlike the reference. Close-up of Ryu Geon (18-year-old Korean boy, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) gently plucking a yellow ginkgo leaf from Seo Jieun (18-year-old Korean girl, 170cm, sleek shoulder-length dark-brown bob with wispy bangs (hair cut short, NOT long), elegant cat-like upturned eyes, pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks, aura of quiet elegance and proud cat-like poise, composed posture, emotions held behind her eyes)'s short hair, tender calm smile, golden light. Three-quarter view turned to the LEFT. Mood: crisp golden autumn sunlight through ginkgo trees, nostalgic glow. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 4 · 회상 (세피아)
@@ -75,7 +75,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ## ② 습관
 
 ### 컷 7 · 전체
-- 장면: 저녁. 지은 방. 대준과 통화 중. 웃는다.
+- 장면: 저녁. 지은 방. 류건과 통화 중. 웃는다.
 - 참조 그림: 06_jieun_front.png
 - 프롬프트:
 ```
@@ -226,12 +226,12 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ```
 
 ### 컷 25 · 클로즈업
-- 장면: 복도 끝, 지나가던 대준이 신청서 쪽을 본다.
+- 장면: 복도 끝, 지나가던 류건이 신청서 쪽을 본다.
 - 대사: 자막: 52화 — 「축제 준비」
 - 참조 그림: 04_daejun.png
 - 프롬프트:
 ```
-Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Exception: Jieun's hair is now cut to shoulder length, unlike the reference. Close-up of Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) passing at the end of the hallway, glancing at the bulletin board with a curious, thoughtful look, light from the windows. Side profile facing LEFT. Mood: bright hallway light, nervous anticipation. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Exception: Jieun's hair is now cut to shoulder length, unlike the reference. Close-up of Ryu Geon (18-year-old Korean boy, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) passing at the end of the hallway, glancing at the bulletin board with a curious, thoughtful look, light from the windows. Side profile facing LEFT. Mood: bright hallway light, nervous anticipation. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 

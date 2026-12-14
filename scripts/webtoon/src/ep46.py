@@ -1,5 +1,5 @@
 TITLE = "46화 — 「복수 데이트」"
-CORE = "태준은 지은에게 보여 주려고 유나와 쇼핑몰 데이트를 한다. 하필 같은 몰 스터디 카페에 지은과 대준이 있다. 태준은 데이트 내내 그쪽만 본다."
+CORE = "태준은 지은에게 보여 주려고 유나와 쇼핑몰 데이트를 한다. 하필 같은 몰 스터디 카페에 지은과 류건이 있다. 태준은 데이트 내내 그쪽만 본다."
 NEXT = ["영화관 앞, 유나가 팝콘을 내려놓는다. \"너 나 이용했지?\"", "47화 「이용」"]
 CUTS = [
  ("SEQ", "① 토요일"),
@@ -12,11 +12,11 @@ CUTS = [
  (4, "클로즈업", "셀카 화면 속, 태준의 웃음이 과하다.",
   "", "Close-up of a phone selfie screen showing {T} grinning too widely and {U} beaming, bright mall background. Front view through the screen."),
  ("SEQ", "② 유리창 너머"),
- (5, "전체", "2층 스터디 카페 유리창. 창가에 지은과 대준이 마주 앉아 있다.",
+ (5, "전체", "2층 스터디 카페 유리창. 창가에 지은과 류건이 마주 앉아 있다.",
   "", "A glass-walled study cafe on the second floor of the mall, {J} and {D} sitting across from each other by the window with books, warm cafe lights, casual clothes NOT school uniform. Wide shot from the atrium below."),
  (6, "클로즈업", "태준이 얼어붙는다. 유나 말이 안 들린다.",
   "유나: …그래서 그 영화가— 태준아? 듣고 있어?", "Close-up of {T} freezing mid-step, staring upward at the glass cafe, {U} talking beside him out of focus, bright atrium light. Low angle, front view."),
- (7, "클로즈업", "유리창 속 지은. 대준이 지은 입가에 묻은 크림을 가리킨다. 지은이 웃는다.",
+ (7, "클로즈업", "유리창 속 지은. 류건이 지은 입가에 묻은 크림을 가리킨다. 지은이 웃는다.",
   "", "Through glass, close-up of {D} pointing at a bit of cream on {J}'s lip with a gentle teasing smile, {J} laughing and covering her mouth, warm cafe light. Side view."),
  (8, "클로즈업", "태준의 턱이 굳는다.",
   "", "Close-up of {T}'s jaw clenching, his eyes dark with jealousy, the glass reflection of the cafe lights on his face. Three-quarter view turned to the RIGHT."),

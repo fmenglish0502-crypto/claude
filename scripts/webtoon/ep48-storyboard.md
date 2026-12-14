@@ -122,7 +122,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ```
 
 ### 컷 13 · 클로즈업
-- 장면: 그때 지은 휴대폰이 울린다. 화면: 대준.
+- 장면: 그때 지은 휴대폰이 울린다. 화면: 류건.
 - 프롬프트:
 ```
 Close-up of a phone on the kitchen counter lighting up and vibrating, a contact name on the screen, warm light. No people. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
@@ -130,7 +130,7 @@ Close-up of a phone on the kitchen counter lighting up and vibrating, a contact 
 
 ### 컷 14 · 클로즈업
 - 장면: 지은이 휴대폰을 본다. 표정이 부드러워진다.
-- 대사: 대준(문자): 추석 잘 보내. 너 생각나서 노래 하나 보냄.
+- 대사: 류건(문자): 추석 잘 보내. 너 생각나서 노래 하나 보냄.
 - 참조 그림: 06_jieun_front.png
 - 프롬프트:
 ```
@@ -226,7 +226,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 
 ### 컷 25 · 클로즈업
 - 장면: 지은.
-- 대사: 지은: 나 대준이랑 사귀어 볼까 해. 어떻게 생각해?
+- 대사: 지은: 나 류건이랑 사귀어 볼까 해. 어떻게 생각해?
 - 대사: 자막: 49화 — 「보름달」
 - 참조 그림: 06_jieun_front.png
 - 프롬프트:
@@ -237,5 +237,5 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 
 ## 다음 화 떡밥
 
-- 옥상 보름달 아래, 지은: "나 대준이랑 사귀어 볼까 해."
+- 옥상 보름달 아래, 지은: "나 류건이랑 사귀어 볼까 해."
 - 49화 「보름달」

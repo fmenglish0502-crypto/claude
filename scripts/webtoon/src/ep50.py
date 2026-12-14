@@ -1,15 +1,15 @@
 TITLE = "50화 — 「공식 커플」"
-CORE = "지은과 대준이 손을 잡고 교실에 들어온다. 반 전체가 환호한다. 태준은 웃으며 박수까지 친다. 그날 밤 놀이터 벤치에서 처음으로 무너진다. 유나와 서준이 양쪽에 말없이 앉아 준다."
+CORE = "지은과 류건이 손을 잡고 교실에 들어온다. 반 전체가 환호한다. 태준은 웃으며 박수까지 친다. 그날 밤 놀이터 벤치에서 처음으로 무너진다. 유나와 서준이 양쪽에 말없이 앉아 준다."
 NEXT = ["태준: \"걔가 행복하면 됐어.\" 서준: \"거짓말. 3년 전에도 그 소리 했잖아.\"", "51화 「행복해 보여」"]
 CUTS = [
  ("SEQ", "① 교실"),
- (1, "전체", "교실 문이 열린다. 손잡은 지은과 대준. 반 전체가 들썩인다.",
+ (1, "전체", "교실 문이 열린다. 손잡은 지은과 류건. 반 전체가 들썩인다.",
   "반 친구들: 오오오오!", "Classroom door opening as {J} and {D} walk in holding hands, the whole class erupting in cheers and whistles, bright morning light. Wide shot."),
  (2, "중간", "예린이 의자 위에 올라가 박수를 친다.",
   "예린: 드디어! 서지은 축하해!!", "{Y} standing on her chair clapping wildly with a huge grin, classmates whooping around her, sunlight. Low angle."),
  (3, "클로즈업", "지은이 귀까지 빨개져 고개를 숙인다. 웃는다.",
   "", "Close-up of {J} lowering her head with her ears and cheeks bright red, laughing shyly, morning sun on her short hair. Front view, head lowered."),
- (4, "클로즈업", "대준이 지은 손을 꼭 쥔다. 든든하게.",
+ (4, "클로즈업", "류건이 지은 손을 꼭 쥔다. 든든하게.",
   "", "Close-up of {D} squeezing {J}'s hand reassuringly with a calm happy smile. Side profile facing LEFT."),
  (5, "중간", "뒷자리 태준. 웃으며 박수를 친다. 제일 크게.",
   "", "{T} at the back of the room clapping loudly with a big bright smile, louder than anyone, a perfect performance, sunlight. Front view."),
@@ -18,7 +18,7 @@ CUTS = [
  (7, "클로즈업", "서준이 태준 박수 치는 손을 붙잡는다.",
   "서준: 그만 쳐. 손바닥 빨개졌어.", "Close-up of {S} catching {T}'s clapping wrist, dry and quiet, eyes concerned. Front view."),
  ("SEQ", "② 하루 종일"),
- (8, "전체", "점심. 지은과 대준이 도시락을 나눠 먹는다. 반 아이들이 놀린다.",
+ (8, "전체", "점심. 지은과 류건이 도시락을 나눠 먹는다. 반 아이들이 놀린다.",
   "", "Lunchtime, {J} and {D} sharing a lunchbox at a desk by the window, classmates teasing them good-naturedly, warm noon light. Wide shot."),
  (9, "중간", "태준이 친구들과 큰 소리로 웃고 떠든다. 일부러.",
   "", "{T} laughing loudly with a group of boys, slapping a friend's back, overly cheerful, at the other end of the room, sunlight. Three-quarter view turned to the LEFT."),

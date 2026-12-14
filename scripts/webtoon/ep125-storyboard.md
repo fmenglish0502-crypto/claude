@@ -34,7 +34,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ```
 
 ### 컷 3 · 회상 (세피아)
-- 장면: 1부 60화. 같은 강변에서 대준과 마지막 데이트를 하던 지은.
+- 장면: 1부 60화. 같은 강변에서 류건과 마지막 데이트를 하던 지은.
 - 프롬프트:
 ```
 Sepia flashback of a girl and a calm boy leaning on the same riverside railing at sunset, faded glow. Seen from behind. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
@@ -42,7 +42,7 @@ Sepia flashback of a girl and a calm boy leaning on the same riverside railing a
 
 ### 컷 4 · 클로즈업
 - 장면: 지은.
-- 대사: 지은(속마음): 여기서 대준이한테 그랬지. 정리 못 했다고. 지금도 못 했어.
+- 대사: 지은(속마음): 여기서 류건이한테 그랬지. 정리 못 했다고. 지금도 못 했어.
 - 참조 그림: 06_jieun_front.png
 - 프롬프트:
 ```

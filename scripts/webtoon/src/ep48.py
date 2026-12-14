@@ -1,6 +1,6 @@
 TITLE = "48화 — 「추석」"
 CORE = "두 가족이 한 상에 앉는다. 술을 끊은 태준 아빠, 그걸 기특해하는 지은 엄마. 설거지를 같이 하게 된 태준과 지은. 손이 닿는다. 편지를 꺼내려는 순간 지은 휴대폰이 울린다."
-NEXT = ["옥상 보름달 아래, 지은: \"나 대준이랑 사귀어 볼까 해.\"", "49화 「보름달」"]
+NEXT = ["옥상 보름달 아래, 지은: \"나 류건이랑 사귀어 볼까 해.\"", "49화 「보름달」"]
 CUTS = [
  ("SEQ", "① 한 상"),
  (1, "전체", "추석 점심. 지은네 거실. 두 가족이 둘러앉은 상.",
@@ -28,10 +28,10 @@ CUTS = [
   "태준(속마음): 지금. 지금 말해.", "Close-up of {T} turning to look at her, swallowing hard, heart racing, warm window light. Three-quarter view turned to the LEFT."),
  (12, "클로즈업", "태준이 젖은 손을 앞치마에 닦고 주머니에 손을 넣는다.",
   "태준: 지은아, 나 줄 게—", "Close-up of {T} wiping his wet hand on his apron and reaching into the apron pocket, voice trembling. Front view."),
- (13, "클로즈업", "그때 지은 휴대폰이 울린다. 화면: 대준.",
+ (13, "클로즈업", "그때 지은 휴대폰이 울린다. 화면: 류건.",
   "", "Close-up of a phone on the kitchen counter lighting up and vibrating, a contact name on the screen, warm light. No people."),
  (14, "클로즈업", "지은이 휴대폰을 본다. 표정이 부드러워진다.",
-  "대준(문자): 추석 잘 보내. 너 생각나서 노래 하나 보냄.", "Close-up of {J} reading the message, her face softening into a small warm smile, window light. Front view, head slightly lowered."),
+  "류건(문자): 추석 잘 보내. 너 생각나서 노래 하나 보냄.", "Close-up of {J} reading the message, her face softening into a small warm smile, window light. Front view, head slightly lowered."),
  (15, "클로즈업", "태준의 손이 주머니 안에서 멈춘다.",
   "", "Close-up of a boy's hand freezing inside his apron pocket around an envelope. No face."),
  (16, "클로즈업", "지은이 고개를 든다.",
@@ -55,5 +55,5 @@ CUTS = [
  (24, "클로즈업", "지은이 달을 보며 말한다.",
   "지은: 태준아. 나 하나만 물어볼게.", "Close-up of {J} gazing at the moon, a calm decided expression, moonlight on her short hair. Side profile facing RIGHT."),
  (25, "클로즈업", "지은.",
-  "지은: 나 대준이랑 사귀어 볼까 해. 어떻게 생각해?\n자막: 49화 — 「보름달」", "Close-up of {J} turning to look at him, waiting for his answer, a fragile hope hidden in her calm eyes, full moon behind her. Straight front view."),
+  "지은: 나 류건이랑 사귀어 볼까 해. 어떻게 생각해?\n자막: 49화 — 「보름달」", "Close-up of {J} turning to look at him, waiting for his answer, a fragile hope hidden in her calm eyes, full moon behind her. Straight front view."),
 ]

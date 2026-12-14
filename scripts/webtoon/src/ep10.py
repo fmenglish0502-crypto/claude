@@ -1,7 +1,7 @@
 TITLE = "10화 — 「같은 조」"
 CORE = "모두 앞에서 추궁당하는 순간, 태준은 자기 연애를 지키려고 지은을 나쁜 사람으로 만든다. 지은은 아무 말도 하지 않는다."
 NEXT = [
- "칠판에 붙은 수학여행 조 편성표. 3조: 강태준, 한소희, 서지은, 강대준.",
+ "칠판에 붙은 수학여행 조 편성표. 3조: 강태준, 한소희, 서지은, 류건.",
  "\"3박 4일, 제주도.\" 11화 「제주행 비행기」",
 ]
 CUTS = [
@@ -29,9 +29,9 @@ CUTS = [
   "지은: …그래. 내가 불렀어. 미안해, 소희야.", "Close-up of {J} smiling a small strange smile, as if something inside her went quiet, calm voice. Straight front view."),
  (11, "중간", "반이 수군거린다. 소희가 만족한 듯 자리로 돌아간다.",
   "", "Classmates murmuring, {H} walking back to her seat with a satisfied little smile hidden behind her hand. Full body, front view."),
- ("SEQ", "③ 대준"),
- (12, "중간", "대준이 손을 든다.",
-  "대준: 어젯밤에 나 거기 지나갔는데. 강태준이 봉지 들고 먼저 와 있던데?", "{D} raising his hand calmly from his seat by the window, the classroom turning toward him. Low angle."),
+ ("SEQ", "③ 류건"),
+ (12, "중간", "류건이 손을 든다.",
+  "류건: 어젯밤에 나 거기 지나갔는데. 강태준이 봉지 들고 먼저 와 있던데?", "{D} raising his hand calmly from his seat by the window, the classroom turning toward him. Low angle."),
  (13, "클로즈업", "태준의 얼굴이 하얗게 질린다.",
   "", "Close-up of {T} turning pale, caught in his lie. Front view."),
  (14, "클로즈업", "소희가 태준을 돌아본다.",
@@ -53,7 +53,7 @@ CUTS = [
  (21, "전체", "교실 칠판에 붙은 조 편성표 앞으로 학생들이 몰린다.",
   "", "Students crowding in front of a paper list posted on the classroom blackboard, excited chatter. Wide shot, seen from behind."),
  (22, "클로즈업", "조 편성표(휴대폰 화면 컷 대신 종이).",
-  "자막: 3조 — 강태준, 한소희, 서지은, 강대준.", "Close-up of a printed paper list on a blackboard with four names highlighted under group 3, a finger pointing at it, no faces."),
+  "자막: 3조 — 강태준, 한소희, 서지은, 류건.", "Close-up of a printed paper list on a blackboard with four names highlighted under group 3, a finger pointing at it, no faces."),
  (23, "중간", "네 사람이 동시에 서로를 본다.",
   "", "{J}, {T} and {D} looking at each other in shock in front of the blackboard, tension, split framing. Front view."),
  (24, "클로즈업", "소희가 태준 팔에 매달리며 지은을 본다.",

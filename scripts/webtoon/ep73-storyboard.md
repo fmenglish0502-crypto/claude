@@ -1,6 +1,6 @@
 # 《네가 나를 사랑하는 동안》 73화 — 「D-30」 — 콘티 (25컷)
 
-장르: 현대 학원 로맨스 · 후회물 · 소꿉친구. 이번 화 핵심: **밥도 안 먹고 공부하던 지은이 복도에서 쓰러진다(빈혈). 태준이 업고 보건실까지 뛴다. 15화 대준의 등과 겹친다. 지은이 깨어나면 태준은 없고, 바나나우유와 왼손으로 쓴 쪽지만 있다. "밥 좀 먹어."** 엔딩은 다음 화 떡밥.
+장르: 현대 학원 로맨스 · 후회물 · 소꿉친구. 이번 화 핵심: **밥도 안 먹고 공부하던 지은이 복도에서 쓰러진다(빈혈). 태준이 업고 보건실까지 뛴다. 15화 류건의 등과 겹친다. 지은이 깨어나면 태준은 없고, 바나나우유와 왼손으로 쓴 쪽지만 있다. "밥 좀 먹어."** 엔딩은 다음 화 떡밥.
 
 ## 쓰는 법 (힉스필드 웹사이트 Mangaka)
 
@@ -80,7 +80,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ```
 
 ### 컷 8 · 회상 (세피아)
-- 장면: 15화. 제주 산길. 지은을 업고 가던 대준의 등.
+- 장면: 15화. 제주 산길. 지은을 업고 가던 류건의 등.
 - 프롬프트:
 ```
 Sepia flashback of a calm boy carrying an injured girl on his back down a foggy mountain path in Jeju, faded misty glow. Seen from behind. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.

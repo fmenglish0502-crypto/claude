@@ -1,19 +1,19 @@
 TITLE = "55화 — 「미안해」"
-CORE = "헤어지자고 하려는 지은에게 대준이 말한다. \"그럼 정리될 때까지 같이 있자. 난 기다리는 거 잘해.\" 그걸 멀리서 반만 본 태준은 둘이 헤어진 줄 안다. 꽃을 사 들고 대문 앞에 간다."
-NEXT = ["대문이 열리고, 지은과 대준이 웃으며 나온다. 태준은 꽃다발을 등 뒤로 숨긴다.", "56화 「첫눈」"]
+CORE = "헤어지자고 하려는 지은에게 류건이 말한다. \"그럼 정리될 때까지 같이 있자. 난 기다리는 거 잘해.\" 그걸 멀리서 반만 본 태준은 둘이 헤어진 줄 안다. 꽃을 사 들고 대문 앞에 간다."
+NEXT = ["대문이 열리고, 지은과 류건이 웃으며 나온다. 태준은 꽃다발을 등 뒤로 숨긴다.", "56화 「첫눈」"]
 CUTS = [
  ("SEQ", "① 대답"),
- (1, "클로즈업", "대준이 지은 손을 내려다본다. 소매를 잡은 손.",
+ (1, "클로즈업", "류건이 지은 손을 내려다본다. 소매를 잡은 손.",
   "", "Close-up of {D} looking down at {J}'s hand clutching his sleeve, a quiet sad tenderness in his eyes, porch light. High angle, front view."),
- (2, "클로즈업", "대준이 웃는다. 아프게.",
-  "대준: 알아. 무대 볼 때 네 얼굴 봤어.", "Close-up of {D} smiling softly with pain behind it, porch light on his face. Front view."),
+ (2, "클로즈업", "류건이 웃는다. 아프게.",
+  "류건: 알아. 무대 볼 때 네 얼굴 봤어.", "Close-up of {D} smiling softly with pain behind it, porch light on his face. Front view."),
  (3, "클로즈업", "지은.",
   "지은: 그러니까… 너한테 이러면 안 되잖아. 헤어지자, 우리.", "Close-up of {J} forcing the words out, tears streaming, guilt twisting her face. Straight front view."),
- (4, "클로즈업", "대준이 고개를 젓는다.",
-  "대준: 정리 못 한 거, 그게 헤어질 이유야?", "Close-up of {D} shaking his head slowly, calm and gentle, porch light. Three-quarter view turned to the LEFT."),
- (5, "클로즈업", "대준.",
-  "대준: 그럼 정리될 때까지 같이 있자. 난 기다리는 거 잘해. 3년 전 우산 받은 날부터 연습했거든.", "Close-up of {D} smiling warmly with wet eyes, his hand covering hers on his sleeve. Front view."),
- (6, "클로즈업", "지은이 무너진다. 대준 가슴에 이마를 댄다.",
+ (4, "클로즈업", "류건이 고개를 젓는다.",
+  "류건: 정리 못 한 거, 그게 헤어질 이유야?", "Close-up of {D} shaking his head slowly, calm and gentle, porch light. Three-quarter view turned to the LEFT."),
+ (5, "클로즈업", "류건.",
+  "류건: 그럼 정리될 때까지 같이 있자. 난 기다리는 거 잘해. 3년 전 우산 받은 날부터 연습했거든.", "Close-up of {D} smiling warmly with wet eyes, his hand covering hers on his sleeve. Front view."),
+ (6, "클로즈업", "지은이 무너진다. 류건 가슴에 이마를 댄다.",
   "", "Close-up of {J} breaking down and resting her forehead against {D}'s chest, sobbing, his hand on her short hair, porch light. Side view."),
  ("SEQ", "② 멀리서 본 것"),
  (7, "전체", "골목 끝. 편의점 봉지를 든 태준이 멈춰 선다.",
@@ -43,7 +43,7 @@ CUTS = [
  (18, "클로즈업", "대문 안에서 웃음소리.",
   "", "Close-up of the gate's iron bars with warm light and the sound of laughter behind it, dusk. No people."),
  ("SEQ", "⑤ 엔딩 — 56화 떡밥"),
- (19, "중간", "대문이 열린다. 지은과 대준이 손을 잡고 웃으며 나온다.",
+ (19, "중간", "대문이 열린다. 지은과 류건이 손을 잡고 웃으며 나온다.",
   "", "The gate swinging open, {J} and {D} stepping out together hand in hand, both laughing, warm porch light. Full body, front view."),
  (20, "클로즈업", "태준이 얼어붙는다.",
   "", "Close-up of {T} freezing in place, his face going blank with shock, dusk. Straight front view."),
@@ -53,8 +53,8 @@ CUTS = [
   "", "Close-up of {J} noticing him and the stray petals at his feet, her eyes flickering with understanding. Three-quarter view turned to the RIGHT."),
  (23, "클로즈업", "태준이 웃는다. 엉망으로.",
   "태준: 어… 산책. 그냥 산책.", "Close-up of {T} grinning awkwardly and terribly, sweat on his forehead, dusk. Front view."),
- (24, "중간", "대준이 태준 등 뒤를 슬쩍 보고, 지은 손을 꼭 쥔 채 지나간다.",
-  "대준: 꽃 예쁘네.", "{D} glancing at the flowers behind {T}'s back and walking past with {J}, holding her hand firmly, calm small smile. Side view."),
+ (24, "중간", "류건이 태준 등 뒤를 슬쩍 보고, 지은 손을 꼭 쥔 채 지나간다.",
+  "류건: 꽃 예쁘네.", "{D} glancing at the flowers behind {T}'s back and walking past with {J}, holding her hand firmly, calm small smile. Side view."),
  (25, "중간", "멀어지는 두 사람. 꽃다발을 든 채 서 있는 태준. 첫눈이 한 송이 떨어진다.",
   "자막: 56화 — 「첫눈」", "{J} and {D} walking away down the dusky street, {T} left alone with the bouquet, a single first snowflake drifting down past the streetlight. Wide shot from behind {T}."),
 ]

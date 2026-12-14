@@ -1,6 +1,6 @@
 TITLE = "83화 — 「오해」"
 CORE = "졸업식 준비로 붙어 다니는 태준과 유나(사회와 영상 담당). 지은은 아무렇지 않은 척 축하할 준비를 한다. 지은도 아프다. 눈 오는 날, 버스 창, 노래 한 소절."
-NEXT = ["대준이 겨울방학에 부산에서 올라온다.", "84화 「대준의 방문」"]
+NEXT = ["류건이 겨울방학에 부산에서 올라온다.", "84화 「류건의 방문」"]
 CUTS = [
  ("SEQ", "① 붙어 다니는 둘"),
  (1, "전체", "개학. 방송실. 태준과 유나가 졸업식 영상을 만든다.",
@@ -52,10 +52,10 @@ CUTS = [
   "", "A few days later, a KTX train arriving at a snowy station platform, steam and travelers, pale winter afternoon light. Wide shot."),
  (22, "중간", "기차에서 내리는 남자. 키가 더 컸다. 부산 사투리가 섞인다.",
   "", "{D} stepping off the train with a duffel bag, taller and more mature, a scarf around his neck, calm warm smile, winter light. Low angle, full body."),
- (23, "클로즈업", "대준이 휴대폰을 꺼낸다.",
-  "대준: 지은아. 나 왔다.", "Close-up of {D} holding his phone to his ear, smiling gently, snow on his shoulders, platform light. Three-quarter view turned to the LEFT."),
+ (23, "클로즈업", "류건이 휴대폰을 꺼낸다.",
+  "류건: 지은아. 나 왔다.", "Close-up of {D} holding his phone to his ear, smiling gently, snow on his shoulders, platform light. Three-quarter view turned to the LEFT."),
  (24, "클로즈업", "지은이 전화를 받는다. 눈이 커진다.",
-  "지은: …대준아?", "Close-up of {J} answering her phone, eyes widening in happy surprise, a real smile breaking through, winter light. Front view."),
- (25, "클로즈업", "대준.",
-  "대준: 겨울방학이라. 졸업 축하하러 왔어. 그리고… 강태준도 좀 보고.\n자막: 84화 — 「대준의 방문」", "Close-up of {D} looking out at the snowy city with a calm, meaningful smile, platform light. Side profile facing RIGHT."),
+  "지은: …류건아?", "Close-up of {J} answering her phone, eyes widening in happy surprise, a real smile breaking through, winter light. Front view."),
+ (25, "클로즈업", "류건.",
+  "류건: 겨울방학이라. 졸업 축하하러 왔어. 그리고… 강태준도 좀 보고.\n자막: 84화 — 「류건의 방문」", "Close-up of {D} looking out at the snowy city with a calm, meaningful smile, platform light. Side profile facing RIGHT."),
 ]

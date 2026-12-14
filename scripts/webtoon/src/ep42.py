@@ -1,5 +1,5 @@
 TITLE = "42화 — 「답장」"
-CORE = "대준은 쪽지 한 장을 쉽게 넣고, 태준은 3년 늦은 답장을 또 주머니에 넣는다. 서준이 묻는다. \"그 편지, 평생 주머니에서 썩힐 거야?\" 토요일, 태준은 도서관에 간다. 우연인 척."
+CORE = "류건은 쪽지 한 장을 쉽게 넣고, 태준은 3년 늦은 답장을 또 주머니에 넣는다. 서준이 묻는다. \"그 편지, 평생 주머니에서 썩힐 거야?\" 토요일, 태준은 도서관에 간다. 우연인 척."
 NEXT = ["토요일 오후 2시 시립도서관. 지은 맞은편 빈자리에 태준이 \"우연히\" 앉는다.", "43화 「도서관」"]
 CUTS = [
  ("SEQ", "① 옥상 — 서준"),
@@ -34,9 +34,9 @@ CUTS = [
  (14, "클로즈업", "아빠가 웃음을 참는다.",
   "태준 아빠: 비닐은 뜯고 가라.", "Close-up of {F} hiding a smile behind the newspaper, eyes crinkling warmly. Side profile facing RIGHT."),
  ("SEQ", "④ 도서관"),
- (15, "전체", "시립도서관 열람실. 창가 긴 책상. 지은과 대준이 마주 앉아 있다.",
+ (15, "전체", "시립도서관 열람실. 창가 긴 책상. 지은과 류건이 마주 앉아 있다.",
   "", "Quiet city library reading room, long wooden tables by tall windows, {J} and {D} sitting across from each other studying, warm afternoon sunlight, casual clothes. Wide shot."),
- (16, "클로즈업", "대준이 지은 문제집에 연필로 작게 별을 그려 준다.",
+ (16, "클로즈업", "류건이 지은 문제집에 연필로 작게 별을 그려 준다.",
   "", "Close-up of {D}'s hand drawing a tiny star next to a solved problem in {J}'s workbook, gentle, sunlight on the page. No face."),
  (17, "클로즈업", "지은이 소리 없이 웃는다.",
   "", "Close-up of {J} smiling silently at the little star, covering her mouth with her pen, soft sunlight. Front view."),
@@ -53,7 +53,7 @@ CUTS = [
   "", "{T} pulling out the empty chair right across from {J} with a small scraping sound, {D} and {J} looking up, sunlight. Wide shot."),
  (23, "클로즈업", "태준, 아주 자연스러운 척.",
   "태준: 어? 너희도 여기서 공부해? 우연이다.", "Close-up of {T} sitting down with an exaggerated casual smile, sweat at his temple betraying him, sunlight. Front view."),
- (24, "클로즈업", "대준이 웃음을 참는다.",
+ (24, "클로즈업", "류건이 웃음을 참는다.",
   "", "Close-up of {D} pressing his lips together to hold back a laugh, amused eyes, sunlight. Three-quarter view turned to the RIGHT."),
  (25, "클로즈업", "지은이 펜을 내려놓는다. 한숨.",
   "지은: …강태준.\n자막: 43화 — 「도서관」", "Close-up of {J} setting down her pen and sighing, staring at him with flat unimpressed eyes, warm library light. Straight front view."),

@@ -1,5 +1,5 @@
 TITLE = "11화 — 「제주행 비행기」"
-CORE = "어릴 때 \"처음 비행기는 같이 타자\"고 약속했던 두 사람. 태준은 소희 옆에, 지은은 대준 옆에 앉는다. 태준은 그 약속을 기억하지 못한다."
+CORE = "어릴 때 \"처음 비행기는 같이 타자\"고 약속했던 두 사람. 태준은 소희 옆에, 지은은 류건 옆에 앉는다. 태준은 그 약속을 기억하지 못한다."
 NEXT = ["자정, 지은 휴대폰에 태준의 문자: \"자? 나와 봐. 바다 보러 가자.\"", "12화 「밤바다」"]
 CUTS = [
  ("SEQ", "① 공항"),
@@ -14,7 +14,7 @@ CUTS = [
  (5, "클로즈업", "지은이 탑승권 좌석을 본다. 34A.",
   "", "Close-up of a boarding pass in a girl's hand showing seat 34A, airport lights blurred, no face."),
  ("SEQ", "② 비행기"),
- (6, "전체", "기내. 3조 좌석. 태준과 소희가 나란히, 그 뒷줄에 지은과 대준.",
+ (6, "전체", "기내. 3조 좌석. 태준과 소희가 나란히, 그 뒷줄에 지은과 류건.",
   "", "Inside an airplane cabin full of students, {T} and {H} sitting together in one row, {J} and {D} sitting in the row behind them. Wide shot from the aisle."),
  (7, "중간", "소희가 태준 어깨에 기대 이어폰을 나눠 낀다.",
   "", "{H} leaning her head on {T}'s shoulder sharing one earbud each, {T} smiling. Seen from between the seats behind them."),
@@ -22,8 +22,8 @@ CUTS = [
   "지은(속마음): 약속한 사람은 앞자리에, 다른 사람이랑.", "Close-up of {J} sitting by the window, looking out at clouds, expressionless. Three-quarter view turned to the LEFT."),
  (9, "중간", "이륙. 비행기가 흔들리자 지은이 팔걸이를 꽉 쥔다.",
   "", "Airplane taking off, cabin tilted, {J} gripping the armrest tightly with eyes shut, {D} noticing beside her. Front view."),
- (10, "클로즈업", "대준이 사탕 하나를 내민다.",
-  "대준: 귀 먹먹하면 이거 먹어. 침 삼키면 좀 나아.", "Close-up of {D} holding out a small wrapped candy with a gentle smile. Three-quarter view turned to the RIGHT."),
+ (10, "클로즈업", "류건이 사탕 하나를 내민다.",
+  "류건: 귀 먹먹하면 이거 먹어. 침 삼키면 좀 나아.", "Close-up of {D} holding out a small wrapped candy with a gentle smile. Three-quarter view turned to the RIGHT."),
  (11, "클로즈업", "지은이 사탕을 받으며 작게 웃는다.",
   "지은: …고마워.", "Close-up of {J} taking the candy, a small surprised smile, cloud light from the window. Front view."),
  (12, "중간", "앞자리 태준이 뒤를 돌아본다.",

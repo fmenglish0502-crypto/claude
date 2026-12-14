@@ -35,7 +35,7 @@ CUTS = [
   "예린: 지은아. 너 걔 앞에서 웃는 거, 하나도 안 예뻐. 아파 보여.", "Close-up of {Y} gripping {J}'s hand across the table, fierce but caring eyes, warm cafe light."),
  (13, "클로즈업", "지은의 웃음이 무너지려다 버틴다.",
   "", "Close-up of {J} whose smile trembles at the edges, holding it together with effort, soft light."),
- (14, "중간", "카페 창밖, 대준이 지나가다 손을 흔든다. 지은이 작게 웃어 준다.",
+ (14, "중간", "카페 창밖, 류건이 지나가다 손을 흔든다. 지은이 작게 웃어 준다.",
   "", "Through the cafe window, {D} passing by on the street and waving with a warm smile, {J} giving a small genuine wave back, {Y} raising an eyebrow."),
  (15, "클로즈업", "예린.",
   "예린: 쟤는 네 생일 처음 본 날 초에 불도 붙여 줬다며.", "Close-up of {Y} raising an eyebrow meaningfully, chin on her hand, playful but pointed."),

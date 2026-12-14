@@ -12,7 +12,7 @@ CUTS = [
  (4, "중간", "태준이 지은 앞에 등을 대고 쪼그려 앉는다.",
   "태준: 업혀.", "{T} crouching down in front of {J} with his back offered to her, looking over his shoulder with a calm, gentle face, streetlight. Full body, side view."),
  ("SEQ", "② 그때와 지금"),
- (5, "회상 (세피아)", "15화. 대준의 등에 업힌 열일곱 지은. \"내려, 내가 업을게.\" \"됐어.\"",
+ (5, "회상 (세피아)", "15화. 류건의 등에 업힌 열일곱 지은. \"내려, 내가 업을게.\" \"됐어.\"",
   "", "Sepia flashback of a teenage girl riding piggyback on another boy, turning away from a teenage boy reaching out to her with a stubborn face, faded glow. Full body, side view."),
  (6, "클로즈업", "지은이 태준의 등을 본다.",
   "지은: …그때 나 거절했는데.", "Close-up of {J} staring at {T}'s back with a hazy, sad face, streetlight. Front view."),

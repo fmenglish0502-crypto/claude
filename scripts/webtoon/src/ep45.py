@@ -53,8 +53,8 @@ CUTS = [
   "", "A girl's colorful bedroom at night, {U} jumping up and down on her bed squealing with joy, holding her phone, warm lamp light. Wide shot."),
  (23, "클로즈업", "유나가 휴대폰을 끌어안는다. 그러다 멈춘다.",
   "유나(속마음): 근데… 왜 하필 지금이지?", "Close-up of {U} hugging her phone to her chest, then her smile faltering into a thoughtful frown, lamp light. Front view."),
- (24, "중간", "같은 시각. 지은 방. 지은이 대준의 문자를 본다.",
-  "대준(문자): 토요일, 그 쇼핑몰 스터디 카페 어때?", "{J} sitting at her desk reading a message on her phone with a small warm smile, lamp light, quiet room. Three-quarter view turned to the LEFT."),
+ (24, "중간", "같은 시각. 지은 방. 지은이 류건의 문자를 본다.",
+  "류건(문자): 토요일, 그 쇼핑몰 스터디 카페 어때?", "{J} sitting at her desk reading a message on her phone with a small warm smile, lamp light, quiet room. Three-quarter view turned to the LEFT."),
  (25, "클로즈업", "지은이 답장한다. '좋아.'",
   "자막: 46화 — 「복수 데이트」", "Close-up of {J}'s thumb typing a short happy reply, the phone glow on her soft smile. Front view, head slightly lowered."),
 ]

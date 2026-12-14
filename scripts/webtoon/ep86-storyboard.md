@@ -233,7 +233,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 
 ### 컷 25 · 클로즈업
 - 장면: 지은.
-- 대사: 지은(속마음): 대준이도, 소희도. 다들 왜 그 말을 해.
+- 대사: 지은(속마음): 류건이도, 소희도. 다들 왜 그 말을 해.
 - 대사: 자막: 87화 — 「이름표」
 - 참조 그림: 06_jieun_front.png
 - 프롬프트:

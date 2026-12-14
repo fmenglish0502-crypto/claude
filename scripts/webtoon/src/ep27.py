@@ -1,6 +1,6 @@
 TITLE = "27화 — 「편해서」"
 CORE = "지은이 오지 않자 태준네 집이 무너지기 시작한다. 깨끗했던 집, 채워져 있던 냉장고가 전부 지은 덕이었다는 걸 태준은 뒤늦게 안다. 그래도 사과하지 않는다."
-NEXT = ["서준이 태준에게 말한다. \"대준이, 금요일에 지은이한테 고백한대.\"", "28화 「고백 전날」"]
+NEXT = ["서준이 태준에게 말한다. \"류건이, 금요일에 지은이한테 고백한대.\"", "28화 「고백 전날」"]
 CUTS = [
  ("SEQ", "① 비어 가는 집"),
  (1, "전체", "일주일 뒤. 태준네 부엌. 싱크대에 쌓인 그릇.",
@@ -39,11 +39,11 @@ CUTS = [
   "", "Close-up split framing, {J} under her umbrella and {T} in the rain looking at each other across the gap between the gates. Side profiles."),
  (17, "클로즈업", "태준이 뭔가 말하려 입을 연다.",
   "태준: 서지은, 나…", "Close-up of {T} opening his mouth to speak, rain on his face. Front view."),
- (18, "중간", "맞은편에서 대준이 우산을 들고 나온다.",
-  "대준: 지은아! 같이 가자.", "{D} coming out of the opposite gate with an umbrella, calling and waving. Three-quarter view turned to the RIGHT."),
+ (18, "중간", "맞은편에서 류건이 우산을 들고 나온다.",
+  "류건: 지은아! 같이 가자.", "{D} coming out of the opposite gate with an umbrella, calling and waving. Three-quarter view turned to the RIGHT."),
  (19, "클로즈업", "지은이 태준에게 꾸벅 고개를 숙인다. 남처럼.",
   "지은: 먼저 갈게.", "Close-up of {J} giving {T} a small polite nod like to a stranger, then turning away. Three-quarter view turned to the LEFT."),
- (20, "중간", "지은과 대준이 우산 두 개를 나란히 쓰고 걸어간다.",
+ (20, "중간", "지은과 류건이 우산 두 개를 나란히 쓰고 걸어간다.",
   "", "{J} and {D} walking away side by side under two umbrellas in the rain. Seen from behind, wide shot."),
  (21, "클로즈업", "비를 맞는 태준.",
   "태준(속마음): 내가 하지 말자고 했지. 아는 척.", "Close-up of {T} standing in the rain, water dripping from his hood, hollow eyes. Low angle, front view."),
@@ -51,7 +51,7 @@ CUTS = [
  (22, "전체", "점심시간 옥상 계단. 서준이 태준을 붙잡는다.",
   "", "Rooftop stairwell at lunchtime, {S} catching {T} by the arm. Wide shot."),
  (23, "클로즈업", "서준.",
-  "서준: 너 들었어? 강대준.", "Close-up of {S} speaking urgently, lowered voice. Front view."),
+  "서준: 너 들었어? 류건.", "Close-up of {S} speaking urgently, lowered voice. Front view."),
  (24, "클로즈업", "서준.",
   "서준: 금요일에 옥상에서, 지은이한테 고백한대.", "Close-up of {S} watching {T}'s reaction carefully. Three-quarter view turned to the RIGHT."),
  (25, "클로즈업", "태준의 얼굴.",

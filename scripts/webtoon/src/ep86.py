@@ -56,5 +56,5 @@ CUTS = [
  (24, "클로즈업", "소희.",
   "소희: …아니다. 본인한테 들어. 그게 맞아.", "Close-up of {H} patting {J}'s shoulder and turning to go, a knowing smile, snow falling. Three-quarter view turned to the RIGHT."),
  (25, "클로즈업", "지은.",
-  "지은(속마음): 대준이도, 소희도. 다들 왜 그 말을 해.\n자막: 87화 — 「이름표」", "Close-up of {J} watching her leave with a puzzled, uneasy face, hand on her chest, gray snowy light. Front view."),
+  "지은(속마음): 류건이도, 소희도. 다들 왜 그 말을 해.\n자막: 87화 — 「이름표」", "Close-up of {J} watching her leave with a puzzled, uneasy face, hand on her chest, gray snowy light. Front view."),
 ]

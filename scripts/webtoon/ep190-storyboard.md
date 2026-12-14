@@ -36,7 +36,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ```
 
 ### 컷 3 · 회상 (세피아)
-- 장면: 1부 54화. 무대 뒤. "지은이한테는 하지 마. 지금은." 대준의 말.
+- 장면: 1부 54화. 무대 뒤. "지은이한테는 하지 마. 지금은." 류건의 말.
 - 프롬프트:
 ```
 Sepia flashback of a calm high school boy telling another boy to back off in a dark backstage corridor, faded glow. Side view. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.

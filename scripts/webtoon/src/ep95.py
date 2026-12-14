@@ -26,7 +26,7 @@ CUTS = [
  (10, "회상 (세피아)", "태준 방 옷장 안. 빈 바나나우유 통이 가득 든 상자.",
   "", "Sepia flashback close-up of a cardboard box in a closet filled with rinsed empty banana milk cartons, neatly stacked, faded glow. No people."),
  (11, "클로즈업", "지은.",
-  "태준(편지): 너는 웃을 때 왼쪽 볼에만 보조개가 생겨. 그거 나만 아는 줄 알았는데, 대준이도 알더라. 그때 처음 무서웠어.", "Close-up of {J} touching her left cheek unconsciously, tears falling, lamp light. Three-quarter view turned to the LEFT."),
+  "태준(편지): 너는 웃을 때 왼쪽 볼에만 보조개가 생겨. 그거 나만 아는 줄 알았는데, 류건이도 알더라. 그때 처음 무서웠어.", "Close-up of {J} touching her left cheek unconsciously, tears falling, lamp light. Three-quarter view turned to the LEFT."),
  (12, "클로즈업", "지은.",
   "태준(편지): 이번엔 대답 안 해도 돼. 기다리는 건 이제 내 차례니까.", "Close-up of {J} pressing the letter to her chest and doubling over, crying silently, lamp light. Side view."),
  ("SEQ", "④ 창문"),

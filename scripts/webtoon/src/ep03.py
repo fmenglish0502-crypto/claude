@@ -1,5 +1,5 @@
 TITLE = "3화 — 「우산을 기억하는 사람」"
-CORE = "지은을 기억하는 전학생 대준. 태준은 신경 안 쓰는 척하면서, 지은 생일날 다른 여자와 약속을 잡는다."
+CORE = "지은을 기억하는 전학생 류건. 태준은 신경 안 쓰는 척하면서, 지은 생일날 다른 여자와 약속을 잡는다."
 NEXT = [
  "토요일, 4월 25일. 지은의 생일. 태준은 소희와 영화를 보러 간다. 지은은 7시 편의점 앞에서 기다린다.",
  "4화 「7시, 편의점 앞」",
@@ -7,11 +7,11 @@ NEXT = [
 CUTS = [
  ("SEQ", "① 3년 전 비 오는 날"),
  (1, "회상 (세피아)", "3년 전, 중학교 앞 정류장. 비를 맞고 웅크린 남학생.",
-  "대준(속마음): 엄마 장례식 다음 날이었다.", "Sepia flashback, a rainy bus stop in front of a Korean middle school, a 15-year-old boy crouching alone in the rain with his head down, gray and lonely."),
+  "류건(속마음): 엄마 장례식 다음 날이었다.", "Sepia flashback, a rainy bus stop in front of a Korean middle school, a 15-year-old boy crouching alone in the rain with his head down, gray and lonely."),
  (2, "회상 (세피아)", "열다섯 살 지은이 자기 우산을 그 위에 씌워 주고, 자기는 뛰어간다.",
   "지은(15): 이거 써. 나 집 가까워!", "Sepia flashback, a 15-year-old girl with long dark-brown hair holding her umbrella over the crouching boy, then running off into the rain with her bag over her head, smiling."),
- (3, "클로즈업", "현재. 대준이 지은 앞에 선다.",
-  "대준: 그 우산, 아직 가지고 있어. 돌려주고 싶었는데.", "Close-up of {D} standing in front of {J}'s desk, sincere warm eyes, slightly shy smile, classroom light."),
+ (3, "클로즈업", "현재. 류건이 지은 앞에 선다.",
+  "류건: 그 우산, 아직 가지고 있어. 돌려주고 싶었는데.", "Close-up of {D} standing in front of {J}'s desk, sincere warm eyes, slightly shy smile, classroom light."),
  (4, "클로즈업", "지은, 기억이 날 듯 말 듯.",
   "지은: 아… 노란 우산? 그거 너였어?", "Close-up of {J} blinking in surprise as a memory surfaces, a genuine small laugh, soft light."),
  (5, "중간", "반 아이들이 술렁인다. 태준이 고개를 든다.",
@@ -19,13 +19,13 @@ CUTS = [
  (6, "클로즈업", "태준, 별 관심 없는 척 다시 엎드린다.",
   "태준: 시끄럽네.", "Close-up of {T} putting his head back down on his arms on the desk, pretending not to care, but his eyes are open and fixed forward."),
  ("SEQ", "② 신경 안 쓰는 척"),
- (7, "중간", "쉬는 시간. 대준이 지은에게 노란 우산 사진을 보여 준다. 둘이 웃는다.",
+ (7, "중간", "쉬는 시간. 류건이 지은에게 노란 우산 사진을 보여 준다. 둘이 웃는다.",
   "", "Break time, {D} showing {J} a photo on his phone, both laughing together by the window, warm light."),
  (8, "중간", "태준이 일부러 크게 지은을 부른다.",
   "태준: 서지은! 매점 가자. 너 돈 있지?", "{T} calling out loudly from across the classroom with a lazy grin, hand raised, interrupting on purpose."),
  (9, "클로즈업", "지은이 일어난다. 습관처럼.",
   "지은: …어, 가.", "Close-up of {J} standing up automatically at his call, a habit of eleven years, a flicker of self-disappointment in her eyes."),
- (10, "클로즈업", "그걸 보는 대준.",
+ (10, "클로즈업", "그걸 보는 류건.",
   "", "Close-up of {D} watching her leave, his smile fading into quiet concern, chin resting on his hand."),
  (11, "중간", "매점. 지은 지갑으로 태준 빵을 산다.",
   "태준: 역시 우리 지은이. 고맙다~", "{T} grabbing bread and milk at a school snack counter while {J} pays with her wallet, he grins, she sighs."),

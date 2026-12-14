@@ -1,6 +1,6 @@
 TITLE = "41화 — 「먼저 서 있는 사람」"
 CORE = "이번엔 태준이 매일 아침 7시 57분, 대문 앞에 선다. 지은은 매일 다른 골목으로 간다. 태준은 멀찍이 뒤따라 걷기만 한다. 주머니 속 답장은 한 번도 꺼내지 못한다."
-NEXT = ["사물함에 편지를 넣으려는 순간, 대준이 먼저 지은 사물함에 쪽지를 넣는 걸 본다.", "42화 「답장」"]
+NEXT = ["사물함에 편지를 넣으려는 순간, 류건이 먼저 지은 사물함에 쪽지를 넣는 걸 본다.", "42화 「답장」"]
 CUTS = [
  ("SEQ", "① 첫날 — 다른 골목"),
  (1, "중간", "40화 직후. 다른 골목으로 사라지는 지은의 뒷모습을 보는 태준.",
@@ -41,11 +41,11 @@ CUTS = [
  (17, "중간", "태준이 기둥 뒤로 숨는다.",
   "", "{T} ducking behind a pillar, pressing his back against it, holding the envelope to his chest, breath held, tense shadows. Side view."),
  ("SEQ", "⑤ 엔딩 — 42화 떡밥"),
- (18, "중간", "대준이 지은 사물함 앞에 선다. 접힌 쪽지를 꺼낸다.",
+ (18, "중간", "류건이 지은 사물함 앞에 선다. 접힌 쪽지를 꺼낸다.",
   "", "{D} stopping in front of the same locker, taking a folded note from his pocket with a shy small smile, golden afternoon light. Three-quarter view turned to the LEFT."),
- (19, "클로즈업", "대준이 쪽지를 틈으로 밀어 넣는다. 망설임 없이.",
+ (19, "클로즈업", "류건이 쪽지를 틈으로 밀어 넣는다. 망설임 없이.",
   "", "Close-up of {D}'s hand sliding a folded note smoothly into the locker slot without hesitation, warm light. No face."),
- (20, "클로즈업", "대준이 사물함을 한 번 톡 두드리고 웃으며 간다.",
+ (20, "클로즈업", "류건이 사물함을 한 번 톡 두드리고 웃으며 간다.",
   "", "Close-up of {D} tapping the locker door lightly with his knuckle and walking away smiling to himself, relaxed and happy. Side profile facing RIGHT."),
  (21, "클로즈업", "기둥 뒤 태준. 자기 손의 봉투를 본다.",
   "태준(속마음): 저렇게 쉬운 거였어? 넣는 게?", "Close-up of {T} behind the pillar staring down at his own envelope, eyes stinging, shame and envy, shadowed face. Front view, head lowered."),
@@ -53,7 +53,7 @@ CUTS = [
   "", "Close-up of a boy slowly putting the envelope back into his blazer pocket, fingers lingering on it, golden dust in the air. No face."),
  (23, "중간", "다음 날 아침, 지은이 사물함을 연다. 쪽지가 떨어진다.",
   "", "Next morning, {J} opening her locker and a small folded note fluttering out, she catches it with surprise, bright hallway light. Three-quarter view turned to the LEFT."),
- (24, "클로즈업", "쪽지: '토요일 2시, 시립도서관? — 대준'",
+ (24, "클로즈업", "쪽지: '토요일 2시, 시립도서관? — 류건'",
   "", "Close-up of a small folded note opened in a girl's fingers, neat handwriting with a little drawn umbrella doodle, soft light. No face."),
  (25, "클로즈업", "지은이 작게 웃는다. 복도 끝, 그걸 보는 태준.",
   "자막: 42화 — 「답장」", "Close-up of {J} smiling softly at the note, cheeks faintly pink, while far down the hallway behind her {T} stands watching, out of focus, morning light. Front view."),

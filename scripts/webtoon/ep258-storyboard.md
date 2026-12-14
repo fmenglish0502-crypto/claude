@@ -56,7 +56,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ## ② 그때와 지금
 
 ### 컷 5 · 회상 (세피아)
-- 장면: 15화. 대준의 등에 업힌 열일곱 지은. "내려, 내가 업을게." "됐어."
+- 장면: 15화. 류건의 등에 업힌 열일곱 지은. "내려, 내가 업을게." "됐어."
 - 프롬프트:
 ```
 Sepia flashback of a teenage girl riding piggyback on another boy, turning away from a teenage boy reaching out to her with a stubborn face, faded glow. Full body, side view. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.

@@ -1,6 +1,6 @@
 TITLE = "58화 — 「새해」"
 CORE = "새해 0시, 지은의 문자 \"새해 복 많이 받아.\" 태준은 병원 복도에서 몇 번을 썼다 지운다. 아빠가 쓰러졌다고, 무섭다고. 결국 보낸 건 \"너도.\" 한 줄. 지은은 그 두 글자를 한참 본다."
-NEXT = ["지은: \"역시 너는 그 이상은 안 해.\"", "59화 「대준의 엄마」"]
+NEXT = ["지은: \"역시 너는 그 이상은 안 해.\"", "59화 「류건의 할머니」"]
 CUTS = [
  ("SEQ", "① 0시"),
  (1, "클로즈업", "태준이 화면을 본다. 지은의 이름.",
@@ -51,11 +51,11 @@ CUTS = [
   "", "Close-up of a coffee can rolling across the hospital floor after a collision, two pairs of sneakers, morning light. No faces."),
  (22, "클로즈업", "태준이 고개를 든다.",
   "", "Close-up of {T} looking up in surprise, eyes widening, morning light. Low angle, front view."),
- (23, "클로즈업", "대준이다. 눈이 빨갛다.",
+ (23, "클로즈업", "류건이다. 눈이 빨갛다.",
   "", "Close-up of {D} with red swollen eyes and messy hair, shocked to see {T}, holding a hospital form, morning light. Straight front view."),
- (24, "클로즈업", "대준.",
-  "대준: …너가 왜 여기 있어.", "Close-up of {D} speaking in a hoarse tired voice, guarded and exhausted. Three-quarter view turned to the LEFT."),
- (25, "클로즈업", "대준 손에 든 서류. '보호자: 윤대준'.",
-  "자막: 59화 — 「대준의 엄마」", "Close-up of a hospital admission form in a boy's hand, a guardian signature line, fluorescent and morning light. No face."),
+ (24, "클로즈업", "류건.",
+  "류건: …너가 왜 여기 있어.", "Close-up of {D} speaking in a hoarse tired voice, guarded and exhausted. Three-quarter view turned to the LEFT."),
+ (25, "클로즈업", "류건 손에 든 서류. '보호자: 류건'.",
+  "자막: 59화 — 「류건의 할머니」", "Close-up of a hospital admission form in a boy's hand, a guardian signature line, fluorescent and morning light. No face."),
 ]
 PHONE = {9: ("chat", {"name": "서지은", "msgs": [("L", "새해 복 많이 받아"), ("R", "너도.")]})}

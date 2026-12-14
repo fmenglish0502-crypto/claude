@@ -1,6 +1,6 @@
 TITLE = "16화 — 「얼음주머니」"
 CORE = "태준이 무릎을 꿇고 지은 발목에 얼음주머니를 대 준다. 세상에서 제일 다정한 순간. 그리고 소희의 전화가 오자, 그는 얼음주머니를 둔 채 일어난다."
-NEXT = ["마지막 날 밤 캠프파이어. 대준이 지은에게 묻는다. \"너, 강태준 좋아하지?\"", "17화 「캠프파이어」"]
+NEXT = ["마지막 날 밤 캠프파이어. 류건이 지은에게 묻는다. \"너, 강태준 좋아하지?\"", "17화 「캠프파이어」"]
 CUTS = [
  ("SEQ", "① 문 앞"),
  (1, "중간", "문을 연 건 예린. 팔짱을 낀다.",
@@ -53,8 +53,8 @@ CUTS = [
   "", "{J} sitting a little apart from the crowd on a log, crutches beside her, firelight on her face. Three-quarter view turned to the LEFT."),
  (23, "중간", "건너편, 태준이 소희에게 기타를 건네받는다.",
   "", "Across the fire, {T} receiving a guitar from {H}, classmates cheering for him to play. Front view."),
- (24, "중간", "대준이 지은 옆에 앉는다.",
+ (24, "중간", "류건이 지은 옆에 앉는다.",
   "", "{D} sitting down on the log next to {J}, firelight between them, sea breeze. Side view."),
- (25, "클로즈업", "대준이 불을 보며 묻는다.",
-  "대준: 지은아. 너… 강태준 좋아하지?\n자막: 17화 — 「캠프파이어」", "Close-up of {D} looking at the fire, asking quietly, firelight flickering on his face. Side profile facing LEFT."),
+ (25, "클로즈업", "류건이 불을 보며 묻는다.",
+  "류건: 지은아. 너… 강태준 좋아하지?\n자막: 17화 — 「캠프파이어」", "Close-up of {D} looking at the fire, asking quietly, firelight flickering on his face. Side profile facing LEFT."),
 ]

@@ -1,5 +1,5 @@
 TITLE = "57화 — 「크리스마스」"
-CORE = "태준은 몰래 케이크 가게에서 일하고 있었다. 아빠 병원비 때문에. 지은은 유리창 너머로 그걸 보고, 대준 손을 잡은 채 지나친다. 그리고 12월 31일, 아빠가 일터에서 쓰러진다."
+CORE = "태준은 몰래 케이크 가게에서 일하고 있었다. 아빠 병원비 때문에. 지은은 유리창 너머로 그걸 보고, 류건 손을 잡은 채 지나친다. 그리고 12월 31일, 아빠가 일터에서 쓰러진다."
 NEXT = ["새해 0시. 병원 복도의 태준. 휴대폰에 지은의 문자: \"새해 복 많이 받아.\"", "58화 「새해」"]
 CUTS = [
  ("SEQ", "① 유리창"),
@@ -7,8 +7,8 @@ CUTS = [
   "", "Close-up of {J} stopping in front of the bakery window, her breath fogging the glass, eyes widening in surprise, Christmas lights reflected. Front view."),
  (2, "중간", "가게 안. 손님에게 고개를 숙이는 태준.",
   "태준: 감사합니다. 메리 크리스마스.", "Inside a busy bakery, {T} in an apron bowing politely to a customer while handing over a cake box, polite tired smile, warm light. Three-quarter view turned to the LEFT."),
- (3, "클로즈업", "대준이 지은 시선을 따라간다.",
-  "대준: 강태준? 쟤 여기서 알바해?", "Close-up of {D} following her gaze, surprised, scarf around his neck, Christmas lights. Side profile facing RIGHT."),
+ (3, "클로즈업", "류건이 지은 시선을 따라간다.",
+  "류건: 강태준? 쟤 여기서 알바해?", "Close-up of {D} following her gaze, surprised, scarf around his neck, Christmas lights. Side profile facing RIGHT."),
  (4, "클로즈업", "지은.",
   "지은(속마음): 아저씨 병원비… 그래서였구나.", "Close-up of {J} realizing, lips pressed, eyes glistening, warm window glow on her face. Front view."),
  (5, "회상 (세피아)", "몇 달 전. 병원비 고지서를 서랍에 숨기던 태준.",
@@ -20,7 +20,7 @@ CUTS = [
   "", "{T} inside and {J} outside the fogged window looking at each other, Christmas lights between them, a frozen moment. Split framing, side view."),
  (8, "클로즈업", "태준이 먼저 웃는다. 괜찮다는 듯.",
   "", "Close-up of {T} giving a small reassuring smile through the glass, eyes tired and embarrassed, warm light. Front view."),
- (9, "클로즈업", "지은이 대준 손을 잡는다. 그리고 지나간다.",
+ (9, "클로즈업", "지은이 류건 손을 잡는다. 그리고 지나간다.",
   "", "Close-up of {J}'s hand reaching for {D}'s hand and holding it tight, Christmas lights. No faces."),
  (10, "중간", "멀어지는 지은의 뒷모습. 한 번도 돌아보지 않는다.",
   "지은(속마음): 돌아보면 안 돼.", "{J} and {D} walking away down the snowy festive street, {J} not looking back, her shoulders stiff, Christmas lights. Seen from behind."),
