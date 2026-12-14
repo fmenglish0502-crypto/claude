@@ -54,7 +54,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 
 ### 컷 5 · 클로즈업
 - 장면: 지은.
-- 대사: 지은: 응. 대준이가 파스 줬어.
+- 대사: 지은: 응. 류건이가 파스 줬어.
 - 참조 그림: 06_jieun_front.png
 - 프롬프트:
 ```
@@ -63,7 +63,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 
 ### 컷 6 · 클로즈업
 - 장면: 태준의 턱이 굳는다.
-- 대사: 태준(속마음): 또 강대준.
+- 대사: 태준(속마음): 또 류건.
 - 참조 그림: 02_taejun.png
 - 프롬프트:
 ```

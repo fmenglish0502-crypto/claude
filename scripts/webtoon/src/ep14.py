@@ -1,5 +1,5 @@
 TITLE = "14화 — 「안개」"
-CORE = "지은은 비탈 아래에서 발목을 다친다. 산 아래의 태준은 지은이 없다는 걸 알면서도, 소희의 손에 붙잡혀 망설인다. 산을 거슬러 뛰어 올라간 건 대준이었다."
+CORE = "지은은 비탈 아래에서 발목을 다친다. 산 아래의 태준은 지은이 없다는 걸 알면서도, 소희의 손에 붙잡혀 망설인다. 산을 거슬러 뛰어 올라간 건 류건이었다."
 NEXT = ["안개 속에서 손전등 불빛 하나. \"찾았다.\"", "15화 「업힌 등」"]
 CUTS = [
  ("SEQ", "① 비탈 아래"),
@@ -32,10 +32,10 @@ CUTS = [
   "태준(속마음): 지은이는… 괜찮을 거야. 늘 괜찮았으니까.", "Close-up of {T} torn, glancing between the misty mountain and {H}, frozen. Side profile facing LEFT."),
  (14, "클로즈업", "태준이 다시 앉는다.",
   "", "Close-up of {T} slowly sitting back down on the bench beside {H}, jaw clenched. Front view, head lowered."),
- ("SEQ", "③ 대준"),
- (15, "중간", "대준이 짐을 내던지고 등산로 입구로 뛴다.",
-  "대준: 선생님! 제가 어디서 헤어졌는지 알아요!", "{D} dropping the bags and running toward the trail entrance, a teacher shouting after him. Full body, dynamic."),
- (16, "클로즈업", "달려가는 대준이 태준 옆을 스친다. 눈이 마주친다.",
+ ("SEQ", "③ 류건"),
+ (15, "중간", "류건이 짐을 내던지고 등산로 입구로 뛴다.",
+  "류건: 선생님! 제가 어디서 헤어졌는지 알아요!", "{D} dropping the bags and running toward the trail entrance, a teacher shouting after him. Full body, dynamic."),
+ (16, "클로즈업", "달려가는 류건이 태준 옆을 스친다. 눈이 마주친다.",
   "", "Close-up of {D} running past {T}, their eyes meeting for a split second, {D}'s look cold. Side profile."),
  (17, "클로즈업", "태준의 주먹.",
   "태준(속마음): 저건 내가 했어야 했는데.", "Close-up of {T}'s fist clenched on his knee, knuckles white. No face."),
@@ -53,10 +53,10 @@ CUTS = [
   "", "A flashlight beam swinging through thick fog between dark trees, someone approaching. Wide shot, no clear faces."),
  (23, "클로즈업", "지은이 고개를 든다.",
   "지은: …태준아?", "Close-up of {J} lifting her head toward the light, hope flaring in her eyes. Low angle, front view."),
- (24, "중간", "불빛 뒤에서 나타난 얼굴. 숨을 헐떡이는 대준.",
+ (24, "중간", "불빛 뒤에서 나타난 얼굴. 숨을 헐떡이는 류건.",
   "", "{D} appearing out of the fog holding a flashlight, out of breath, hair wet with mist, relief on his face. Front view, low angle."),
- (25, "클로즈업", "대준.",
-  "대준: 찾았다.\n자막: 15화 — 「업힌 등」", "Close-up of {D} smiling with relief and exhaustion, flashlight glow on his face, fog behind. Straight front view."),
+ (25, "클로즈업", "류건.",
+  "류건: 찾았다.\n자막: 15화 — 「업힌 등」", "Close-up of {D} smiling with relief and exhaustion, flashlight glow on his face, fog behind. Straight front view."),
 ]
 
 # 각도 보충

@@ -13,7 +13,7 @@
 
 - **강태준**: `Kang Taejun (18-year-old Korean boy, 186cm, slim and tall, tousled jet-black hair with long bangs falling over his eyes, sharp half-lidded dark eyes, pale skin, lazy charming smile, navy school blazer with a gold emblem, white shirt, loosened navy striped tie, gray trousers)`
 - **서지은**: `Seo Jieun (18-year-old Korean girl, 170cm, very long wavy dark-brown hair with wispy bangs, elegant cat-like upturned eyes, pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks)`
-- **강대준**: `Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie)`
+- **류건**: `Ryu Geon (18-year-old Korean boy, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie)`
 - **최예린**: `Choi Yerin (18-year-old Korean girl, long straight dark-brown hair parted to one side, small silver hoop earrings, sharp eyes, confident playful smile, navy school blazer, burgundy ribbon tie)`
 - **한소희**: `Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie)`
 - **그림체(모든 컷 끝에 붙음)**: `Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.`
@@ -113,15 +113,15 @@ Classmates murmuring, Han Sohee (18-year-old Korean girl, short chin-length bob 
 ```
 
 
-## ③ 대준
+## ③ 류건
 
 ### 컷 12 · 중간
-- 장면: 대준이 손을 든다.
-- 대사: 대준: 어젯밤에 나 거기 지나갔는데. 강태준이 봉지 들고 먼저 와 있던데?
+- 장면: 류건이 손을 든다.
+- 대사: 류건: 어젯밤에 나 거기 지나갔는데. 강태준이 봉지 들고 먼저 와 있던데?
 - 참조 그림: 04_daejun.png
 - 프롬프트:
 ```
-Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) raising his hand calmly from his seat by the window, the classroom turning toward him. Low angle. Mood: light breaking through the tension, sudden courage. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Ryu Geon (18-year-old Korean boy, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) raising his hand calmly from his seat by the window, the classroom turning toward him. Low angle. Mood: light breaking through the tension, sudden courage. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 13 · 클로즈업
@@ -209,7 +209,7 @@ Students crowding in front of a paper list posted on the classroom blackboard, e
 
 ### 컷 22 · 클로즈업
 - 장면: 조 편성표(휴대폰 화면 컷 대신 종이).
-- 대사: 자막: 3조 — 강태준, 한소희, 서지은, 강대준.
+- 대사: 자막: 3조 — 강태준, 한소희, 서지은, 류건.
 - 프롬프트:
 ```
 Close-up of a printed paper list on a blackboard with four names highlighted under group 3, a finger pointing at it, no faces. Mood: bright blue sky outside the window, ominous excitement. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
@@ -220,7 +220,7 @@ Close-up of a printed paper list on a blackboard with four names highlighted und
 - 참조 그림: 02_taejun.png, 06_jieun_front.png, 04_daejun.png
 - 프롬프트:
 ```
-Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Seo Jieun (18-year-old Korean girl, 170cm, very long wavy dark-brown hair with wispy bangs, elegant cat-like upturned eyes, pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks, aura of quiet elegance and proud cat-like poise, composed posture, emotions held behind her eyes), Kang Taejun (18-year-old Korean boy, 186cm, slim and tall, tousled jet-black hair with long bangs falling over his eyes, sharp half-lidded dark eyes, pale skin, lazy charming smile, navy school blazer with a gold emblem, white shirt, loosened navy striped tie, gray trousers, aura of effortless lazy charisma and dangerous charm, relaxed confident body language, eyes that hide something) and Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) looking at each other in shock in front of the blackboard, tension, split framing. Front view. Mood: bright blue sky outside the window, ominous excitement. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Seo Jieun (18-year-old Korean girl, 170cm, very long wavy dark-brown hair with wispy bangs, elegant cat-like upturned eyes, pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks, aura of quiet elegance and proud cat-like poise, composed posture, emotions held behind her eyes), Kang Taejun (18-year-old Korean boy, 186cm, slim and tall, tousled jet-black hair with long bangs falling over his eyes, sharp half-lidded dark eyes, pale skin, lazy charming smile, navy school blazer with a gold emblem, white shirt, loosened navy striped tie, gray trousers, aura of effortless lazy charisma and dangerous charm, relaxed confident body language, eyes that hide something) and Ryu Geon (18-year-old Korean boy, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) looking at each other in shock in front of the blackboard, tension, split framing. Front view. Mood: bright blue sky outside the window, ominous excitement. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 24 · 클로즈업
@@ -244,5 +244,5 @@ Classroom window showing a bright blue sky with a single airplane trail, spring 
 
 ## 다음 화 떡밥
 
-- 칠판에 붙은 수학여행 조 편성표. 3조: 강태준, 한소희, 서지은, 강대준.
+- 칠판에 붙은 수학여행 조 편성표. 3조: 강태준, 한소희, 서지은, 류건.
 - "3박 4일, 제주도." 11화 「제주행 비행기」

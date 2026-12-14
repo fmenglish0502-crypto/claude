@@ -7,7 +7,7 @@ CUTS = [
   "", "Close-up of {T}'s hand still resting on the counter where {J}'s hand was a moment ago, the space now empty, orange light. No face."),
  (2, "클로즈업", "태준이 입을 연다. 아무 말도 나오지 않는다.",
   "", "Close-up of {T} opening his mouth to call her name and nothing coming out, his jaw tight, orange light. Front view."),
- (3, "회상 (세피아)", "1부 54화. 무대 뒤. \"지은이한테는 하지 마. 지금은.\" 대준의 말.",
+ (3, "회상 (세피아)", "1부 54화. 무대 뒤. \"지은이한테는 하지 마. 지금은.\" 류건의 말.",
   "", "Sepia flashback of a calm high school boy telling another boy to back off in a dark backstage corridor, faded glow. Side view."),
  (4, "클로즈업", "태준.",
   "태준(속마음): 붙잡으면, 또 내가 편한 쪽 고르는 거야. 걔 마음 안 묻고.", "Close-up of {T} clenching his hand into a fist on the counter with a pained, restrained face, orange light. Front view."),

@@ -1,13 +1,13 @@
 TITLE = "51화 — 「행복해 보여」"
-CORE = "대준 옆에서 진짜로 웃는 지은. 태준은 그 웃음을 자기가 한 번도 만든 적 없다는 걸 깨닫는다. 지은도 가끔 습관처럼 옆집 창을 본다. 그리고 가을 축제 공연 신청서에 태준이 이름을 적는다."
+CORE = "류건 옆에서 진짜로 웃는 지은. 태준은 그 웃음을 자기가 한 번도 만든 적 없다는 걸 깨닫는다. 지은도 가끔 습관처럼 옆집 창을 본다. 그리고 가을 축제 공연 신청서에 태준이 이름을 적는다."
 NEXT = ["공연 곡명 칸. 태준이 적는다. 열두 살 지은이 가르쳐 준 그 노래.", "52화 「축제 준비」"]
 CUTS = [
  ("SEQ", "① 웃음"),
- (1, "전체", "10월 아침. 은행잎 길. 지은과 대준이 나란히 걷는다. 지은이 웃는다.",
+ (1, "전체", "10월 아침. 은행잎 길. 지은과 류건이 나란히 걷는다. 지은이 웃는다.",
   "자막: 10월.", "October morning on a ginkgo-lined street turning gold, {J} and {D} walking side by side, {J} laughing openly at something he said, crisp golden sunlight. Wide shot."),
  (2, "클로즈업", "지은의 웃는 얼굴. 눈이 휘어진다.",
   "", "Close-up of {J} laughing with her eyes curved into crescents, cheeks pink, short hair bouncing, golden autumn light. Straight front view."),
- (3, "클로즈업", "대준이 지은 머리에 붙은 은행잎을 떼어 준다.",
+ (3, "클로즈업", "류건이 지은 머리에 붙은 은행잎을 떼어 준다.",
   "", "Close-up of {D} gently plucking a yellow ginkgo leaf from {J}'s short hair, tender calm smile, golden light. Three-quarter view turned to the LEFT."),
  (4, "회상 (세피아)", "1화. 벚꽃잎을 떼어 주던 태준.",
   "", "Sepia flashback of a boy plucking a cherry blossom petal from a long-haired girl's hair, spring glow, soft and faded. Side view."),
@@ -16,7 +16,7 @@ CUTS = [
  (6, "클로즈업", "태준.",
   "태준(속마음): 없어. 나랑 있을 땐 늘 기다리는 얼굴이었어.", "Close-up of {T} with a bitter realization in his eyes, lips pressed, golden backlight. Front view."),
  ("SEQ", "② 습관"),
- (7, "전체", "저녁. 지은 방. 대준과 통화 중. 웃는다.",
+ (7, "전체", "저녁. 지은 방. 류건과 통화 중. 웃는다.",
   "", "Evening in {J}'s bedroom, {J} lying on her bed talking on the phone with a soft happy smile, warm lamp light. Wide shot."),
  (8, "클로즈업", "통화를 끊은 지은이 창밖을 본다. 습관처럼.",
   "", "Close-up of {J} hanging up and turning her head toward the window out of habit, the smile slowly fading, lamp light. Side profile facing RIGHT."),
@@ -55,6 +55,6 @@ CUTS = [
   "태준(속마음): 17화에선 소희한테 불렀지. 이번엔 진짜 주인한테.", "Close-up of {T} looking at the sheet with grim determination, jaw set, hallway light. Straight front view."),
  (24, "중간", "유나가 신청서를 보고 휘파람을 분다.",
   "", "{U} leaning over to read the sheet and whistling with an impressed grin, {T} turning away embarrassed, bright hallway. Wide shot."),
- (25, "클로즈업", "복도 끝, 지나가던 대준이 신청서 쪽을 본다.",
+ (25, "클로즈업", "복도 끝, 지나가던 류건이 신청서 쪽을 본다.",
   "자막: 52화 — 「축제 준비」", "Close-up of {D} passing at the end of the hallway, glancing at the bulletin board with a curious, thoughtful look, light from the windows. Side profile facing LEFT."),
 ]

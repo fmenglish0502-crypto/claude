@@ -1,5 +1,5 @@
 TITLE = "4화 — 「7시, 편의점 앞」"
-CORE = "지은의 생일. 태준은 다른 여자와 영화를 보고, 지은은 편의점 앞에서 9시까지 기다린다. 처음으로 생일 축하를 해 준 건 대준이다."
+CORE = "지은의 생일. 태준은 다른 여자와 영화를 보고, 지은은 편의점 앞에서 9시까지 기다린다. 처음으로 생일 축하를 해 준 건 류건이다."
 NEXT = [
  "밤 11시 반, 태준의 SNS 스토리: 영화관 사진, 팝콘 옆에 여자 손.",
  "다음 날 태준은 편의점 젤리 하나로 사과를 끝내려 한다. 5화 「젤리 하나」",
@@ -32,16 +32,16 @@ CUTS = [
  (12, "클로즈업", "지은, 울지 않으려고 입술을 깨문다.",
   "지은(속마음): 괜찮아. 늘 그랬잖아.", "Close-up of {J} biting her lip, glistening eyes refusing to cry, streetlight on her face. Front view, head slightly lowered."),
  ("SEQ", "③ 처음 들은 '생일 축하해'"),
- (13, "전체", "편의점 문이 열리고 대준이 나온다.",
+ (13, "전체", "편의점 문이 열리고 류건이 나온다.",
   "", "The convenience store door opening, {D} stepping out holding a plastic bag, noticing a girl alone at the bus stop, warm light spilling out."),
- (14, "중간", "대준이 따뜻한 캔을 내민다.",
-  "대준: 아까 들어갈 때도 있었는데. 손 차갑겠다.", "{D} offering a warm canned drink to {J} with a gentle respectful smile, keeping polite distance, night bus stop. She is turned to the LEFT toward him."),
- (15, "중간", "대준이 케이크를 보고 알아챈다.",
-  "대준: 생일이야? …생일 축하해, 서지은.", "{D} glancing at the cake box and smiling warmly, {J} looking up stunned, soft bokeh."),
+ (14, "중간", "류건이 따뜻한 캔을 내민다.",
+  "류건: 아까 들어갈 때도 있었는데. 손 차갑겠다.", "{D} offering a warm canned drink to {J} with a gentle respectful smile, keeping polite distance, night bus stop. She is turned to the LEFT toward him."),
+ (15, "중간", "류건이 케이크를 보고 알아챈다.",
+  "류건: 생일이야? …생일 축하해, 서지은.", "{D} glancing at the cake box and smiling warmly, {J} looking up stunned, soft bokeh."),
  (16, "클로즈업", "지은의 눈이 커진다.",
   "지은(속마음): 오늘 처음 들은 '생일 축하해'가 태준이가 아니었다.", "Close-up of {J}'s eyes widening slightly, surprise and sadness mixed, streetlights reflected in her eyes. Straight front view, symmetrical framing."),
- (17, "중간", "대준이 라이터를 꺼내 초에 다시 불을 붙인다.",
-  "대준: 꺼진 건 다시 켜면 돼. 소원 빌어.", "{D} relighting the candle on the small cake with a lighter, shielding the flame with his hand, warm glow between them."),
+ (17, "중간", "류건이 라이터를 꺼내 초에 다시 불을 붙인다.",
+  "류건: 꺼진 건 다시 켜면 돼. 소원 빌어.", "{D} relighting the candle on the small cake with a lighter, shielding the flame with his hand, warm glow between them."),
  (18, "클로즈업", "촛불 앞 지은. 눈을 감는다.",
   "지은(속마음): 소원은… 이번에도 같은 거였다.", "Close-up of {J} closing her eyes in front of a small candle flame, warm golden light on her face, a single tear. Front view, face lit from below by the candle."),
  ("SEQ", "④ 밤 11시 반"),

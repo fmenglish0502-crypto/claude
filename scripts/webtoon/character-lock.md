@@ -8,10 +8,10 @@
 | `01_jieun.png` | 서지은 |
 | `02_taejun.png` | 강태준 |
 | `03_seojun.png` | 윤서준 |
-| `04_daejun.png` | 강대준 |
+| `04_daejun.png` | 류건 |
 | `05_yerin.png` | 최예린 |
 
-> 주의: 서준과 대준이 거의 같은 얼굴로 나왔다. 대준만 아래 360도 시트를 다시 뽑을 때
+> 주의: 서준과 류건이 거의 같은 얼굴로 나왔다. 류건만 아래 360도 시트를 다시 뽑을 때
 > 문장 끝에 `short neatly side-parted hair, slightly tanned skin, more mature calm face`를 붙여 구별되게 만든다.
 
 ## 1단계 — 인물마다 360도 시트 한 장씩 만들기

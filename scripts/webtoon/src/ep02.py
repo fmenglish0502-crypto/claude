@@ -57,7 +57,7 @@ CUTS = [
   "", "View of the neighbor's window light switching off at night, a boy's hand pulling his curtain closed in the foreground, cold moonlight."),
  ("SEQ", "⑤ 엔딩 — 3화 떡밥"),
  (24, "전체", "다음 날 아침 조회. 담임 옆에 낯선 남학생.",
-  "담임: 오늘 전학 온 강대준이다.", "Morning Korean classroom, {D} standing at the front next to the teacher's desk, calm and composed, students whispering."),
- (25, "클로즈업", "대준이 지은을 보고 눈이 커진다.",
-  "대준: …너, 그때 우산 줬던 애 맞지?\n자막: 3화 — 「우산을 기억하는 사람」", "Close-up of {D} recognizing someone in the class, eyes widening with surprise and a warm smile, morning light, a sense of fate."),
+  "담임: 오늘 전학 온 류건이다.", "Morning Korean classroom, {D} standing at the front next to the teacher's desk, calm and composed, students whispering."),
+ (25, "클로즈업", "류건이 지은을 보고 눈이 커진다.",
+  "류건: …너, 그때 우산 줬던 애 맞지?\n자막: 3화 — 「우산을 기억하는 사람」", "Close-up of {D} recognizing someone in the class, eyes widening with surprise and a warm smile, morning light, a sense of fate."),
 ]

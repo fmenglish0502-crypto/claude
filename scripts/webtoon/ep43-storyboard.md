@@ -1,6 +1,6 @@
 # 《네가 나를 사랑하는 동안》 43화 — 「도서관」 — 콘티 (25컷)
 
-장르: 현대 학원 로맨스 · 후회물 · 소꿉친구. 이번 화 핵심: **도서관에서 태준이 유치하게 방해하다 사서에게 쫓겨난다. 대준은 웃고, 지은은 끝까지 안 본다. 그리고 월요일, 교실에 폭탄 같은 전학생이 들어온다.** 엔딩은 다음 화 떡밥.
+장르: 현대 학원 로맨스 · 후회물 · 소꿉친구. 이번 화 핵심: **도서관에서 태준이 유치하게 방해하다 사서에게 쫓겨난다. 류건은 웃고, 지은은 끝까지 안 본다. 그리고 월요일, 교실에 폭탄 같은 전학생이 들어온다.** 엔딩은 다음 화 떡밥.
 
 ## 쓰는 법 (힉스필드 웹사이트 Mangaka)
 
@@ -13,7 +13,7 @@
 
 - **강태준**: `Kang Taejun (18-year-old Korean boy, 186cm, slim and tall, tousled jet-black hair with long bangs falling over his eyes, sharp half-lidded dark eyes, pale skin, lazy charming smile, navy school blazer with a gold emblem, white shirt, loosened navy striped tie, gray trousers)`
 - **서지은**: `Seo Jieun (18-year-old Korean girl, 170cm, very long wavy dark-brown hair with wispy bangs, elegant cat-like upturned eyes, pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks)`
-- **강대준**: `Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie)`
+- **류건**: `Ryu Geon (18-year-old Korean boy, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie)`
 - **윤서준**: `Yoon Seojun (18-year-old Korean boy, fluffy messy brown hair with soft bangs, bright friendly eye-smile, navy school blazer, white shirt, dark tie)`
 - **이유나**: `Lee Yuna (18-year-old Korean girl, long wavy light ash-blonde dyed hair, bright laughing eyes, big expressive smile, navy school blazer worn open, loosened burgundy ribbon tie, small earrings)`
 - **그림체(모든 컷 끝에 붙음)**: `Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.`
@@ -53,12 +53,12 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ```
 
 ### 컷 5 · 클로즈업
-- 장면: 쪽지가 대준 앞에 떨어진다. 대준이 펴 보고 답을 적어 돌려준다.
-- 대사: 대준(쪽지): 3번 답 ②. 풀이는 지은이 말고 나한테 물어봐.
+- 장면: 쪽지가 류건 앞에 떨어진다. 류건이 펴 보고 답을 적어 돌려준다.
+- 대사: 류건(쪽지): 3번 답 ②. 풀이는 지은이 말고 나한테 물어봐.
 - 참조 그림: 04_daejun.png
 - 프롬프트:
 ```
-Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Exception: Jieun's hair is now cut to shoulder length, unlike the reference. Close-up of Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) unfolding the note, writing an answer neatly with a calm amused smile, sunlight. Front view. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Exception: Jieun's hair is now cut to shoulder length, unlike the reference. Close-up of Ryu Geon (18-year-old Korean boy, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) unfolding the note, writing an answer neatly with a calm amused smile, sunlight. Front view. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 6 · 클로즈업
@@ -99,11 +99,11 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ```
 
 ### 컷 10 · 클로즈업
-- 장면: 대준이 고개를 숙이고 어깨를 떤다. 웃음을 참는다.
+- 장면: 류건이 고개를 숙이고 어깨를 떤다. 웃음을 참는다.
 - 참조 그림: 04_daejun.png
 - 프롬프트:
 ```
-Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Exception: Jieun's hair is now cut to shoulder length, unlike the reference. Close-up of Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) with his head bowed, shoulders shaking with suppressed laughter, hand over his mouth, sunlight. Front view. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Exception: Jieun's hair is now cut to shoulder length, unlike the reference. Close-up of Ryu Geon (18-year-old Korean boy, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) with his head bowed, shoulders shaking with suppressed laughter, hand over his mouth, sunlight. Front view. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 11 · 클로즈업
@@ -135,12 +135,12 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ```
 
 ### 컷 14 · 중간
-- 장면: 문이 열리고 대준이 음료 두 캔을 들고 나온다. 하나를 내민다.
-- 대사: 대준: 이온 음료. 넘어질 때 머리 안 다쳤지?
+- 장면: 문이 열리고 류건이 음료 두 캔을 들고 나온다. 하나를 내민다.
+- 대사: 류건: 이온 음료. 넘어질 때 머리 안 다쳤지?
 - 참조 그림: 02_taejun.png, 04_daejun.png
 - 프롬프트:
 ```
-Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Exception: Jieun's hair is now cut to shoulder length, unlike the reference. Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) coming out of the library holding two cans of sports drink, offering one to Kang Taejun (18-year-old Korean boy, 186cm, slim and tall, tousled jet-black hair with long bangs falling over his eyes, sharp half-lidded dark eyes, pale skin, lazy charming smile, navy school blazer with a gold emblem, white shirt, loosened navy striped tie, gray trousers, aura of effortless lazy charisma and dangerous charm, relaxed confident body language, eyes that hide something) with a friendly calm smile, golden light. Three-quarter view turned to the LEFT. Mood: golden afternoon light on library steps, ginkgo turning yellow, honest talk. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Exception: Jieun's hair is now cut to shoulder length, unlike the reference. Ryu Geon (18-year-old Korean boy, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) coming out of the library holding two cans of sports drink, offering one to Kang Taejun (18-year-old Korean boy, 186cm, slim and tall, tousled jet-black hair with long bangs falling over his eyes, sharp half-lidded dark eyes, pale skin, lazy charming smile, navy school blazer with a gold emblem, white shirt, loosened navy striped tie, gray trousers, aura of effortless lazy charisma and dangerous charm, relaxed confident body language, eyes that hide something) with a friendly calm smile, golden light. Three-quarter view turned to the LEFT. Mood: golden afternoon light on library steps, ginkgo turning yellow, honest talk. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 15 · 클로즈업
@@ -153,12 +153,12 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ```
 
 ### 컷 16 · 클로즈업
-- 장면: 대준.
-- 대사: 대준: 지은이가 너 넘어졌을 때 제일 먼저 일어나려고 했어. 참더라.
+- 장면: 류건.
+- 대사: 류건: 지은이가 너 넘어졌을 때 제일 먼저 일어나려고 했어. 참더라.
 - 참조 그림: 04_daejun.png
 - 프롬프트:
 ```
-Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Exception: Jieun's hair is now cut to shoulder length, unlike the reference. Close-up of Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) sitting down a step above, looking out at the street, saying it quietly and fairly. Side profile facing LEFT. Mood: golden afternoon light on library steps, ginkgo turning yellow, honest talk. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Exception: Jieun's hair is now cut to shoulder length, unlike the reference. Close-up of Ryu Geon (18-year-old Korean boy, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) sitting down a step above, looking out at the street, saying it quietly and fairly. Side profile facing LEFT. Mood: golden afternoon light on library steps, ginkgo turning yellow, honest talk. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 17 · 클로즈업
@@ -170,12 +170,12 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ```
 
 ### 컷 18 · 클로즈업
-- 장면: 대준.
-- 대사: 대준: 그 '참는 거', 네가 3년 동안 시킨 거야. 알지?
+- 장면: 류건.
+- 대사: 류건: 그 '참는 거', 네가 3년 동안 시킨 거야. 알지?
 - 참조 그림: 04_daejun.png
 - 프롬프트:
 ```
-Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Exception: Jieun's hair is now cut to shoulder length, unlike the reference. Close-up of Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) turning to look at him directly, calm and firm, no mockery. Front view. Mood: golden afternoon light on library steps, ginkgo turning yellow, honest talk. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Exception: Jieun's hair is now cut to shoulder length, unlike the reference. Close-up of Ryu Geon (18-year-old Korean boy, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) turning to look at him directly, calm and firm, no mockery. Front view. Mood: golden afternoon light on library steps, ginkgo turning yellow, honest talk. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 

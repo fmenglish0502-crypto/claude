@@ -24,7 +24,7 @@ CUTS = [
   "예린: 와, 축하는 무슨. 강태준 너 진짜…", "{Y} standing up abruptly from her chair, glaring at {T}, {J} grabbing her wrist to stop her. Low angle."),
  (9, "클로즈업", "지은이 예린 손목을 잡고 고개를 젓는다.",
   "지은: 예린아. 하지 마.", "Close-up of {J} holding {Y}'s wrist and shaking her head slightly, calm but pleading eyes. Three-quarter view turned to the LEFT."),
- (10, "중간", "창가 자리의 대준이 조용히 지은을 본다.",
+ (10, "중간", "창가 자리의 류건이 조용히 지은을 본다.",
   "", "{D} sitting by the window, chin on his hand, quietly watching {J} with a serious, thoughtful look. Side profile facing RIGHT."),
  ("SEQ", "② 화장실"),
  (11, "전체", "쉬는 시간, 텅 빈 여자 화장실. 세면대 앞의 지은.",
@@ -58,8 +58,8 @@ CUTS = [
  ("SEQ", "⑤ 엔딩 — 7화 떡밥"),
  (24, "중간", "다음 날 아침. 습관처럼 대문 앞에 선 지은. 옆집 창문은 이미 비어 있다.",
   "자막: 다음 날 아침.", "Next morning, {J} standing at her gate out of habit, glancing up at the empty window of the house next door, soft spring morning light. Full body, front view."),
- (25, "중간", "맞은편 집 대문이 열리고 대준이 나온다.",
-  "대준: 어? 같은 방향이네?\n자막: 7화 — 「같은 방향」", "The gate of the house across the street opening, {D} stepping out with his schoolbag and noticing {J} with a surprised warm smile, morning light, wide shot."),
+ (25, "중간", "맞은편 집 대문이 열리고 류건이 나온다.",
+  "류건: 어? 같은 방향이네?\n자막: 7화 — 「같은 방향」", "The gate of the house across the street opening, {D} stepping out with his schoolbag and noticing {J} with a surprised warm smile, morning light, wide shot."),
 ]
 NO_AI = set()
 

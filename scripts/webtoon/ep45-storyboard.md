@@ -225,8 +225,8 @@ Close-up of Lee Yuna (18-year-old Korean girl, long wavy light ash-blonde dyed h
 ```
 
 ### 컷 24 · 중간
-- 장면: 같은 시각. 지은 방. 지은이 대준의 문자를 본다.
-- 대사: 대준(문자): 토요일, 그 쇼핑몰 스터디 카페 어때?
+- 장면: 같은 시각. 지은 방. 지은이 류건의 문자를 본다.
+- 대사: 류건(문자): 토요일, 그 쇼핑몰 스터디 카페 어때?
 - 참조 그림: 06_jieun_front.png
 - 프롬프트:
 ```

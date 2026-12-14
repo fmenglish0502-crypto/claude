@@ -1,25 +1,25 @@
 TITLE = "7화 — 「같은 방향」"
-CORE = "맞은편으로 이사 온 대준과 등교하는 지은. 태준은 질투인 줄도 모르고 불편해하다가, 밤에 문자 하나를 보냈다가 지운다."
+CORE = "맞은편으로 이사 온 류건과 등교하는 지은. 태준은 질투인 줄도 모르고 불편해하다가, 밤에 문자 하나를 보냈다가 지운다."
 NEXT = [
  "화장실 거울 앞, 소희가 지은 옆에 선다. \"태준이한테서 떨어져.\"",
  "8화 「떨어져」",
 ]
 CUTS = [
  ("SEQ", "① 새 아침"),
- (1, "전체", "벚꽃길. 지은과 대준이 나란히 걷는다. 지은 가방은 자기 어깨에.",
+ (1, "전체", "벚꽃길. 지은과 류건이 나란히 걷는다. 지은 가방은 자기 어깨에.",
   "", "Cherry blossom lined street in the morning, {J} and {D} walking side by side to school, she carries her own schoolbag, soft pink light. Seen from behind, wide shot."),
- (2, "중간", "대준이 쑥스럽게 웃는다.",
-  "대준: 지난주에 이사 왔어. 엄마 병원이 이 근처라서.", "{D} rubbing the back of his neck with a shy smile while walking. Three-quarter view turned to the RIGHT."),
+ (2, "중간", "류건이 쑥스럽게 웃는다.",
+  "류건: 지난주에 이사 왔어. 엄마 병원이 이 근처라서.", "{D} rubbing the back of his neck with a shy smile while walking. Three-quarter view turned to the RIGHT."),
  (3, "클로즈업", "지은이 가방끈을 고쳐 멘다.",
   "지은(속마음): 가방이 무겁네. 원래 이 무게였나.", "Close-up of {J} adjusting the strap of her own heavy schoolbag on her shoulder, a small wistful smile. Side profile facing LEFT."),
- (4, "중간", "대준이 가방을 들어 주겠다고 하지 않는다. 대신 걸음을 맞춘다.",
-  "대준: 천천히 가자. 아직 시간 많아.", "{D} slowing his steps to match hers instead of taking her bag, both walking under falling petals. Full body, front view."),
- (5, "클로즈업", "지은이 놀란 듯 대준을 올려다본다.",
+ (4, "중간", "류건이 가방을 들어 주겠다고 하지 않는다. 대신 걸음을 맞춘다.",
+  "류건: 천천히 가자. 아직 시간 많아.", "{D} slowing his steps to match hers instead of taking her bag, both walking under falling petals. Full body, front view."),
+ (5, "클로즈업", "지은이 놀란 듯 류건을 올려다본다.",
   "지은(속마음): 가방 줘, 가 아니라… 천천히 가자.", "Close-up of {J} looking up at him with mild surprise, petals in the air. Low angle, front view."),
  ("SEQ", "② 교문 — 마주침"),
  (6, "전체", "교문 앞. 반대 방향에서 태준과 소희가 온다.",
   "", "School front gate, {T} and {H} arriving from the opposite direction holding hands, meeting {J} and {D} at the gate. Wide shot."),
- (7, "클로즈업", "태준의 눈이 대준과 지은 사이를 오간다.",
+ (7, "클로즈업", "태준의 눈이 류건과 지은 사이를 오간다.",
   "태준: …뭐야. 둘이 같이 와?", "Close-up of {T} whose easy grin falters, his eyes moving between the two. Front view."),
  (8, "클로즈업", "지은, 담담하게.",
   "지은: 응. 같은 방향이래.", "Close-up of {J} answering calmly, without looking at him for long. Three-quarter view turned to the LEFT."),

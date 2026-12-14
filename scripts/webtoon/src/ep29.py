@@ -1,5 +1,5 @@
 TITLE = "29화 — 「거짓말 같은 진짜」"
-CORE = "아빠는 정말 쓰러졌다. 응급실 밤, 태준이 지은 어깨에 기대 \"가지 마\"라고 한다. 같은 시각, 대준은 옥상에서 혼자 기다린다. 그리고 다음 날 아침, 태준은 다시 소희와의 사진을 올린다."
+CORE = "아빠는 정말 쓰러졌다. 응급실 밤, 태준이 지은 어깨에 기대 \"가지 마\"라고 한다. 같은 시각, 류건은 옥상에서 혼자 기다린다. 그리고 다음 날 아침, 태준은 다시 소희와의 사진을 올린다."
 NEXT = ["\"어제 일은 잊어. 소희가 알면 피곤해.\" 그리고 지은은 옥상에서 9시까지 기다린 사람이 있었다는 걸 알게 된다.", "30화 「옥상에서 기다린 사람」"]
 CUTS = [
  ("SEQ", "① 태준네 집"),
@@ -31,12 +31,12 @@ CUTS = [
  (13, "클로즈업", "지은이 결국 태준 머리에 손을 얹는다.",
   "", "Close-up of {J}'s hand slowly resting on {T}'s hair, giving in. High angle."),
  ("SEQ", "③ 옥상"),
- (14, "전체", "같은 시각. 어두워진 학교 옥상. 혼자 서 있는 대준.",
+ (14, "전체", "같은 시각. 어두워진 학교 옥상. 혼자 서 있는 류건.",
   "", "Same time, the school rooftop in darkness, {D} standing alone by the railing, city lights below. Wide lonely shot."),
- (15, "클로즈업", "대준의 휴대폰. 보낸 메시지에 답이 없다.",
-  "대준(문자): 무슨 일 있어?", "Close-up of a phone screen with an unanswered message in a dark rooftop setting. No face."),
- (16, "클로즈업", "대준이 시계를 본다. 9시.",
-  "대준(속마음): 무슨 일이 있는 거겠지. 걔는 약속 그냥 안 오는 애 아니니까.", "Close-up of {D} checking his watch, the light of the screen on his face, worried not angry. Three-quarter view turned to the LEFT."),
+ (15, "클로즈업", "류건의 휴대폰. 보낸 메시지에 답이 없다.",
+  "류건(문자): 무슨 일 있어?", "Close-up of a phone screen with an unanswered message in a dark rooftop setting. No face."),
+ (16, "클로즈업", "류건이 시계를 본다. 9시.",
+  "류건(속마음): 무슨 일이 있는 거겠지. 걔는 약속 그냥 안 오는 애 아니니까.", "Close-up of {D} checking his watch, the light of the screen on his face, worried not angry. Three-quarter view turned to the LEFT."),
  (17, "중간", "경비 아저씨가 손전등을 비춘다.",
   "경비: 학생! 문 잠글 시간이야!", "A school security guard shining a flashlight onto the rooftop, {D} turning around. Low angle."),
  ("SEQ", "④ 다음 날"),
@@ -52,7 +52,7 @@ CUTS = [
   "지은(속마음): 응. 늘 그랬지. 너한테 나는 '어제 일'이지.", "Close-up of {J} laughing silently, eyes closed, morning sun on her face. Front view."),
  ("SEQ", "⑤ 엔딩 — 30화 떡밥"),
  (23, "중간", "그때 예린의 전화.",
-  "예린(전화): 서지은! 너 어제 옥상 안 갔지? 대준이 9시까지 있었대!", "{J} answering a phone call on the sidewalk, {Y}'s voice loud, {J} stopping in her tracks. Side profile facing RIGHT."),
+  "예린(전화): 서지은! 너 어제 옥상 안 갔지? 류건이 9시까지 있었대!", "{J} answering a phone call on the sidewalk, {Y}'s voice loud, {J} stopping in her tracks. Side profile facing RIGHT."),
  (24, "클로즈업", "지은의 얼굴이 굳는다.",
   "지은(속마음): 9시까지.", "Close-up of {J}'s eyes widening in guilt and shock. Straight front view."),
  (25, "클로즈업", "회상처럼 겹치는 장면: 4화, 편의점 앞에서 9시까지 기다리던 자기 모습.",

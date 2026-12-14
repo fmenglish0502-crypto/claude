@@ -1,6 +1,6 @@
 # 《네가 나를 사랑하는 동안》 29화 — 「거짓말 같은 진짜」 — 콘티 (25컷)
 
-장르: 현대 학원 로맨스 · 후회물 · 소꿉친구. 이번 화 핵심: **아빠는 정말 쓰러졌다. 응급실 밤, 태준이 지은 어깨에 기대 "가지 마"라고 한다. 같은 시각, 대준은 옥상에서 혼자 기다린다. 그리고 다음 날 아침, 태준은 다시 소희와의 사진을 올린다.** 엔딩은 다음 화 떡밥.
+장르: 현대 학원 로맨스 · 후회물 · 소꿉친구. 이번 화 핵심: **아빠는 정말 쓰러졌다. 응급실 밤, 태준이 지은 어깨에 기대 "가지 마"라고 한다. 같은 시각, 류건은 옥상에서 혼자 기다린다. 그리고 다음 날 아침, 태준은 다시 소희와의 사진을 올린다.** 엔딩은 다음 화 떡밥.
 
 ## 쓰는 법 (힉스필드 웹사이트 Mangaka)
 
@@ -13,7 +13,7 @@
 
 - **강태준**: `Kang Taejun (18-year-old Korean boy, 186cm, slim and tall, tousled jet-black hair with long bangs falling over his eyes, sharp half-lidded dark eyes, pale skin, lazy charming smile, navy school blazer with a gold emblem, white shirt, loosened navy striped tie, gray trousers)`
 - **서지은**: `Seo Jieun (18-year-old Korean girl, 170cm, very long wavy dark-brown hair with wispy bangs, elegant cat-like upturned eyes, pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks)`
-- **강대준**: `Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie)`
+- **류건**: `Ryu Geon (18-year-old Korean boy, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie)`
 - **최예린**: `Choi Yerin (18-year-old Korean girl, long straight dark-brown hair parted to one side, small silver hoop earrings, sharp eyes, confident playful smile, navy school blazer, burgundy ribbon tie)`
 - **태준 아빠**: `Taejun's father (Korean man in his late 40s, black hair with gray streaks, handsome but worn-out face, loose shirt)`
 - **그림체(모든 컷 끝에 붙음)**: `Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.`
@@ -135,28 +135,28 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ## ③ 옥상
 
 ### 컷 14 · 전체
-- 장면: 같은 시각. 어두워진 학교 옥상. 혼자 서 있는 대준.
+- 장면: 같은 시각. 어두워진 학교 옥상. 혼자 서 있는 류건.
 - 참조 그림: 04_daejun.png
 - 프롬프트:
 ```
-Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Same time, the school rooftop in darkness, Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) standing alone by the railing, city lights below. Wide lonely shot. Patient but worried, alone. Mood: dark rooftop with distant city lights, lonely waiting. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Same time, the school rooftop in darkness, Ryu Geon (18-year-old Korean boy, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) standing alone by the railing, city lights below. Wide lonely shot. Patient but worried, alone. Mood: dark rooftop with distant city lights, lonely waiting. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 15 · 클로즈업
-- 장면: 대준의 휴대폰. 보낸 메시지에 답이 없다.
-- 대사: 대준(문자): 무슨 일 있어?
+- 장면: 류건의 휴대폰. 보낸 메시지에 답이 없다.
+- 대사: 류건(문자): 무슨 일 있어?
 - 프롬프트:
 ```
 Close-up of a phone screen with an unanswered message in a dark rooftop setting. No face. Mood: dark rooftop with distant city lights, lonely waiting. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 16 · 클로즈업
-- 장면: 대준이 시계를 본다. 9시.
-- 대사: 대준(속마음): 무슨 일이 있는 거겠지. 걔는 약속 그냥 안 오는 애 아니니까.
+- 장면: 류건이 시계를 본다. 9시.
+- 대사: 류건(속마음): 무슨 일이 있는 거겠지. 걔는 약속 그냥 안 오는 애 아니니까.
 - 참조 그림: 04_daejun.png
 - 프롬프트:
 ```
-Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Close-up of Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) checking his watch, the light of the screen on his face, worried not angry. Three-quarter view turned to the LEFT. Mood: dark rooftop with distant city lights, lonely waiting. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Close-up of Ryu Geon (18-year-old Korean boy, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) checking his watch, the light of the screen on his face, worried not angry. Three-quarter view turned to the LEFT. Mood: dark rooftop with distant city lights, lonely waiting. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 17 · 중간
@@ -165,7 +165,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 - 참조 그림: 04_daejun.png
 - 프롬프트:
 ```
-Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. A school security guard shining a flashlight onto the rooftop, Kang Daejun (18-year-old Korean boy, tall athletic build, short dark-brown hair neatly swept with a center part, calm gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) turning around. Low angle. Startled, then resigned. Mood: dark rooftop with distant city lights, lonely waiting. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. A school security guard shining a flashlight onto the rooftop, Ryu Geon (18-year-old Korean boy, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, warm brown eyes, navy school blazer, white shirt, dark tie, aura of steady warm reliability, calm grounded posture, kind attentive eyes) turning around. Low angle. Startled, then resigned. Mood: dark rooftop with distant city lights, lonely waiting. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 
@@ -210,7 +210,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 
 ### 컷 23 · 중간
 - 장면: 그때 예린의 전화.
-- 대사: 예린(전화): 서지은! 너 어제 옥상 안 갔지? 대준이 9시까지 있었대!
+- 대사: 예린(전화): 서지은! 너 어제 옥상 안 갔지? 류건이 9시까지 있었대!
 - 참조 그림: 06_jieun_front.png, 05_yerin.png
 - 프롬프트:
 ```

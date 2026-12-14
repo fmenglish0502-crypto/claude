@@ -106,7 +106,7 @@ Sepia flashback close-up of a cardboard box in a closet filled with rinsed empty
 
 ### 컷 11 · 클로즈업
 - 장면: 지은.
-- 대사: 태준(편지): 너는 웃을 때 왼쪽 볼에만 보조개가 생겨. 그거 나만 아는 줄 알았는데, 대준이도 알더라. 그때 처음 무서웠어.
+- 대사: 태준(편지): 너는 웃을 때 왼쪽 볼에만 보조개가 생겨. 그거 나만 아는 줄 알았는데, 류건이도 알더라. 그때 처음 무서웠어.
 - 참조 그림: 06_jieun_front.png
 - 프롬프트:
 ```

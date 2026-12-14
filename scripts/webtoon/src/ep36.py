@@ -9,7 +9,7 @@ CUTS = [
   "예린: 미쳤다… 너무 예뻐. 근데 왜 아무 말도 없이!", "{Y} rushing over and touching {J}'s short hair in awe, half crying half laughing, {J} smiling softly. Front view."),
  (3, "클로즈업", "지은, 작게 웃는다.",
   "지은: 여름이잖아. 시원하게.", "Close-up of {J} smiling lightly, tucking her short hair behind her ear, a new calm in her eyes, sunlight. Straight front view."),
- (4, "클로즈업", "대준이 멀리서 본다. 눈이 커진다. 그리고 웃는다.",
+ (4, "클로즈업", "류건이 멀리서 본다. 눈이 커진다. 그리고 웃는다.",
   "", "Close-up of {D} at his desk, eyes widening at the sight of her, then a quiet relieved smile, morning light. Side profile facing LEFT."),
  (5, "중간", "반 아이들이 어색하게 지은에게 사과한다.",
   "남학생: 저기… 지은아, 그때 소리 내서 읽은 거… 미안했어.", "The boy who read the letter aloud standing awkwardly at {J}'s desk, scratching his head, ashamed, classmates watching. Front view."),
