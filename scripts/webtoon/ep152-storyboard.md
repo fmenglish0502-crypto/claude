@@ -1,6 +1,6 @@
 # 《네가 나를 사랑하는 동안》 152화 — 「서툰 한국어」 — 콘티 (25컷)
 
-장르: 현대 캠퍼스 로맨스 · 후회물 · 소꿉친구. 이번 화 핵심: **주 2회 과외. 제이든은 엉뚱하고 성실하다. 지은은 오랜만에 매일 웃는다. 제이든의 단어장 첫 장에는 드라마로 배운 말이 적혀 있다. '너야? 또 반했어?'** 엔딩은 다음 화 떡밥.
+장르: 현대 캠퍼스 로맨스 · 후회물 · 소꿉친구. 이번 화 핵심: **주 2회 과외. 제이든은 엉뚱하고 성실하다. 지은은 오랜만에 매일 웃는다. 제이든의 단어장 첫 장에는 드라마로 배운 말이 적혀 있다. '또 반했어?'** 엔딩은 다음 화 떡밥.
 
 ## 쓰는 법 (힉스필드 웹사이트 Mangaka)
 
@@ -153,7 +153,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ```
 
 ### 컷 16 · 클로즈업
-- 장면: 첫 장. 큰 글씨. '너야? 또 반했어?' 옆에 영어 뜻.
+- 장면: 첫 장. 큰 글씨. '또 반했어?' 옆에 영어 뜻.
 - 프롬프트:
 ```
 Close-up of the first page of a vocabulary notebook with a Korean phrase written in large clumsy letters and an English translation beside it, warm light. No people. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.

@@ -110,7 +110,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 
 ### 컷 11 · 중간
 - 장면: 골목에서 남학생 둘이 장난치며 뛰어간다.
-- 대사: 남학생: 너야? 또 반했어? ㅋㅋ
+- 대사: 남학생: 또 반했어? ㅋㅋ
 - 프롬프트:
 ```
 Two village boys running past in the rain laughing and teasing each other, one shouting playfully, splashing through puddles. Wide shot. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.

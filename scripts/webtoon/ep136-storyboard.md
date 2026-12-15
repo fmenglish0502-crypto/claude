@@ -47,7 +47,7 @@ Close-up of electric clippers running through long black bangs, locks of hair fa
 
 ### 컷 4 · 회상 (세피아)
 - 장면: 1화. 앞머리 사이로 눈을 가린 채 능글맞게 웃던 열일곱 태준.
-- 대사: 태준(17): 너야? 또 반했어?
+- 대사: 태준(17): 또 반했어?
 - 프롬프트:
 ```
 Sepia flashback of a high school boy with long bangs over his eyes leaning on a doorframe with a lazy crooked smile, faded glow. Front view. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.

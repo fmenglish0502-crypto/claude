@@ -26,7 +26,7 @@ CUTS = [
  (10, "클로즈업", "지은이 손바닥을 내밀어 빗물을 받는다.",
   "지은(속마음): 비 오는 날엔 늘 우산 들고 대문 앞에 있었는데. 누구 때문에.", "Close-up of {J} holding out her palm to catch the rain, eyes far away and sad, raindrops bouncing. Three-quarter view turned to the RIGHT."),
  (11, "중간", "골목에서 남학생 둘이 장난치며 뛰어간다.",
-  "남학생: 너야? 또 반했어? ㅋㅋ", "Two village boys running past in the rain laughing and teasing each other, one shouting playfully, splashing through puddles. Wide shot."),
+  "남학생: 또 반했어? ㅋㅋ", "Two village boys running past in the rain laughing and teasing each other, one shouting playfully, splashing through puddles. Wide shot."),
  (12, "클로즈업", "지은이 숨을 멈춘다. 그 말투.",
   "", "Close-up of {J} freezing, eyes widening, a sharp pain crossing her face at the familiar words, rain behind her. Straight front view."),
  (13, "클로즈업", "지은이 웃는다. 울면서.",

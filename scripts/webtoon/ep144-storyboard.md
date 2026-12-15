@@ -1,6 +1,6 @@
 # 《네가 나를 사랑하는 동안》 144화 — 「너야?」 — 콘티 (25컷)
 
-장르: 현대 캠퍼스 로맨스 · 후회물 · 소꿉친구. 이번 화 핵심: **조별 과제. 남학생이 한국 드라마로 배운 대사를 장난으로 흉내 낸다. "너야? 또 반했어?" 1화에서 태준이 하던 그 말. 지은이 얼어붙고, 강의실을 뛰쳐나간다. 그 뒤를 한 남자가 본다.** 엔딩은 다음 화 떡밥.
+장르: 현대 캠퍼스 로맨스 · 후회물 · 소꿉친구. 이번 화 핵심: **조별 과제. 남학생이 한국 드라마로 배운 대사를 장난으로 흉내 낸다. "또 반했어?" 1화에서 태준이 하던 그 말. 지은이 얼어붙고, 강의실을 뛰쳐나간다. 그 뒤를 한 남자가 본다.** 엔딩은 다음 화 떡밥.
 
 ## 쓰는 법 (힉스필드 웹사이트 Mangaka)
 
@@ -41,8 +41,8 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ```
 
 ### 컷 4 · 회상 (세피아)
-- 장면: 1화. 문틀에 기대 한쪽 입꼬리만 올리던 태준. "너야? 또 반했어?"
-- 대사: 태준(17): 너야? 또 반했어?
+- 장면: 1화. 문틀에 기대 한쪽 입꼬리만 올리던 태준. "또 반했어?"
+- 대사: 태준(17): 또 반했어?
 - 프롬프트:
 ```
 Sepia flashback of a high school boy leaning against a doorframe with a crooked teasing smile and a finger at his lips, faded lavender glow. Front view. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.

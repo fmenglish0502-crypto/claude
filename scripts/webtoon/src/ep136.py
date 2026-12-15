@@ -10,7 +10,7 @@ CUTS = [
  (3, "클로즈업", "바리깡이 앞머리를 지나간다. 긴 앞머리가 떨어진다.",
   "", "Close-up of electric clippers running through long black bangs, locks of hair falling onto the white cape, warm light. No face."),
  (4, "회상 (세피아)", "1화. 앞머리 사이로 눈을 가린 채 능글맞게 웃던 열일곱 태준.",
-  "태준(17): 너야? 또 반했어?", "Sepia flashback of a high school boy with long bangs over his eyes leaning on a doorframe with a lazy crooked smile, faded glow. Front view."),
+  "태준(17): 또 반했어?", "Sepia flashback of a high school boy with long bangs over his eyes leaning on a doorframe with a lazy crooked smile, faded glow. Front view."),
  (5, "클로즈업", "바닥에 쌓이는 검은 머리카락.",
   "", "Close-up of a pile of black hair on the barbershop floor, warm afternoon light. No people."),
  ("SEQ", "② 거울"),

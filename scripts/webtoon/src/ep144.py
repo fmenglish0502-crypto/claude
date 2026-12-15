@@ -1,5 +1,5 @@
 TITLE = "144화 — 「너야?」"
-CORE = "조별 과제. 남학생이 한국 드라마로 배운 대사를 장난으로 흉내 낸다. \"너야? 또 반했어?\" 1화에서 태준이 하던 그 말. 지은이 얼어붙고, 강의실을 뛰쳐나간다. 그 뒤를 한 남자가 본다."
+CORE = "조별 과제. 남학생이 한국 드라마로 배운 대사를 장난으로 흉내 낸다. \"또 반했어?\" 1화에서 태준이 하던 그 말. 지은이 얼어붙고, 강의실을 뛰쳐나간다. 그 뒤를 한 남자가 본다."
 NEXT = ["복도 끝, 그 남자가 지은을 본다. 어제 우산의 주인.", "145화 「불꽃」"]
 CUTS = [
  ("SEQ", "① 그 대사"),
@@ -9,8 +9,8 @@ CUTS = [
   "", "The other group members laughing and clapping at the imitation, desks pushed together, bright light. Wide shot."),
  (3, "클로즈업", "지은만 웃지 않는다. 얼굴이 하얗게 질린다.",
   "", "Close-up of {J} not laughing at all, her face going pale, pen frozen above her notebook, bright light. Straight front view."),
- (4, "회상 (세피아)", "1화. 문틀에 기대 한쪽 입꼬리만 올리던 태준. \"너야? 또 반했어?\"",
-  "태준(17): 너야? 또 반했어?", "Sepia flashback of a high school boy leaning against a doorframe with a crooked teasing smile and a finger at his lips, faded lavender glow. Front view."),
+ (4, "회상 (세피아)", "1화. 문틀에 기대 한쪽 입꼬리만 올리던 태준. \"또 반했어?\"",
+  "태준(17): 또 반했어?", "Sepia flashback of a high school boy leaning against a doorframe with a crooked teasing smile and a finger at his lips, faded lavender glow. Front view."),
  (5, "클로즈업", "지은의 손이 떨린다.",
   "", "Close-up of {J}'s hand trembling on the desk, her pen rolling away, bright light. No face."),
  ("SEQ", "② 뛰쳐나가기"),
