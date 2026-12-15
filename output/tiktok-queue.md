@@ -19,6 +19,7 @@
 | 정보 | 13편 금값 | output/info/info13-gold.mp4 | output/info/tiktok-info13-caption.txt | 아직 |
 | 정보 | 14편 대출 이자 | output/info/info14-loan-rate.mp4 | output/info/tiktok-info14-caption.txt | 아직 |
 | 정보 | 15편 연말정산 | output/info/info15-yearend-tax.mp4 | output/info/tiktok-info15-caption.txt | 아직 |
+| 정보 | 11~15편 합본 | output/info/info-ep11-15-compilation.mp4 | output/info/tiktok-info-ep11-15-caption.txt | 보냄 |
 | 정보 | 16편 예금·적금 | output/info/info16-deposit.mp4 | output/info/tiktok-info16-caption.txt | 아직 |
 | 정보 | 17편 건보료 | output/info/info17-health-insurance.mp4 | output/info/tiktok-info17-caption.txt | 아직 |
 | 정보 | 18편 서울 집값 | output/info/info18-seoul-apt.mp4 | output/info/tiktok-info18-caption.txt | 아직 |
