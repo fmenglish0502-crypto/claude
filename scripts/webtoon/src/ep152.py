@@ -1,5 +1,5 @@
 TITLE = "152화 — 「서툰 한국어」"
-CORE = "주 2회 과외. 제이든은 엉뚱하고 성실하다. 지은은 오랜만에 매일 웃는다. 제이든의 단어장 첫 장에는 드라마로 배운 말이 적혀 있다. '너야? 또 반했어?'"
+CORE = "주 2회 과외. 제이든은 엉뚱하고 성실하다. 지은은 오랜만에 매일 웃는다. 제이든의 단어장 첫 장에는 드라마로 배운 말이 적혀 있다. '또 반했어?'"
 NEXT = ["단어장 첫 장. 지은이 웃음을 멈춘다.", "153화 「친구」"]
 CUTS = [
  ("SEQ", "① 과외"),
@@ -36,7 +36,7 @@ CUTS = [
   "", "{E}'s small worn vocabulary notebook left open on the kitchen table while he steps away, {J} glancing at it, warm light. Over-the-shoulder shot."),
  (15, "클로즈업", "지은이 단어장을 덮어 주려다 첫 장을 본다.",
   "", "Close-up of {J}'s hand reaching to close the notebook and pausing at the first page, warm light. No face."),
- (16, "클로즈업", "첫 장. 큰 글씨. '너야? 또 반했어?' 옆에 영어 뜻.",
+ (16, "클로즈업", "첫 장. 큰 글씨. '또 반했어?' 옆에 영어 뜻.",
   "", "Close-up of the first page of a vocabulary notebook with a Korean phrase written in large clumsy letters and an English translation beside it, warm light. No people."),
  (17, "클로즈업", "지은의 웃음이 멈춘다.",
   "", "Close-up of {J}'s smile freezing, the color draining from her face, warm light. Straight front view."),
