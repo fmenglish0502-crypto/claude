@@ -1,5 +1,5 @@
 # 옥현중 2학년 영어 기말 분석 카드 (그래프·표). 사용: python3 blog/make_cards_analysis_okhyeon.py <폰트폴더> <출력폴더>
-# 숫자 출처: 문제 제작 세션 분석(2026-12-16, 26문항 전체, 학교 정답표와 대조). 시험지 원문·정답·사진은 넣지 않는다.
+# 숫자 출처: 문제 제작 세션 분석(2026-12-16, 26문항 전체, 학교 정답표와 대조). 직접 적중은 정정본 11문항(우신고와 같은 기준). 시험지 원문·정답·사진은 넣지 않는다.
 import sys, os
 src = open(os.path.join(os.path.dirname(__file__), "make_cards_2026-12.py")).read().split("POSTS = {")[0]
 sys.argv = [sys.argv[0], sys.argv[1], sys.argv[2], "/nonexistent"]
@@ -15,18 +15,18 @@ Q = [
  (3,"대화문","대화문","발화 의도",4,"○"),(4,"L8 본문","독해","답할 수 있는 것",4,"○"),
  (5,"L8 본문","독해","지칭·영영풀이",4,"○"),(6,"L8 본문","어법","수일치",4,"◎"),
  (7,"L8 본문","독해","불일치",3,"○"),(8,"L8 본문","어법","(a)(b)(c)",4,"◎"),
- (9,"독립 문법","어법","현재완료 모두",5,"○"),(10,"L8 본문","독해","흐름 무관",4,"○"),
- (11,"L8 본문","독해","지칭",3,"○"),(12,"대화문","대화문","불일치",4,"○"),
+ (9,"독립 문법","어법","현재완료 모두",5,"◎"),(10,"L8 본문","독해","흐름 무관",4,"○"),
+ (11,"L8 본문","독해","지칭",3,"◎"),(12,"대화문","대화문","불일치",4,"○"),
  (13,"독립 문법","어법","to부정사 주어",4,"○"),(14,"More Reading","독해","문장 삽입",4,"○"),
  (15,"More Reading","독해","일치 모두",5,"○"),(16,"독립 문법","어법","가주어 It",4,"◎"),
  (17,"L7 본문","어법","(A)(B)(C)",3,"◎"),(18,"독립 문법","어법","call A B",3,"○"),
  (19,"L7 본문","독해","답할 수 없는 것",5,"○"),(20,"L7 어휘","어휘","영영풀이",4,"◎"),
- (21,"More Reading","독해","순서",3,"○"),(22,"More Reading","독해","밑줄 의미",4,"○"),
+ (21,"More Reading","독해","순서",3,"○"),(22,"More Reading","독해","밑줄 의미",4,"◎"),
  (23,"L7 본문","어법","to부정사 용법",5,"◎"),(24,"L7 본문","어휘","hardly",3,"◎"),
- (25,"L7 본문","독해","불일치 개수",4,"○"),(26,"독립 문법","어법","배열",4,"○"),
+ (25,"L7 본문","독해","불일치 개수",4,"◎"),(26,"독립 문법","어법","배열",4,"○"),
 ]
 assert sum(q[4] for q in Q) == 100 and len(Q) == 26
-assert sum(q[4] for q in Q if q[5] == "◎") == 27
+assert sum(q[4] for q in Q if q[5] == "◎") == 43
 GROUP = {"L7 본문": "교과서 본문", "L8 본문": "교과서 본문", "L7 어휘": "교과서 어휘", "L8 어휘": "교과서 어휘"}
 
 def agg(fn):
@@ -95,15 +95,15 @@ for m, n in [("◎", nd), ("○", 26-nd)]:
 for i, (m, t) in enumerate([("◎", f"직접 적중 {nd}"), ("○", f"지문·포인트 적중 {26-nd}")]):
     xx = 80 + i*300; d.rectangle([xx, 320, xx+30, 350], fill=MC[m])
     d.text((xx+42, 335), t, font=F(26, "Bold"), fill=NAVY, anchor="lm")
-for i, (big, small) in enumerate([(f"{nd}문항", "직접 적중 · 27점"), ("26 / 26", "지문·포인트 적중까지")]):
+for i, (big, small) in enumerate([(f"{nd}문항", "직접 적중 · 43점"), ("26 / 26", "지문·포인트 적중까지")]):
     xx = 80 + i*470; d.rounded_rectangle([xx, 390, xx+450, 560], radius=26, fill=WHITE, outline=CORAL if i == 0 else NAVY, width=5)
     d.text((xx+225, 450), big, font=F(64, "ExtraBold"), fill=CORAL if i == 0 else NAVY, anchor="mm")
     d.text((xx+225, 520), small, font=F(26, "Bold"), fill=GRAY, anchor="mm")
 y = 600
-for t in ["수일치 there were — 같은 자리", "형용사·부사 calm · angrily · terrified", "Fallas 어법 3곳 · 가주어 It · hardly", "take place 영영풀이 · to부정사 용법"]:
+for t in ["어법 — 수일치 · calm/angrily · Fallas 3곳", "문법 — 현재완료 · 가주어 It · to부정사", "어휘 — take place 영영풀이 · hardly", "독해 — 지칭 · not only A but also B · 개수"]:
     d.ellipse([98, y-10, 118, y+10], fill=CORAL)
     d.text((145, y), t, font=F(30, "Bold"), fill=NAVY, anchor="lm"); y += 72
-C(d, 945, "같은 지문 · 같은 포인트를 같은 형태로 연습", F(30, "Bold"), NAVY); cards.append(im)
+C(d, 945, "같은 지문 · 같은 유형 · 같은 정답 근거", F(30, "Bold"), NAVY); cards.append(im)
 
 im, d = base(6); rows(d, "점수가 갈린 곳", "5점 문항과 처음 보기 어려운 곳", [
     ("More Reading 2지문", "4문항 16점 · 본문만 보면 비는 곳"),
