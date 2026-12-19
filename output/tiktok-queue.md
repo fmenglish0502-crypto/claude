@@ -26,4 +26,9 @@
 | 정보 | 19편 코스피 폭락 | output/info/info19-kospi-crash.mp4 | output/info/tiktok-info19-caption.txt | 아직 |
 | 정보 | 20편 2026 결산 | output/info/info20-2026-recap.mp4 | output/info/tiktok-info20-caption.txt | 아직 |
 | 정보 | 16~20편 합본 | output/info/info-ep16-20-compilation.mp4 | output/info/tiktok-info-ep16-20-caption.txt | 보냄 |
+| 정보 | 21편 1월 돈 정리 | output/info/info21-jan-money.mp4 | output/info/tiktok-info21-caption.txt | 아직 |
+| 정보 | 22편 마러라고 회담 | output/info/info22-maralago.mp4 | output/info/tiktok-info22-caption.txt | 아직 |
+| 정보 | 23편 관세 25% | output/info/info23-tariff.mp4 | output/info/tiktok-info23-caption.txt | 아직 |
+| 정보 | 24편 K-보너스 | output/info/info24-k-bonus.mp4 | output/info/tiktok-info24-caption.txt | 아직 |
+| 정보 | 25편 나랏빚 1500조 | output/info/info25-national-debt.mp4 | output/info/tiktok-info25-caption.txt | 아직 |
 | 웹툰 | 1~5화 | output/webtoon/ep0X.mp4 | output/webtoon/captions-ep0X.md | 올림 |
