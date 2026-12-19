@@ -193,6 +193,9 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 - 계획 `scripts/tiktokshop/plan.md`: 제휴 크리에이터(남의 상품 소개, 수수료)로 시작 추천 → 카테고리(생활 절약템 추천) → 페인 갭 분석 → 상품 쇼츠 시험판. 사용자 "응"(불편함 줄이는 데 돈 씀) → 생활 절약템 확정.
 - **페인 갭 1: 진공포장기 `scripts/tiktokshop/pain-gap-01.md`(12-19).** 블로그 후기 56개 → 1위 "국물·물기 음식 안 됨·하다 고장"(32), 2위 귀찮아서 안 씀(26), 봉투값(16).
   후기 수집 도구 `scripts/tiktokshop/naver_reviews.py <저장.json> "검색어"…`(m.blog.naver.com 검색 API, 유튜브 댓글은 로봇 확인으로 막힘). 다음: 상품 쇼츠 시험판(게시 안 함) 허가 대기.
+- **상품 쇼츠 시험판 1 완성(12-19, 게시 안 함):** `output/shop/shop01-vacuum-test.mp4`(44초). 사용자 요청으로 **쇼호스트 여자 목소리 F4 속도 1.25**.
+  [정보] 틀 그대로: 대사 `video/shop/shop01_lines.json` → `video/info/tts_lines.py … F4 1.25` → `video/shop/build_shop01.py <작업폴더> <gsap.min.js>`(scenes_shop01.py는 장면 원본, mk_build로 만든 뒤 위 배지를 '살림 꿀팁'으로 바꿈)
+  → `video/info/render.sh`. 지도는 안 써서 작업폴더 map.json은 {"W":100,"H":100,"pts":{},"routes":{}} + 아무 land.png. 사용자 반응 대기.
 
 ### ★ 손그림 만화 쇼츠 자료 (2026-12-07)
 - 사용자가 보낸 https://aitrend-library.pages.dev/g/claude-cartoon-shorts/ (허용 주소에 추가함). @treyscalez 만화 프롬프트 한국어판: 그림을 전부 코드(파이썬 SVG→rsvg-convert→ffmpeg)로 그리는 옛날 잉크 만화풍 + 그림 AI용 프롬프트 틀. 남의 자료라 저장소에 복사하지 않음. 힉스필드 크레딧 없이 시험해 볼 수 있음.
