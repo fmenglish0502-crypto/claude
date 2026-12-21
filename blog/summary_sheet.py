@@ -31,7 +31,7 @@ def make(fd, out, school, exam, sub, Q, key_items, src_order=None, note=""):
     def fmt(x): return f"{x:g}"
     tiles = [("전체 문항", f"{len(Q)}문항", f"총 {fmt(tot)}점"),
              ("서술형", f"{fmt(round(sum(q[4] for q in sv),1))}점" if sv else "없음", f"{len(sv)}문항" if sv else "전 문항 선택형"),
-             ("최고 배점", f"{fmt(mx[4])}점", f"{mx[0]}번 · {mx[3]}"),
+             ("최고 배점", f"{fmt(mx[4])}점", (f"{mx[0]}번 · {mx[3]}" if sum(q[4] == mx[4] for q in Q) == 1 else f"{fmt(mx[4])}점 문항 {sum(q[4] == mx[4] for q in Q)}개")),
              ("직접 적중", f"{len(direct)}문항", f"포인트까지 {len(point)} / {len(Q)}")]
     tw = (W - 120 - 3*20) // 4
     for i, (k, v, s) in enumerate(tiles):
