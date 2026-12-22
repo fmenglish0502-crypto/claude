@@ -249,4 +249,34 @@ cmp = f"""<div class='sheet cmp'>
 <div class='note' style='color:#6E7383'>※ AI 쪽 항목은 공개된 솔루션 소개를 바탕으로 일반화한 것입니다.</div>
 </div>"""
 shot("report-compare", cmp)
+
+# ───────── 4) 운영표 양식 (수학 원장님이 채울 빈칸) ─────────
+slots = ["오전 9~12시 (방학)", "오후 1~3시 (방학)", "오후 3~6시", "오후 6~8시", "오후 8~10시"]
+dd = ["월", "화", "수", "목", "금", "토"]
+cell = "<td style='border:1.5px solid #D9DDE3;height:74px;background:#fff'></td>"
+staff = f"""<div class='sheet cmp'>
+<span class='tag' style='background:#14213D;color:#fff'>퍼펙트 학습관 · 운영표</span>
+<h1>누가, 언제 계시나요?</h1>
+<div class='meta'>칸마다 학습관에 계실 분 이름을 적어 주세요 · 수업 중인 선생님은 빼고</div>
+<div class='box' style='background:#fff;border:1.5px solid #E2E5EA;padding:18px 20px'>
+<div class='bt'>① 요일·시간별 상주 책임자</div>
+<table style='margin-top:12px;font-size:18px'><tr><th style='width:22%'></th>{''.join(f"<th style='font-size:20px'>{d}</th>" for d in dd)}</tr>
+{''.join(f"<tr><td style='font-weight:700;font-size:17px;text-align:left;padding-left:4px'>{t}</td>{cell*6}</tr>" for t in slots)}
+</table></div>
+<div class='box' style='background:#fff;border:1.5px solid #E2E5EA'>
+<div class='bt'>② 맡는 사람</div>
+<table style='margin-top:10px;font-size:19px'>
+<tr style='border-bottom:2px solid #14213D'><th style='text-align:left;width:34%'>할 일</th><th style='width:22%'>담당</th><th style='text-align:left'>방법 · 시간</th></tr>
+{''.join(f"<tr style='border-bottom:1px solid #E9ECF0'><td style='text-align:left;font-weight:700;padding:16px 6px'>{a}<div style='font-size:15px;font-weight:400;color:#6E7383;margin-top:3px'>{b}</div></td><td></td><td></td></tr>" for a,b in [
+ ('출결 기록 · 입퇴실 알림','그날 바로 학부모님께'),
+ ('과제 확인 기록','무엇을, 어디에 적는지'),
+ ('수학 질문','수업 시간과 겹치면?'),
+ ('영어 질문','영어 수업 끝난 뒤 · 영어 등록생 먼저'),
+ ('국어','커리큘럼 · 담당자 정해지기 전엔 안내하지 않기'),
+ ('주간 리포트 작성 · 발송','요일 · 시간 · 방법'),
+ ('태블릿 관리','충전 · 보관 · 분실 · 결제 차단')])}
+</table></div>
+<div class='note' style='color:#6E7383'>※ 이 표가 다 채워지면 학부모님께 "우리 아이는 누가 봐 주나요?"에 바로 답할 수 있어요.</div>
+</div>"""
+shot("staff-plan", staff)
 print("done")
