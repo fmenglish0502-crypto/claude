@@ -31,4 +31,5 @@
 | 정보 | 23편 관세 25% | output/info/info23-tariff.mp4 | output/info/tiktok-info23-caption.txt | 아직 |
 | 정보 | 24편 K-보너스 | output/info/info24-k-bonus.mp4 | output/info/tiktok-info24-caption.txt | 아직 |
 | 정보 | 25편 나랏빚 1500조 | output/info/info25-national-debt.mp4 | output/info/tiktok-info25-caption.txt | 아직 |
+| 정보 | 21~25편 합본 | output/info/info-ep21-25-compilation.mp4 | output/info/tiktok-info-ep21-25-caption.txt | 보냄 |
 | 웹툰 | 1~5화 | output/webtoon/ep0X.mp4 | output/webtoon/captions-ep0X.md | 올림 |

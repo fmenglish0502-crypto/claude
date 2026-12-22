@@ -287,7 +287,7 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 - **정보 21~25편 완성·예약(12-19, 사용자 "네 예약걸어줘"): 유튜브·인스타 매일 21:00 KST** — 21 1월 돈 정리 12-20 post_c875f3af7a8fca0d / 22 마러라고 12-21 post_9c228b3733a7e071 / 23 관세 25% 12-22 post_6f64f8c7319ffdfc / 24 K-보너스(진보 쪽) 12-23 post_9f98e563d8f88931 / 25 나랏빚 1500조(보수 쪽) 12-24 post_4960810e1df8c522. 영상 `output/info/info21-jan-money`·`info22-maralago`·`info23-tariff`·`info24-k-bonus`·`info25-national-debt.mp4`, 글 `captions-info21~25.md`·`tiktok-info21~25-caption.txt`(tiktok-queue에 추가). 정치편은 반대 의견 한 줄 필수. 25편 숫자는 사실 확인으로 고침(1509.5조, 비율 51.6→48%). 26편은 그때 뉴스로(미리 짜지 않음).
 - **12-21 확인: 12-20 예약 3개 모두 정상 게시** — 20편 유튜브 https://www.youtube.com/watch?v=blgTeW_xGDk · 인스타 https://www.instagram.com/reel/DhKcZAYNzfl/ / 12편(유튜브 다시 올림, 17:20) https://www.youtube.com/watch?v=fvVBzK1qPIU / 21편 유튜브 https://www.youtube.com/watch?v=v2Vph9snbYo · 인스타 https://www.instagram.com/reel/DhK22x2Bj27/. → 17:10·17:20·21:00 하루 유튜브 3개도 한도 안에서 됨.
 - 틱톡은 업리카로 **조회수 읽기는 됨**(list_channel_posts + get_insights, 계정 conn_a2e4d86dacf4fc0d @parkjueun5). 올리기만 사용자가 직접.
-- 정보 16~20편 틱톡 합본 `output/info/info-ep16-20-compilation.mp4` + 글 보냄. 21~25편 줄거리 `scripts/info/plan-21-25.md`(허가 대기, 사용자 요청: 정상회담 + 진보/보수가 반길 뉴스 하나씩).
+- 정보 16~20편 틱톡 합본 `output/info/info-ep16-20-compilation.mp4` + 글 보냄. 21~25편 합본 `output/info/info-ep21-25-compilation.mp4`(5분 34초) + `tiktok-info-ep21-25-caption.txt` 보냄(12-22). 21~25편 줄거리 `scripts/info/plan-21-25.md`(허가 대기, 사용자 요청: 정상회담 + 진보/보수가 반길 뉴스 하나씩).
 - 반응(12-19 17Z): 유튜브 10편 1,006 · 11편 1,025 · 13편 998 · 15편 492 · 17편 291 · 19편 1(게시 5시간, 집계 지연?). 틱톡 정보 합본 1~5 336 · 6~10 304, 웹툰 5화 772(댓글 2), 웹툰 1화 431, 대정전 276.
 
 ### 반응 기록 (2026-12-15 17:20Z, 정보 1~11편 유튜브 조회)
