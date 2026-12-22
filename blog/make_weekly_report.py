@@ -270,13 +270,14 @@ staff = f"""<div class='sheet cmp'>
 {''.join(f"<tr style='border-bottom:1px solid #E9ECF0'><td style='text-align:left;font-weight:700;padding:16px 6px'>{a}<div style='font-size:15px;font-weight:400;color:#6E7383;margin-top:3px'>{b}</div></td><td></td><td></td></tr>" for a,b in [
  ('출결 기록 · 입퇴실 알림','그날 바로 학부모님께'),
  ('과제 확인 기록','무엇을, 어디에 적는지'),
- ('수학 질문','수업 시간과 겹치면?'),
- ('영어 질문','영어 수업 끝난 뒤 · 영어 등록생 먼저'),
+ ('질문 받기 · 모아 두기','질문지 → 책임자 책상 · 교실로 찾아가지 않기'),
+ ('수학 질문 시간','몇 시에, 누가 학습관으로 오는지'),
+ ('영어 질문 시간','수업 사이·끝난 뒤 · 영어 등록생 먼저'),
  ('국어','커리큘럼 · 담당자 정해지기 전엔 안내하지 않기'),
  ('주간 리포트 작성 · 발송','요일 · 시간 · 방법'),
  ('태블릿 관리','충전 · 보관 · 분실 · 결제 차단')])}
 </table></div>
-<div class='note' style='color:#6E7383'>※ 이 표가 다 채워지면 학부모님께 "우리 아이는 누가 봐 주나요?"에 바로 답할 수 있어요.</div>
+<div class='note' style='color:#6E7383'>※ 질문은 학생이 교실을 찾아다니지 않고, 정해진 질문 시간에 선생님이 학습관으로 옵니다.<br>※ 이 표가 다 채워지면 학부모님께 "우리 아이는 누가 봐 주나요?"에 바로 답할 수 있어요.</div>
 </div>"""
 shot("staff-plan", staff)
 print("done")
