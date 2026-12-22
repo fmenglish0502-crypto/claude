@@ -7,7 +7,7 @@ from PIL import Image
 FD, OUT = os.path.abspath(sys.argv[1]), os.path.abspath(sys.argv[2])
 os.makedirs(OUT, exist_ok=True)
 
-S2 = ("1월 3일 (일)", "시간 추후 안내")   # 시간 확정되면 여기만 바꾸기
+S2 = ("1월 3일 (일)", "오후 4시 30분")   # 시간 확정되면 여기만 바꾸기
 S1 = ("12월 26일 (토)", "오전 11시")
 PHONE = "010-3815-2224"
 ADDR = "울산 남구 옥현로46번길 5-3, 2층"
@@ -25,7 +25,7 @@ CSS = f"""
 @font-face {{ font-family: M; font-weight: 800; src: url(file://{FD}/nanum-myeongjo-korean-800-normal.woff2); }}
 :root {{ --navy:#14213D; --navy2:#1F2E52; --ink:#1B2437; --cream:#F7F1E6; --cream2:#EFE5D3; --gold:#C9A46A; --gold2:#E3CA9A; --coral:#E8664A; --gray:#6E7383; --line:#E2D6C0; }}
 * {{ box-sizing:border-box; margin:0; padding:0; }}
-body {{ font-family:P, sans-serif; background:#888; }}
+body {{ font-family:P, sans-serif; background:#888; word-break:keep-all; }}
 .card {{ width:1080px; height:1350px; position:relative; overflow:hidden; padding:84px 80px; }}
 .dark {{ background: radial-gradient(1200px 900px at 85% -10%, #2A3B66 0%, var(--navy) 55%, #0E172C 100%); color:#fff; }}
 .light {{ background: linear-gradient(180deg, #FBF7F0 0%, var(--cream) 100%); color:var(--ink); }}
@@ -67,7 +67,7 @@ def chips(dark=True):
     bg2 = "background:rgba(255,255,255,.08);border:1.5px solid rgba(201,164,106,.6);color:#fff" if dark else "background:#fff;border:1.5px solid var(--gold);color:var(--ink)"
     n1 = "color:#14213D" if dark else ""
     return f"""<div class='chip' style='{bg1}'><span class='n' style='{n1}'>1차</span><span class='d'>{S1[0]}</span><span class='t'>{S1[1]}</span></div>
-<div class='chip' style='{bg2};margin-top:18px'><span class='n'>2차</span><span class='d'>{S2[0]}</span><span class='t' style='font-size:25px;opacity:.85'>{S2[1]}</span></div>"""
+<div class='chip' style='{bg2};margin-top:18px'><span class='n'>2차</span><span class='d'>{S2[0]}</span><span class='t'>{S2[1]}</span></div>"""
 
 cards = []
 # 1 표지
@@ -128,17 +128,27 @@ cards.append(f"""<div class='card dark'><div class='frame'></div>
 {foot(4, True)}</div>""")
 
 # 5 대비 방향
-st = [("고1 공통과목부터 단단하게", "통합사회·통합과학은 수능 필수 과목이 됩니다. 고1 내신 개념이 곧 수능 범위예요."),
-      ("국어·수학은 모두 같은 시험", "선택과목이 없어져 같은 범위로 경쟁합니다. 기본 개념과 문제 처리 속도가 승부."),
-      ("1등급 유지 + 수능 최저 함께", "5등급제에서는 한 등급 차이가 커요. 주요 과목 1등급과 수능 준비를 같이 갑니다."),
-      ("진로에 맞는 과목과 기록", "목표 대학이 권하는 과목을 고르고, 수업 속 활동을 세특으로 남기는 설계.")]
+st = [("고1 공통과목이 곧 수능 범위", "통합사회·통합과학 둘 다 필수 응시",
+       "과목당 25문항 · 40분으로 늘어나요", "고1 내신 = 수능 준비, 개념·자료 해석 중심으로"),
+      ("국어·수학, 모두 같은 시험", "선택과목 폐지, 같은 범위로 전원 경쟁",
+       "수학은 대수 · 미적분Ⅰ · 확률과 통계", "자연계 지망생도 확률과 통계를 미리"),
+      ("내신 1등급 + 수능 최저 함께", "5등급제에서 2등급은 누적 34%까지",
+       "줄어든 내신 변별력은 수능 최저가 보완", "주요 과목 1등급 유지 + 수능 준비 병행"),
+      ("진로에 맞는 과목 · 세특 설계", "미적분Ⅱ·기하는 수능에서 빠지지만",
+       "이공계 대학은 고교 이수 여부를 봐요", "목표 대학 권장과목 + 수업 속 활동을 세특으로")]
 cards.append(f"""<div class='card light'><div class='frame'></div>
 <div class='kicker'><span class='dot'></span>STRATEGY</div>
-<div class='h2' style='margin-top:30px'>그래서, 이렇게<br>준비합니다</div>
-<div style='margin-top:50px;display:flex;flex-direction:column;gap:22px'>
-{''.join(f"<div class='panel' style='display:flex;gap:34px;align-items:flex-start;padding:34px 40px'><div class='num' style='font-size:56px;color:var(--gold);line-height:1;width:80px'>{i+1:02d}</div><div><div style='font-size:33px;font-weight:800;letter-spacing:-.5px'>{a}</div><div style='font-size:24px;color:var(--gray);margin-top:10px;line-height:1.55'>{b}</div></div></div>" for i,(a,b) in enumerate(st))}
+<div class='h2' style='margin-top:30px'>그래서, 이렇게 준비합니다</div>
+<div class='sub' style='margin-top:12px'>바뀐 제도에서 꼭 챙겨야 할 네 가지</div>
+<div style='margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:22px'>
+{''.join(f"""<div class='panel' style='padding:34px 32px 30px;display:flex;flex-direction:column'>
+ <div class='num' style='font-size:52px;color:var(--gold);line-height:1'>{i+1:02d}</div>
+ <div style='font-size:31px;font-weight:800;letter-spacing:-.5px;margin-top:18px;line-height:1.3'>{a}</div>
+ <div style='margin-top:18px;font-size:23px;color:var(--gray);line-height:1.6'>· {b}<br>· {c}</div>
+ <div style='margin-top:auto;padding-top:22px'><div style='border-top:1px solid var(--line);padding-top:18px;font-size:22px;font-weight:700;color:var(--ink);line-height:1.5'><span style='color:var(--coral)'>▶</span> {d}</div></div>
+</div>""" for i,(a,b,c,d) in enumerate(st))}
 </div>
-<div style='margin-top:30px;font-size:24px;color:var(--gray)'>자세한 학년별 전략은 설명회에서 직접 말씀드립니다.</div>
+<div style='margin-top:28px;font-size:23px;color:var(--gray)'>학년별 · 목표별 자세한 전략은 설명회에서 직접 말씀드립니다.</div>
 {foot(5, False)}</div>""")
 
 # 6 퍼펙트 학습관
