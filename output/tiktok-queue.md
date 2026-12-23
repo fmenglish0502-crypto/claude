@@ -32,4 +32,9 @@
 | 정보 | 24편 K-보너스 | output/info/info24-k-bonus.mp4 | output/info/tiktok-info24-caption.txt | 아직 |
 | 정보 | 25편 나랏빚 1500조 | output/info/info25-national-debt.mp4 | output/info/tiktok-info25-caption.txt | 아직 |
 | 정보 | 21~25편 합본 | output/info/info-ep21-25-compilation.mp4 | output/info/tiktok-info-ep21-25-caption.txt | 보냄 |
+| 정보 | 26편 반도체 통제 | output/info/info26-chip-export.mp4 | output/info/tiktok-info26-caption.txt | 아직 |
+| 정보 | 27편 한국은행 세종 | output/info/info27-relocation.mp4 | output/info/tiktok-info27-caption.txt | 아직 |
+| 정보 | 28편 국민역량계좌 | output/info/info28-skill-account.mp4 | output/info/tiktok-info28-caption.txt | 아직 |
+| 정보 | 29편 50조 민생 | output/info/info29-policy2027.mp4 | output/info/tiktok-info29-caption.txt | 아직 |
+| 정보 | 30편 1월 1일부터 | output/info/info30-jan1-changes.mp4 | output/info/tiktok-info30-caption.txt | 아직 |
 | 웹툰 | 1~5화 | output/webtoon/ep0X.mp4 | output/webtoon/captions-ep0X.md | 올림 |
