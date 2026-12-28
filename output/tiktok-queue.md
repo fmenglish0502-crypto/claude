@@ -37,4 +37,6 @@
 | 정보 | 28편 국민역량계좌 | output/info/info28-skill-account.mp4 | output/info/tiktok-info28-caption.txt | 아직 |
 | 정보 | 29편 50조 민생 | output/info/info29-policy2027.mp4 | output/info/tiktok-info29-caption.txt | 아직 |
 | 정보 | 30편 1월 1일부터 | output/info/info30-jan1-changes.mp4 | output/info/tiktok-info30-caption.txt | 아직 |
+| 정보 | 31편 쿠바 폭격 | output/info/info31-cuba-strike.mp4 | output/info/tiktok-info31-caption.txt | 아직 |
+| 정보 | 32편 올해 마지막 장 | output/info/info32-year-end.mp4 | output/info/tiktok-info32-caption.txt | 아직 |
 | 웹툰 | 1~5화 | output/webtoon/ep0X.mp4 | output/webtoon/captions-ep0X.md | 올림 |
