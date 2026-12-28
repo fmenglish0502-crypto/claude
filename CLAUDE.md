@@ -290,7 +290,7 @@ docs.vibemake.kr 자료(PDF 76개)는 사용자에게 zip으로 줬음. 남의 �
 - 반응(12-28 23Z, 유튜브): 21편 853 · 22편 1,046(좋아요 21, 댓글 3) · 23편 995 · 24편 1,027(댓글 1) · 25편 1,222(댓글 6) · 26편 1,001 · **27편 한국은행 세종 1,600(좋아요 37, 댓글 13, 최고)** · 28편 559 · 29편 840(게시 12시간). 정치·사회 논쟁 주제에서 댓글이 생기기 시작. 틱톡: 정보 합본 11~15 389 · 16~20 338 · 21~25 81. 틱톡엔 사용자가 호치민 여행 일정 영상도 올림(직접).
 - **12-21 확인: 12-20 예약 3개 모두 정상 게시** — 20편 유튜브 https://www.youtube.com/watch?v=blgTeW_xGDk · 인스타 https://www.instagram.com/reel/DhKcZAYNzfl/ / 12편(유튜브 다시 올림, 17:20) https://www.youtube.com/watch?v=fvVBzK1qPIU / 21편 유튜브 https://www.youtube.com/watch?v=v2Vph9snbYo · 인스타 https://www.instagram.com/reel/DhK22x2Bj27/. → 17:10·17:20·21:00 하루 유튜브 3개도 한도 안에서 됨.
 - 틱톡은 업리카로 **조회수 읽기는 됨**(list_channel_posts + get_insights, 계정 conn_a2e4d86dacf4fc0d @parkjueun5). 올리기만 사용자가 직접.
-- 정보 16~20편 틱톡 합본 `output/info/info-ep16-20-compilation.mp4` + 글 보냄. 21~25편 합본 `output/info/info-ep21-25-compilation.mp4`(5분 34초) + `tiktok-info-ep21-25-caption.txt` 보냄(12-22). 21~25편 줄거리 `scripts/info/plan-21-25.md`(허가 대기, 사용자 요청: 정상회담 + 진보/보수가 반길 뉴스 하나씩).
+- 정보 16~20편 틱톡 합본 `output/info/info-ep16-20-compilation.mp4` + 글 보냄. 21~25편 합본 `output/info/info-ep21-25-compilation.mp4`(5분 34초) + `tiktok-info-ep21-25-caption.txt` 보냄(12-22). 26~30편 합본 `output/info/info-ep26-30-compilation.mp4`(5분 43초) + `tiktok-info-ep26-30-caption.txt` 보냄(12-29). 21~25편 줄거리 `scripts/info/plan-21-25.md`(허가 대기, 사용자 요청: 정상회담 + 진보/보수가 반길 뉴스 하나씩).
 - 반응(12-19 17Z): 유튜브 10편 1,006 · 11편 1,025 · 13편 998 · 15편 492 · 17편 291 · 19편 1(게시 5시간, 집계 지연?). 틱톡 정보 합본 1~5 336 · 6~10 304, 웹툰 5화 772(댓글 2), 웹툰 1화 431, 대정전 276.
 
 ### 반응 기록 (2026-12-15 17:20Z, 정보 1~11편 유튜브 조회)
