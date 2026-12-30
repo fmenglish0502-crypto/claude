@@ -50,16 +50,29 @@ KEY = ["1월 1일", "세금", "12월 22일", "새 세법", "월세 세액공제"
 
 
 def chunks(text):
+    # 12-30 고침: 14자에서 딱 자르면 끝에 "다." "?" 같은 한두 글자만 다음 자막으로 넘어가던 문제 → 띄어쓰기 기준으로 고르게 나누고, 짧은 꼬리는 앞에 붙임
     bits = [b.strip() for b in re.split(r"(?<=[.,?!])\s+", text) if b.strip()]
     out = []
     for b in bits:
-        while len(b) > 14:
-            cut = b.rfind(" ", 0, 14)
-            cut = cut if cut > 5 else 14
+        n = -(-len(b) // 14)
+        while n > 1:
+            sp = [i for i, ch in enumerate(b) if ch == " "]
+            if not sp:
+                break
+            cut = min(sp, key=lambda i: abs(i - len(b) / n))
+            if cut < 4 or len(b) - cut < 4:
+                break
             out.append(b[:cut].strip())
             b = b[cut:].strip()
+            n -= 1
         out.append(b)
-    return out
+    res = []
+    for c in out:
+        if res and len(c) <= 4 and len(res[-1]) + len(c) <= 18 and res[-1][-1] not in ".,?!":
+            res[-1] = res[-1] + ("" if c[0] in ".,?!" else " ") + c
+        else:
+            res.append(c)
+    return res
 
 
 def hl(s):
