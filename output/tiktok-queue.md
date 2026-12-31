@@ -41,4 +41,6 @@
 | 정보 | 31편 쿠바 폭격 | output/info/info31-cuba-strike.mp4 | output/info/tiktok-info31-caption.txt | 아직 |
 | 정보 | 32편 올해 마지막 장 | output/info/info32-year-end.mp4 | output/info/tiktok-info32-caption.txt | 아직 |
 | 정보 | 33편 미국 금리 5% | output/info/info33-bond-yield.mp4 | output/info/tiktok-info33-caption.txt | 아직 |
+| 정보 | 34편 연준 회의록 | output/info/info34-fed-minutes.mp4 | output/info/tiktok-info34-caption.txt | 아직 |
+| 정보 | 35편 아이맞이지원금 | output/info/info35-baby-grant.mp4 | output/info/tiktok-info35-caption.txt | 아직 |
 | 웹툰 | 1~5화 | output/webtoon/ep0X.mp4 | output/webtoon/captions-ep0X.md | 올림 |
