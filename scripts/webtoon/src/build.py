@@ -7,8 +7,8 @@ CH = {
        "sharp half-lidded dark eyes, pale skin, lazy charming smile, navy school blazer with a gold emblem, white shirt, loosened navy striped tie, gray trousers)", "02_taejun.png"),
  "J": ("서지은", "Seo Jieun (18-year-old Korean girl, 170cm, very long wavy dark-brown hair with wispy bangs, elegant cat-like upturned eyes, "
        "pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks)", "06_jieun_front.png"),
- "D": ("류건", "Ryu Geon (18-year-old Korean boy, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, "
-       "warm brown eyes, navy school blazer, white shirt, dark tie)", "04_daejun.png"),
+ "D": ("류건", "Ryu Geon (18-year-old Korean boy, tall athletic build, jet-black hair fully slicked back showing the whole forehead, tanned skin, thick straight eyebrows, sharp narrow intimidating eyes, strong square jaw, a small faint scar through the left eyebrow, tough unsmiling face that looks scary at first glance, "
+       "dark brown eyes, navy school blazer, white shirt, dark tie)", "04_daejun.png"),
  "Y": ("최예린", "Choi Yerin (18-year-old Korean girl, long straight dark-brown hair parted to one side, small silver hoop earrings, sharp eyes, "
        "confident playful smile, navy school blazer, burgundy ribbon tie)", "05_yerin.png"),
  "S": ("윤서준", "Yoon Seojun (18-year-old Korean boy, fluffy messy brown hair with soft bangs, bright friendly eye-smile, navy school blazer, white shirt, dark tie)", "03_seojun.png"),
@@ -41,7 +41,7 @@ HOW = """## 쓰는 법 (힉스필드 웹사이트 Mangaka)
 AURA = {
  "T": "aura of effortless lazy charisma and dangerous charm, relaxed confident body language, eyes that hide something",
  "J": "aura of quiet elegance and proud cat-like poise, composed posture, emotions held behind her eyes",
- "D": "aura of steady warm reliability, calm grounded posture, kind attentive eyes",
+ "D": "aura of a tough-looking guy who is secretly gentle and devoted, steady grounded posture, rare small smile only for Jieun",
  "Y": "aura of fierce loyal energy, bold expressive gestures",
  "S": "aura of dry observant calm, the friend who sees through everything",
  "H": "aura of sweet doll-like charm hiding sharp possessive jealousy",
@@ -67,7 +67,7 @@ COLLEGE = {
  "S": "Yoon Seojun (20-year-old Korean college student, fluffy messy brown hair with soft bangs, bright friendly eye-smile, casual clothes NOT school uniform: oversized sweatshirt)",
  "U": "Lee Yuna (20-year-old Korean college student, long wavy light ash-blonde dyed hair, bright laughing eyes, big expressive smile, "
       "casual clothes NOT school uniform: colorful cardigan, small earrings)",
- "D": "Ryu Geon (20-year-old Korean college student, tall athletic build, short jet-black hair neatly side-parted showing the forehead, slightly tanned skin, sharp straight eyebrows, mature calm face with a quiet gentle smile, "
+ "D": "Ryu Geon (20-year-old Korean college student, tall athletic build, jet-black hair fully slicked back showing the whole forehead, tanned skin, thick straight eyebrows, sharp narrow intimidating eyes, strong square jaw, a small faint scar through the left eyebrow, tough unsmiling face that looks scary at first glance, "
       "warm brown eyes, casual clothes NOT school uniform: navy coat)",
 }
 # 3부(201화~): 스물여섯, 직장인. 얼굴·머리는 그대로, 옷과 분위기만 어른.
