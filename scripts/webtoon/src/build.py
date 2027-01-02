@@ -3,11 +3,11 @@
 import importlib.util, glob, os, re
 
 CH = {
- "T": ("강태준", "Kang Taejun (18-year-old Korean boy, 186cm, slim and tall, tousled jet-black hair with long bangs falling over his eyes, "
+ "T": ("강태준", "Kang Taejun (18-year-old Korean boy, 186cm, slim and tall, tousled jet-black hair with messy bangs just brushing his eyebrows, both eyes always clearly visible, youthful handsome boyish face, "
        "sharp half-lidded dark eyes, pale skin, lazy charming smile, navy school blazer with a gold emblem, white shirt, loosened navy striped tie, gray trousers)", "02_taejun.png"),
  "J": ("서지은", "Seo Jieun (18-year-old Korean girl, 170cm, very long wavy dark-brown hair with wispy bangs, elegant cat-like upturned eyes, "
        "pale skin, soft pink lips, navy school blazer with a gold emblem, white shirt, burgundy ribbon tie, gray pleated skirt, black knee socks)", "06_jieun_front.png"),
- "D": ("류건", "Ryu Geon (18-year-old Korean boy, tall athletic build, jet-black hair fully slicked back showing the whole forehead, tanned skin, thick straight eyebrows, sharp narrow intimidating eyes, strong square jaw, a small faint scar through the left eyebrow, tough unsmiling face that looks scary at first glance, "
+ "D": ("류건", "Ryu Geon (18-year-old Korean boy, tall athletic build, jet-black hair fully slicked back showing the whole forehead, tanned skin, thick straight eyebrows, sharp narrow intimidating eyes, defined jaw, a small faint scar through the left eyebrow, tough unsmiling look that seems scary at first glance but a young boyish face with smooth skin, clearly a teenage student, NOT a grown man, NOT middle-aged, no wrinkles, "
        "dark brown eyes, navy school blazer, white shirt, dark tie)", "04_daejun.png"),
  "Y": ("최예린", "Choi Yerin (18-year-old Korean girl, long straight dark-brown hair parted to one side, small silver hoop earrings, sharp eyes, "
        "confident playful smile, navy school blazer, burgundy ribbon tie)", "05_yerin.png"),
@@ -39,7 +39,7 @@ HOW = """## 쓰는 법 (힉스필드 웹사이트 Mangaka)
 
 # 인물마다 늘 풍기는 분위기(아우라). 인물 문장 끝에 붙는다.
 AURA = {
- "T": "aura of effortless lazy charisma and dangerous charm, relaxed confident body language, eyes that hide something",
+ "T": "aura of effortless lazy charisma and dangerous charm, relaxed confident body language, teasing playful eyes",
  "J": "aura of quiet elegance and proud cat-like poise, composed posture, emotions held behind her eyes",
  "D": "aura of a tough-looking guy who is secretly gentle and devoted, steady grounded posture, rare small smile only for Jieun",
  "Y": "aura of fierce loyal energy, bold expressive gestures",
@@ -58,7 +58,7 @@ COLLEGE_FROM = 101
 BUZZ_FROM, BUZZ_TO = 137, 172  # 136화 머리 깎음 ~ 171화(전역 직후)
 GROW_FROM, GROW_TO = 172, 201  # 전역 뒤 9개월: 짧게 자란 머리
 COLLEGE = {
- "T": "Kang Taejun (20-year-old Korean college freshman, 186cm, slim and tall, tousled jet-black hair with long bangs falling over his eyes, "
+ "T": "Kang Taejun (20-year-old Korean college freshman, 186cm, slim and tall, tousled jet-black hair with messy bangs just brushing his eyebrows, both eyes always clearly visible, youthful handsome boyish face, "
       "sharp half-lidded dark eyes, pale skin, lazy charming smile, casual clothes NOT school uniform: black wool coat or dark jacket over a gray hoodie or plain knit, dark jeans)",
  "J": "Seo Jieun (20-year-old Korean college freshman, 170cm, sleek shoulder-length dark-brown bob with wispy bangs (hair short, NOT long), elegant cat-like upturned eyes, "
       "pale skin, soft pink lips, casual clothes NOT school uniform: cream knit sweater, long camel coat or light cardigan depending on season, simple skirt or jeans, small tote bag)",
@@ -67,13 +67,13 @@ COLLEGE = {
  "S": "Yoon Seojun (20-year-old Korean college student, fluffy messy brown hair with soft bangs, bright friendly eye-smile, casual clothes NOT school uniform: oversized sweatshirt)",
  "U": "Lee Yuna (20-year-old Korean college student, long wavy light ash-blonde dyed hair, bright laughing eyes, big expressive smile, "
       "casual clothes NOT school uniform: colorful cardigan, small earrings)",
- "D": "Ryu Geon (20-year-old Korean college student, tall athletic build, jet-black hair fully slicked back showing the whole forehead, tanned skin, thick straight eyebrows, sharp narrow intimidating eyes, strong square jaw, a small faint scar through the left eyebrow, tough unsmiling face that looks scary at first glance, "
+ "D": "Ryu Geon (20-year-old Korean college student, tall athletic build, jet-black hair fully slicked back showing the whole forehead, tanned skin, thick straight eyebrows, sharp narrow intimidating eyes, defined jaw, a small faint scar through the left eyebrow, tough unsmiling look that seems scary at first glance but a young boyish face with smooth skin, clearly a teenage student, NOT a grown man, NOT middle-aged, no wrinkles, "
       "warm brown eyes, casual clothes NOT school uniform: navy coat)",
 }
 # 3부(201화~): 스물여섯, 직장인. 얼굴·머리는 그대로, 옷과 분위기만 어른.
 WORK_FROM = 201
 WORK = {
- "T": "Kang Taejun (26-year-old Korean man who runs his father's small metal factory, 186cm, lean and tall, tousled jet-black hair with long bangs falling over his eyes, "
+ "T": "Kang Taejun (26-year-old Korean man who runs his father's small metal factory, 186cm, lean and tall, tousled jet-black hair with messy bangs just brushing his eyebrows, both eyes always clearly visible, youthful handsome boyish face, "
       "sharp tired half-lidded dark eyes, faint stubble, pale skin, rarely smiles, work clothes NOT school uniform: navy work jacket with a small factory name patch over a gray tee, dark work pants, or a plain black suit for meetings)",
  "J": "Seo Jieun (26-year-old Korean advertising agency assistant manager, 170cm, sleek shoulder-length dark-brown bob with wispy bangs (hair short, NOT long), elegant cat-like upturned eyes, "
       "pale skin, soft pink lips, cool composed face, office clothes NOT school uniform: tailored ivory blouse, slim slacks or pencil skirt, long camel coat, employee ID badge on a lanyard)",
@@ -120,10 +120,10 @@ def render(mod, num):
                             "Everyone is now an adult in their mid-twenties in office or work clothes, NOT school uniform; they look about nine years older but have the same faces.") + \
                " Exception: Jieun's hair is shoulder length, unlike the reference."
     if BUZZ_FROM <= int(num) < BUZZ_TO:  # 입대~복학 직후: 태준 머리 짧음
-        fmt["T"] = fmt["T"].replace("tousled jet-black hair with long bangs falling over his eyes", "very short military buzz-cut black hair (NOT long bangs)")
+        fmt["T"] = fmt["T"].replace("tousled jet-black hair with messy bangs just brushing his eyebrows", "very short military buzz-cut black hair (NOT long bangs)")
         lock = lock + " Exception: Taejun's hair is now a very short military buzz cut, unlike the reference."
     if GROW_FROM <= int(num) < GROW_TO or getattr(mod, "FLASH_GROW", False):  # FLASH_GROW: 3부 속 3년 전 회상 화
-        fmt["T"] = fmt["T"].replace("tousled jet-black hair with long bangs falling over his eyes", "short tousled jet-black hair with short bangs above the eyebrows (shorter than in the reference, grown out after the army)")
+        fmt["T"] = fmt["T"].replace("tousled jet-black hair with messy bangs just brushing his eyebrows", "short tousled jet-black hair with short bangs above the eyebrows (shorter than in the reference, grown out after the army)")
         lock = lock + " Exception: Taejun's hair is now short with short bangs, shorter than in the reference."
     moods = (polish.MOOD.get(num, []) if polish else [])
     exprs = (polish.EXPR.get(num, {}) if polish else {})
