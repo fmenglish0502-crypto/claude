@@ -39,6 +39,7 @@
 | 정보 | 30편 1월 1일부터 | output/info/info30-jan1-changes.mp4 | output/info/tiktok-info30-caption.txt | 아직 |
 | 정보 | 26~30편 합본 | output/info/info-ep26-30-compilation.mp4 | output/info/tiktok-info-ep26-30-caption.txt | 보냄 |
 | 정보 | 31편 쿠바 폭격 | output/info/info31-cuba-strike.mp4 | output/info/tiktok-info31-caption.txt | 아직 |
+| 정보 | 31~35편 합본 | output/info/info-ep31-35-compilation.mp4 | output/info/tiktok-info-ep31-35-caption.txt | 보냄 |
 | 정보 | 32편 올해 마지막 장 | output/info/info32-year-end.mp4 | output/info/tiktok-info32-caption.txt | 아직 |
 | 정보 | 33편 미국 금리 5% | output/info/info33-bond-yield.mp4 | output/info/tiktok-info33-caption.txt | 아직 |
 | 정보 | 34편 연준 회의록 | output/info/info34-fed-minutes.mp4 | output/info/tiktok-info34-caption.txt | 아직 |
