@@ -221,7 +221,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 
 ### 컷 22 · 전체
 - 장면: 저녁. 카페. 태준이 화장실 간 사이, 테이블 위 그의 휴대폰.
-- 참조 그림: 02_taejun.png
+- 참조 그림: 02_taejun.png, 07_sohee.png
 - 프롬프트:
 ```
 Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Evening in a cafe, Kang Taejun (18-year-old Korean boy, 186cm, slim and tall, tousled jet-black hair with long bangs falling over his eyes, sharp half-lidded dark eyes, pale skin, lazy charming smile, navy school blazer with a gold emblem, white shirt, loosened navy striped tie, gray trousers, aura of effortless lazy charisma and dangerous charm, relaxed confident body language, eyes that hide something)'s phone lying on the table, his seat empty, Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) sitting across alone. Wide shot. Mood: warm cafe evening light, a secret discovered. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
@@ -229,9 +229,10 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 
 ### 컷 23 · 클로즈업
 - 장면: 소희가 주위를 살피고 휴대폰을 집는다.
+- 참조 그림: 07_sohee.png
 - 프롬프트:
 ```
-Close-up of Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) glancing around and picking up the phone, unlocking it. Three-quarter view turned to the LEFT. Sly, suspicious, nervous glances. Mood: warm cafe evening light, a secret discovered. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Close-up of Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) glancing around and picking up the phone, unlocking it. Three-quarter view turned to the LEFT. Sly, suspicious, nervous glances. Mood: warm cafe evening light, a secret discovered. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 24 · 클로즈업
@@ -245,9 +246,10 @@ Close-up of pink-nailed fingers swiping through a phone gallery. No face. Mood: 
 - 장면: 손가락이 멈춘다. 화면에 하늘색 편지지 사진.
 - 대사: 소희: …이거 뭐야?
 - 대사: 자막: 31화 — 「사진첩」
+- 참조 그림: 07_sohee.png
 - 프롬프트:
 ```
-Close-up of a phone screen showing a photo of a handwritten pale blue letter, Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy)'s shocked face reflected faintly on the glass. No full face. Overhead close-up, high angle. Mood: warm cafe evening light, a secret discovered. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Close-up of a phone screen showing a photo of a handwritten pale blue letter, Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy)'s shocked face reflected faintly on the glass. No full face. Overhead close-up, high angle. Mood: warm cafe evening light, a secret discovered. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 

@@ -38,9 +38,10 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 
 ### 컷 3 · 중간
 - 장면: 몇 줄 앞, 소희가 고개를 빼고 뒤를 본다.
+- 참조 그림: 07_sohee.png
 - 프롬프트:
 ```
-A few rows ahead, Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) twisting around in her seat to glare back toward row 28, furious. Front view. Mood: airplane cabin, soft daylight from the window, awkward closeness. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. A few rows ahead, Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) twisting around in her seat to glare back toward row 28, furious. Front view. Mood: airplane cabin, soft daylight from the window, awkward closeness. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 4 · 클로즈업
@@ -197,9 +198,10 @@ Arrival hall at Gimpo airport, students collecting luggage, bright fluorescent l
 
 ### 컷 21 · 중간
 - 장면: 소희가 휴대폰을 보며 웃는다. 화면에 사진.
+- 참조 그림: 07_sohee.png
 - 프롬프트:
 ```
-Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) looking at her phone with a cold satisfied smile, thumb hovering over the screen. Front view. Mood: fluorescent arrival hall, cold buzzing crowd. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) looking at her phone with a cold satisfied smile, thumb hovering over the screen. Front view. Mood: fluorescent arrival hall, cold buzzing crowd. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 22 · 클로즈업
