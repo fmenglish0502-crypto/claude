@@ -26,7 +26,7 @@ LOCK = ("Use the attached character reference sheet(s) as the strict identity an
         "hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone.")
 STYLE = ("Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, "
          "soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, "
-         "single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.")
+         "single full-frame illustration, one panel only, no comic panel grid, age-appropriate, modest school uniform with knee-length skirt, no suggestive poses or camera angles, no low angles under skirts, no text, no speech bubbles.")
 
 HOW = """## 쓰는 법 (힉스필드 웹사이트 Mangaka)
 
