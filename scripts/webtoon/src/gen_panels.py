@@ -10,7 +10,8 @@ UPLOAD = {
     "02_taejun.png": "bf7dd771-bcf5-4401-b502-3b51bcaaf089",
     "01_jieun.png": "b7491231-bdde-4d7a-b631-280dbad89e93",
     "03_seojun.png": "603190f6-ba5b-42d5-b11d-63f79684ffb0",
-    "04_daejun.png": "f79d86da-1e9b-472b-adae-c13b9073f4c4",
+    "04_daejun.png": "0ef9e249-8960-43a4-a45b-c1cfa04ace4a",  # 1-2 무섭게 생긴 순정파 시트
+    "07_sohee.png": "a9e6c4ee-a8f9-439b-b54d-b4fc0079fab9",
     "05_yerin.png": "e8db370c-3254-4640-983c-8be5fec06187",
     "06_jieun_front.png": "947e8556-1207-4765-bf3f-eec67e0b34cb",
 }

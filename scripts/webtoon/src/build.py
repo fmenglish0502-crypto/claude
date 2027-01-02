@@ -13,7 +13,7 @@ CH = {
        "confident playful smile, navy school blazer, burgundy ribbon tie)", "05_yerin.png"),
  "S": ("윤서준", "Yoon Seojun (18-year-old Korean boy, fluffy messy brown hair with soft bangs, bright friendly eye-smile, navy school blazer, white shirt, dark tie)", "03_seojun.png"),
  "H": ("한소희", "Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, "
-       "cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie)", None),
+       "cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie)", "07_sohee.png"),
  "U": ("이유나", "Lee Yuna (18-year-old Korean girl, long wavy light ash-blonde dyed hair, bright laughing eyes, big expressive smile, "
        "navy school blazer worn open, loosened burgundy ribbon tie, small earrings)", None),
  "R": ("박하은", "Park Haeun (20-year-old Korean college freshman, short wavy light-brown hair, round glasses, freckles, cheerful round face, oversized pastel hoodie, casual clothes)", None),

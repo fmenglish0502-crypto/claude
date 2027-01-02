@@ -104,7 +104,7 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ### 컷 10 · 전체
 - 장면: 학교 앞 카페. 소희가 휴대폰을 흔든다.
 - 대사: 소희: 주말에 너희 집 가도 돼? 라면 끓여 줄게~
-- 참조 그림: 02_taejun.png
+- 참조 그림: 02_taejun.png, 07_sohee.png
 - 프롬프트:
 ```
 Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Cafe near school, Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) sitting across from Kang Taejun (18-year-old Korean boy, 186cm, slim and tall, tousled jet-black hair with long bangs falling over his eyes, sharp half-lidded dark eyes, pale skin, lazy charming smile, navy school blazer with a gold emblem, white shirt, loosened navy striped tie, gray trousers, aura of effortless lazy charisma and dangerous charm, relaxed confident body language, eyes that hide something), shaking her phone playfully. Wide shot. Mood: rain-streaked cafe window, cold suspicion. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
@@ -122,9 +122,10 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ### 컷 12 · 클로즈업
 - 장면: 소희의 눈이 가늘어진다.
 - 대사: 소희: 왜? 나한테 숨기는 거 있지? 서지은은 맨날 갔다며.
+- 참조 그림: 07_sohee.png
 - 프롬프트:
 ```
-Close-up of Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) narrowing her eyes suspiciously. Three-quarter view turned to the LEFT. Narrowed, suspicious, jealous eyes. Mood: rain-streaked cafe window, cold suspicion. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Close-up of Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) narrowing her eyes suspiciously. Three-quarter view turned to the LEFT. Narrowed, suspicious, jealous eyes. Mood: rain-streaked cafe window, cold suspicion. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 13 · 클로즈업

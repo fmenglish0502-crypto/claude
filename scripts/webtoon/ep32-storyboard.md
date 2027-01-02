@@ -182,9 +182,10 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ### 컷 19 · 중간
 - 장면: 창가 자리. 소희가 놀란 척 입을 가린다.
 - 대사: 소희: 어머, 누가 이런 걸 올렸대? 너무하다.
+- 참조 그림: 07_sohee.png
 - 프롬프트:
 ```
-Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) at her window seat covering her mouth with fake shock, eyes gleaming with satisfaction, morning light. Front view. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) at her window seat covering her mouth with fake shock, eyes gleaming with satisfaction, morning light. Front view. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 20 · 클로즈업

@@ -23,7 +23,7 @@
 
 ### 컷 1 · 전체
 - 장면: 점심시간 교실. 태준이 젖은 교복 그대로 들어와 소희 책상 앞에 선다.
-- 참조 그림: 02_taejun.png
+- 참조 그림: 02_taejun.png, 07_sohee.png
 - 프롬프트:
 ```
 Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Lunchtime classroom, Kang Taejun (18-year-old Korean boy, 186cm, slim and tall, tousled jet-black hair with long bangs falling over his eyes, sharp half-lidded dark eyes, pale skin, lazy charming smile, navy school blazer with a gold emblem, white shirt, loosened navy striped tie, gray trousers, aura of effortless lazy charisma and dangerous charm, relaxed confident body language, eyes that hide something) walking in still in a damp uniform, stopping in front of Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy)'s desk, classmates falling silent, gray rainy window light. Wide shot. Taejun looks furious and ashamed; Sohee looks defiant. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
@@ -41,9 +41,10 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ### 컷 3 · 클로즈업
 - 장면: 소희가 생긋 웃는다. 숨기지도 않는다.
 - 대사: 소희: 응. 왜? 흑역사라며. 웃기다며.
+- 참조 그림: 07_sohee.png
 - 프롬프트:
 ```
-Close-up of Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) smiling up at him sweetly without any guilt, chin raised defiantly. Low angle, front view. Mood: gray rainy classroom light, a public showdown. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Close-up of Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) smiling up at him sweetly without any guilt, chin raised defiantly. Low angle, front view. Mood: gray rainy classroom light, a public showdown. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 4 · 중간
@@ -58,9 +59,10 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ### 컷 5 · 클로즈업
 - 장면: 소희가 일어서서 반 전체를 본다.
 - 대사: 소희: 태준이가 보여 줬어. 나중에 놀리려고 찍어 둔 거래. 다들 그렇게 알아.
+- 참조 그림: 07_sohee.png
 - 프롬프트:
 ```
-Close-up of Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) standing up and turning to address the class, eyes bright with cruel triumph and wet with anger. Front view. Mood: gray rainy classroom light, a public showdown. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Close-up of Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) standing up and turning to address the class, eyes bright with cruel triumph and wet with anger. Front view. Mood: gray rainy classroom light, a public showdown. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 6 · 클로즈업
@@ -116,24 +118,27 @@ Use the attached character reference sheet(s) as the strict identity anchor. Kee
 ### 컷 11 · 클로즈업
 - 장면: 소희가 웃는다. 눈에는 눈물이 고였다.
 - 대사: 소희: 너 지금 나 찬 거야? 웃기지 마. 내가 먼저 찬 거야.
+- 참조 그림: 07_sohee.png
 - 프롬프트:
 ```
-Close-up of Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) laughing with tears welling, pride and humiliation fighting in her face. Three-quarter view turned to the LEFT. Mood: raw tearful breakup, harsh light. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Close-up of Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) laughing with tears welling, pride and humiliation fighting in her face. Three-quarter view turned to the LEFT. Mood: raw tearful breakup, harsh light. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 12 · 클로즈업
 - 장면: 소희, 마지막으로.
 - 대사: 소희: 넌 처음부터 걔만 봤잖아. 나도 알았어. 너만 몰랐지.
+- 참조 그림: 07_sohee.png
 - 프롬프트:
 ```
-Close-up of Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) with her voice cracking, mascara-free tears falling, a hurt girl beneath the cruelty. Front view. Mood: raw tearful breakup, harsh light. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Close-up of Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) with her voice cracking, mascara-free tears falling, a hurt girl beneath the cruelty. Front view. Mood: raw tearful breakup, harsh light. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 13 · 중간
 - 장면: 소희가 가방을 들고 뛰쳐나간다.
+- 참조 그림: 07_sohee.png
 - 프롬프트:
 ```
-Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) grabbing her bag and running out of the classroom, crying, classmates stepping aside. Full body, side view. Mood: raw tearful breakup, harsh light. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
+Use the attached character reference sheet(s) as the strict identity anchor. Keep each character's exact face, facial structure, hairstyle silhouette, eye shape and skin tone with no changes. Copy only their identity from the references, NOT the pose or head angle: follow the camera angle and pose written in the scene. Keep their school uniform unless the scene describes other clothes. Do not redesign anyone. Han Sohee (18-year-old Korean girl, short chin-length bob with see-through bangs, big round doe eyes, bright pink lip tint, cute but calculating smile, navy school blazer over a pastel pink cardigan, burgundy ribbon tie, aura of sweet doll-like charm hiding sharp possessive jealousy) grabbing her bag and running out of the classroom, crying, classmates stepping aside. Full body, side view. Mood: raw tearful breakup, harsh light. Premium Korean vertical romance webtoon, glossy semi-realistic manhwa rendering, fine detailed hair strands, delicate refined linework, soft muted lavender-gray palette, cinematic lighting, 9:16 vertical panel, consistent character design, single full-frame illustration, one panel only, no comic panel grid, age-appropriate, no text, no speech bubbles.
 ```
 
 ### 컷 14 · 클로즈업
