@@ -45,3 +45,5 @@
 | 정보 | 34편 연준 회의록 | output/info/info34-fed-minutes.mp4 | output/info/tiktok-info34-caption.txt | 아직 |
 | 정보 | 35편 아이맞이지원금 | output/info/info35-baby-grant.mp4 | output/info/tiktok-info35-caption.txt | 아직 |
 | 웹툰 | 1~5화 | output/webtoon/ep0X.mp4 | output/webtoon/captions-ep0X.md | 올림 |
+| 정보 | 36편 이란 재공습 | output/info/info36-iran-restrike.mp4 | output/info/tiktok-info36-caption.txt | 아직 |
+| 정보 | 37편 삼성·SK 230조 | output/info/info37-chip-profit.mp4 | output/info/tiktok-info37-caption.txt | 아직 |

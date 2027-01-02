@@ -7,7 +7,7 @@ const all = feature(topo, topo.objects.countries);
 const W=3400,H=1900,K=1300*Math.PI/180;
 const proj = geoEquirectangular().rotate([-90,0]).scale(1300).translate([W/2, 58*K]);
 const path = geoPath(proj);
-const pick = {IR:'364', OM:'512', AE:'784', SA:'682', KR:'410'};
+const pick = {IR:'364', OM:'512', AE:'784', SA:'682', KR:'410', IL:'376'};
 let land='', hl={};
 for (const f of all.features){ const d=path(f); if(!d) continue; if(path.area(f)>W*H*0.5){console.log('skip',f.id,f.properties.name);continue;}
   const k=Object.keys(pick).find(k=>pick[k]===f.id); if(k) hl[k]=d; else land+=d; }
@@ -27,7 +27,7 @@ const routes={
 // 이란 안의 고른 점들(시위·파업 표시용)
 const irF=all.features.find(f=>f.id==='364'); const irDots=[];
 for(let la=38.5;la>26;la-=1.6) for(let lo=45.5;lo<62;lo+=1.7){ if(geoContains(irF,[lo,la])) irDots.push(P([lo,la])); }
-pts.TEH=P([51.4,35.7]); pts.BND=P([56.27,27.18]);
+pts.TEH=P([51.4,35.7]); pts.BND=P([56.27,27.18]); pts.MSH=P([59.6,36.3]); pts.ISL=P([56.0,26.75]); pts.IL=P([35,31.5]);
 fs.writeFileSync(process.argv[2], JSON.stringify({W,H,land,hl,pts,routes,irDots}));
 console.log('irDots', irDots.length);
 console.log(pts, land.length);
